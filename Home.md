@@ -1,6 +1,6 @@
 # Welcome to the Stable-Diffusion-Info Wiki!
-## **Planned Setup Guides:**
 
+## **Planned Setup Guides:**
 **Nvidia:**
 * Automatic1111's Stable Diffusion Webui
 * Comfyui

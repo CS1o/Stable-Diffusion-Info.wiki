@@ -11,7 +11,7 @@
 * DirectML Fork of Automatic1111's Stable Diffusion Webui
 * ZLUDA Version of Auto1111 Directml
 * Comfyui with DirectML
-* COmfyui with ZLUDA
+* Comfyui with ZLUDA
 * Shark Webui from Nod.ai
 
 ## Usage:

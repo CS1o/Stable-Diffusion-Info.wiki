@@ -19,3 +19,4 @@ In the first screen check "Add Python to Path"
 - Comfyui with ZLUDA (WIP)
 - Comfyui with DirectML
 - Fooocus with DirectML
+- Shark Studio from Nod.ai

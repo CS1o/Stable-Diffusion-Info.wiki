@@ -46,6 +46,7 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
+***
 
 ## [AMD] Automatic1111 with ZLUDA<br>
 **Install Zluda on AMD Windows with Automatic1111 Directml Fork:**<br>
@@ -91,6 +92,7 @@ Open the .zip file and drag and drop the ´library´ folder into the ´rocblas´
 
 If you want to link all models from an other Webui you can do that by adding `--ckpt-dir "Path/to/models/stable-diffusion" --lora-dir "Path/to/models/lora" --controlnet-dir "..." --embeddings-dir "..."` to the webui-user.bat, at the line set COMMANDLINE_ARGS=
 
+***
 
 ## [AMD] Automatic1111 with DirectML
 **Install Automatic1111 Directml Fork on Windows:**
@@ -117,3 +119,4 @@ C:\Ai\<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
+***

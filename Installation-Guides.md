@@ -25,23 +25,24 @@ In the first screen check "Add Python to Path"
 ## Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides/_edit#preparation)
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
-2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
-3. Then you copy and paste this command:
-`git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`
-4. Press enter and after its done you can close the cmd.
-5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers --no-half-vae`
+2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers --no-half-vae`<br>
 Add the following command there too depending on your **GPU Vram**. (*Check Task Manager ->Performance ->GPU ->Dedicated GPU-Memory*)
 - **+11GB**: Nothing to add besides the already added.
-- **8-11GB**: `--medvram-sdxl`
-- **3-6GB**: `--medvram`
-- **2GB**: `--lowvram`
-- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae `
-After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.
-After the Installation, that can take a while is done, the webui will autolaunch in your Default Browser.
+- **8-11GB**: `--medvram-sdxl`<br>
+- **3-6GB**: `--medvram`<br>
+- **2GB**: `--lowvram`<br>
+- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae `<br>
+
+6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
 
 ## Automatic1111 with ZLUDA<br>
@@ -50,7 +51,9 @@ After the Installation, that can take a while is done, the webui will autolaunch
 GPUs Supported: AMD RX5600XT, 5700XT, RX 6600 and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-***Preparation:***
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+***Getting the Auto1111 Directml Fork:***
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
 Dont use the same if you had installed the DirectML webui before.<br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
@@ -97,6 +100,8 @@ If you tried to install SD before and failed, do this:
 open up a cmd and type
 `pip cache purge`
 to remove the nvidia stuff.
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\<br>

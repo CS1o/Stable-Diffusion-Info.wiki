@@ -45,7 +45,7 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
 
-## Automatic1111 with ZLUDA<br>
+## [AMD] Automatic1111 with ZLUDA<br>
 **Install Zluda on AMD Windows with Automatic1111 Directml Fork:**<br>
 *For Advanced Users*<br>
 GPUs Supported: AMD RX5600XT, 5700XT, RX 6600 and above.<br>

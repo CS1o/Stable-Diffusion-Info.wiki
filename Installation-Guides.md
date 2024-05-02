@@ -7,7 +7,7 @@ In the first screen check "Add Python to Path"
 
 ## Nvidia:
 
-- Automatic1111 Webui (Stable-Diffusion-Webui)
+- [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#automatic1111-webui-stable-diffusion-webui)
 - Forge-Webui
 - Comfyui
 - Fooocus

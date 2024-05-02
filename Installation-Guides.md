@@ -15,17 +15,39 @@ In the first screen check "Add Python to Path"
 ## AMD:
 
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#automatic1111-with-zluda)
-- Automatic1111 with DirectML
+- [Automatic1111 with DirectML](GPUs Supported: AMD RX5600XT, 5700XT, RX 6600 and above.<br>)
 - Comfyui with ZLUDA (WIP)
 - Comfyui with DirectML
 - Fooocus with DirectML
 - Shark Studio from Nod.ai
 
 
+## Automatic1111 Webui (Stable-Diffusion-Webui)
+**Install Automatic1111 Webui for Nvidia GPUs on Windows**
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides/_edit#preparation)
+
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
+C:\Ai\
+2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:
+`git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`
+4. Press enter and after its done you can close the cmd.
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers --no-half-vae`
+Add the following command there too depending on your **GPU Vram**. (*Check Task Manager ->Performance ->GPU ->Dedicated GPU-Memory*)
+- **+11GB**: Nothing to add besides the already added.
+- **8-11GB**: `--medvram-sdxl`
+- **3-6GB**: `--medvram`
+- **2GB**: `--lowvram`
+- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae `
+After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.
+After the Installation, that can take a while is done, the webui will autolaunch in your Default Browser.
+
+
 ## Automatic1111 with ZLUDA<br>
-**Install Zluda on AMD Windows with Auto1111 Directml Fork:**<br>
+**Install Zluda on AMD Windows with Automatic1111 Directml Fork:**<br>
 *For Advanced Users*<br>
-GPUs Supported: AMD RX5600XT, 5700XT, RX 6000 series and above.<br>
+GPUs Supported: AMD RX5600XT, 5700XT, RX 6600 and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 ***Preparation:***
@@ -63,4 +85,28 @@ Open the .zip file and drag and drop the ´library´ folder into the ´rocblas´
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 If you want to link all models from an other Webui you can do that by adding `--ckpt-dir "Path/to/models/stable-diffusion" --lora-dir "Path/to/models/lora" --controlnet-dir "..." --embeddings-dir "..."` to the webui-user.bat, at the line set COMMANDLINE_ARGS=
+
+
+## Automatic1111 with DirectML
+**Install Automatic1111 Directml Fork on Windows:**
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs
+DirectML is slower than Zluda and requires a lot more VRAM.
+
+**Important:**
+If you tried to install SD before and failed, do this:
+open up a cmd and type
+`pip cache purge`
+to remove the nvidia stuff.
+
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
+C:\Ai\<br>
+2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-directml && cd stable-diffusion-webui-directml && git submodule init && git submodule update`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml --medvram --opt-sub-quad-attention --opt-split-attention-v1 --no-half-vae --upcast-sampling`<br>
+- If your GPU has only **8GB** Vram and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
+- **RX 5xxx** cards additional need: `--no-half`<br>
+6. After that save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 

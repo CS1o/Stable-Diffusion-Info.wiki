@@ -22,7 +22,7 @@ In the first screen check "Add Python to Path"
 - Shark Studio from Nod.ai
 
 
-## Automatic1111 Webui (Stable-Diffusion-Webui)
+## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
@@ -90,7 +90,7 @@ Open the .zip file and drag and drop the ´library´ folder into the ´rocblas´
 If you want to link all models from an other Webui you can do that by adding `--ckpt-dir "Path/to/models/stable-diffusion" --lora-dir "Path/to/models/lora" --controlnet-dir "..." --embeddings-dir "..."` to the webui-user.bat, at the line set COMMANDLINE_ARGS=
 
 
-## Automatic1111 with DirectML
+## [AMD] Automatic1111 with DirectML
 **Install Automatic1111 Directml Fork on Windows:**
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs
 DirectML is slower than Zluda and requires a lot more VRAM.

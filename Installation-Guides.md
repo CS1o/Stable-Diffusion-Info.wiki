@@ -5,14 +5,14 @@ You need to install Git 64bit setup.exe from here: https://git-scm.com/download/
 You need to install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"
 
-## Nvidia:
+## Nvidia Install Guides:
 
 - [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#automatic1111-webui-stable-diffusion-webui)
 - Forge-Webui
 - Comfyui
 - Fooocus
 
-## AMD:
+## AMD Install Guides:
 
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#automatic1111-with-zluda)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#automatic1111-with-directml)

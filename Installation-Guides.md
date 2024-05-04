@@ -77,13 +77,14 @@ Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
 4. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Download the [ROCM Library](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.zip?download=)
-If you have a RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-If you have a RX5600XT, 5700XT you need to download the [ROCmLibs_Testing.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs_Testing.7z)
+For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX5600XT, 5700XT you need to download the [ROCmLibs_Testing.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs_Testing.7z)
+For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU-
 File Source: https://github.com/brknsoul/ROCmLibs
 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
 There rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop the ´library´ folder into the ´rocblas´ folder where you renamed the `old_library` folder.
+Open the .zip file and drag and drop all files of the ´library´ folder into the ´library´ folder. Not into the `old_library` folder.
 **Important** Restart your PC after this Step before proceeding.<br>
 
 5. Launch the webui-user.bat. It will open in your default Browser.<br>

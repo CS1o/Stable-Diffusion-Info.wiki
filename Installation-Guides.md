@@ -79,7 +79,7 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 4. If your GPU is below a RX 6800, you need to do the following steps:<br>
 For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
 For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX5600XT, 5700XT you need to download the [ROCmLibs_Testing.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs_Testing.7z)
+For RX5600XT, 5700XT, VEGA 56, VEGA 64 and Radeon VII you need to download the [ROCmLibs_Testing.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs_Testing.7z)
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU-
 File Source: https://github.com/brknsoul/ROCmLibs
 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>

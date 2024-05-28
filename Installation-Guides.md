@@ -215,4 +215,7 @@ in Win10 View > File Name Extensions<br>
 in Win11 View > Show > File Name Extensions<br>
 Then rename the File and change the .txt to .bat<br>
 5. Move the **Start-ComfyUI-DirectML.bat** into the ComfyUI Folder.<br>
-6. Launch the **Start-Comfuyi-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+6. Launch the **Start-ComfyUI-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+***
+

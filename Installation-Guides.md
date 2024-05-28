@@ -159,7 +159,8 @@ Open the .zip file and drag and drop all files of the ´library´ folder into th
 You can also link your Existing models from other Webui's or Folders. For that checkout the Steps at the bottom.
 
 8. Now we need to create a Launch File to easily install and start Comfyui:
-Right click in the ComfyUI Folder and create a new .txt file.
+You can create it by yourself by making a .bat file with the linked content here:
+Or downloading it here: 
 
 
 8. Launch the start-comfuyi.bat. It will open in your default Browser.<br>

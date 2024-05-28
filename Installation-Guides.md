@@ -178,7 +178,7 @@ There copy the cublas.dll and the cusparse.dll and repaste them inside the folde
 Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
 Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!.<br>
+6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**

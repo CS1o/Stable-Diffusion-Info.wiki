@@ -121,7 +121,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 
 ***
 
-## Comfyui with ZLUDA
+## [AMD] Comfyui with ZLUDA
 **Install ComfyUI on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600 and above.<br>
@@ -190,3 +190,4 @@ Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
 
+## [AMD] ComfyUI with DirectML

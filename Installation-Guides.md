@@ -16,7 +16,7 @@ In the first screen check "Add Python to Path"
 
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-zluda)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-directml)
-- Comfyui with ZLUDA (WIP)
+- [Comfyui with ZLUDA]
 - Comfyui with DirectML
 - Fooocus with DirectML
 - Shark Studio from Nod.ai

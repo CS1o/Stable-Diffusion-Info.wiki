@@ -191,3 +191,28 @@ Then save and relaunch the Start-Comfyui.bat<br>
 ***
 
 ## [AMD] ComfyUI with DirectML
+**Install ComfyUI with Directml on Windows:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
+C:\Ai\
+2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/comfyanonymous/ComfyUI`<br>
+4. Press enter and after its done you can close the cmd.<br>
+
+**Launching ComfyUI**<br>
+Now we need to create a Launch File to easily install and start ComfyUI:<br>
+1. To create the File first click the link below:<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI-DirectML.bat<br>
+2. Then on the Site make a right click and select **"Save Site as/under"**<br>
+3. Before Saving make sure to set the Filetype to **All Files (*.*)** then press Save.<br>
+4. If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
+in Win10 View > File Name Extensions<br>
+in Win11 View > Show > File Name Extensions<br>
+Then rename the File and change the .txt to .bat<br>
+5. Move the **Start-ComfyUI-DirectML.bat** into the ComfyUI Folder.<br>
+6. Launch the **Start-Comfuyi-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>

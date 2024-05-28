@@ -174,11 +174,11 @@ https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Star
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**
-If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`
-Then right click the file and edit it with Notepad or Notepad++.
-If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:
-`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`
-Then save and relaunch the Start-Comfyui.bat
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+Then right click the file and edit it with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
+`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`<br>
+Then save and relaunch the Start-Comfyui.bat<br>
 
-
+***
 

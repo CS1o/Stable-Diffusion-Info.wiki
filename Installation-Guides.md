@@ -150,7 +150,7 @@ in Win11 View > Show > File Name Extensions<br>
 Then rename the File and change the .txt to .bat<br>
 5. Move the **Start-ComfyUI.bat** into the ComfyUI Folder.<br>
 6. Launch the **Start-Comfuyi.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
-7. It wont work for now as Zluda is needed, so close everything and proceed with the next steps.<br>
+7. Generating wont work as Zluda is needed, so close everything and proceed with the next steps.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**

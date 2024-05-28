@@ -166,7 +166,7 @@ Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib*, and overwrit
 **Launching ComfyUI**<br>
 Now we need to create a Launch File to easily install and start ComfyUI:<br>
 1. To create the File first click the link below:<br>
-https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI.bat<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI<br>
 2. Then on the Site make a right click and select **"Save Site as/under"**<br>
 3. Before Saving make sure to set the Filetype to **All Files (*.*)** then press Save.<br>
 4. Move the **Start-ComfyUI.bat** into the ComfyUI Folder.<br>

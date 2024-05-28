@@ -73,7 +73,7 @@ Dont check the Pro Driver.<br>
 2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
-3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:
+3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
 4. If your GPU is below a RX 6800, you need to do the following steps:<br>
@@ -83,7 +83,7 @@ For RX5600XT, 5700XT, VEGA 56, VEGA 64 and Radeon VII you need to download the [
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
 4.5 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the ´library´ folder into the ´library´ folder. Not into the `old_library` folder.<br>
+Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
 5. Launch the webui-user.bat. It will open in your default Browser.<br>
@@ -128,27 +128,6 @@ Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
-**Important: If you already installed Automatic1111 Zluda Version with my Guide, you can skip the Setup Zluda part and jump directly to the "Getting ComfyUI Zluda Fork"**
-
-**Setting up Zluda:**<br>
-1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
-Dont check the Pro Driver.<br>
-2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
-
-3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:
-https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
-
-4. If your GPU is below a RX 6800, you need to do the following steps:<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX5600XT, 5700XT, VEGA 56, VEGA 64 and Radeon VII you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
-For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-4.5 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
-There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the ´library´ folder into the ´library´ folder. Not into the `old_library` folder.<br>
-**Important** Restart your PC after this Step before proceeding.<br>
-
 **Getting ComfyUI Zluda Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
@@ -158,15 +137,40 @@ Open the .zip file and drag and drop all files of the ´library´ folder into th
 7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into ComfyUI/models/checkpoints.<br>
 You can also link your Existing models from other Webui's or Folders. For that checkout the Steps at the bottom.
 
-8. Now we need to create a Launch File to easily install and start Comfyui:<br>
-To create the File click the link below:<br>
+**Setting up Zluda:**<br>
+**Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
+
+1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
+Dont check the Pro Driver.<br>
+2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
+Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
+
+3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+
+4. If your GPU is below a RX 6800, you need to do the following steps:<br>
+For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX5600XT, 5700XT, VEGA 56, VEGA 64 and Radeon VII you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
+For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
+4.5 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+**Important** Restart your PC after this Step before proceeding.<br>
+
+5. Go into the `C:\ZLUDA\` Folder.<br>
+There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
+Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
+Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib*, and overwrite if asked.<br>
+
+**Launching ComfyUI**<br>
+Now we need to create a Launch File to easily install and start ComfyUI:<br>
+1. To create the File first click the link below:<br>
 https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI.bat<br>
-Then on the Site make a right click and select **"Save Site as/under"**<br>
-Before Saving make sure to set the Filetype to **All Files (*.*)**
-
-9. Move the Start-ComfyUI.bat into the ComfyUI Folder.
-
-10. Launch the Start-Comfuyi.bat. It will now install everything needed and then the Webui opens in your default Browser.<br>
+2. Then on the Site make a right click and select **"Save Site as/under"**<br>
+3. Before Saving make sure to set the Filetype to **All Files (*.*)** then press Save.<br>
+4. Move the **Start-ComfyUI.bat** into the ComfyUI Folder.<br>
+5. Launch the **Start-Comfuyi.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**
@@ -174,7 +178,7 @@ If you want to link all models from an other Webui you can do that by renaming t
 Then right click the file and edit it with Notepad or Notepad++.
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:
 `base_path: C:\SD-Zluda\stable-diffusion-webui-directml`
-Then save and relaunch the start-comfyui.bat
+Then save and relaunch the Start-Comfyui.bat
 
 
 

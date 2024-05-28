@@ -95,9 +95,9 @@ If you want to link all models from an other Webui you can do that by adding `--
 ***
 
 ## [AMD] Automatic1111 with DirectML
-**Install Automatic1111 Directml Fork on Windows:**
-GPUs Supported: Every AMD GPU and even AMD Integrated GPUs
-DirectML is slower than Zluda and requires a lot more VRAM.
+**Install Automatic1111 Directml Fork on Windows:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
 
 **Important:**
 If you tried to install SD before and failed, do this:

@@ -176,7 +176,7 @@ Open the .zip file and drag and drop all files of the `library` folder into the 
 5. Go into the `C:\ZLUDA\` Folder.<br>
 There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
 Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
-Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib*, and overwrite if asked.<br>
+Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
 6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**

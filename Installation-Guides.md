@@ -158,12 +158,15 @@ Open the .zip file and drag and drop all files of the ´library´ folder into th
 7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into ComfyUI/models/checkpoints.<br>
 You can also link your Existing models from other Webui's or Folders. For that checkout the Steps at the bottom.
 
-8. Now we need to create a Launch File to easily install and start Comfyui:
-You can create it by yourself by making a .bat file with the linked content here:
-Or downloading it here: 
+8. Now we need to create a Launch File to easily install and start Comfyui:<br>
+To create the File click the link below:<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI.bat<br>
+Then on the Site make a right click and select **"Save Site as/under"**<br>
+Before Saving make sure to set the Filetype to **All Files (*.*)**
 
+9. Move the Start-ComfyUI.bat into the ComfyUI Folder.
 
-8. Launch the start-comfuyi.bat. It will open in your default Browser.<br>
+10. Launch the Start-Comfuyi.bat. It will now install everything needed and then the Webui opens in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**

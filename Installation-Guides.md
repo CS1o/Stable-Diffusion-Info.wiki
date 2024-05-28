@@ -144,9 +144,13 @@ Now we need to create a Launch File to easily install and start ComfyUI:<br>
 https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI.bat<br>
 2. Then on the Site make a right click and select **"Save Site as/under"**<br>
 3. Before Saving make sure to set the Filetype to **All Files (*.*)** then press Save.<br>
-4. Move the **Start-ComfyUI.bat** into the ComfyUI Folder.<br>
-5. Launch the **Start-Comfuyi.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
-6. It wont work for now as Zluda is needed, so close everything and proceed with the next steps.<br>
+4. If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
+in Win10 View > File Name Extensions<br>
+in Win11 View > Show > File Name Extensions<br>
+Then change the .txt to .bat<br>
+5. Move the **Start-ComfyUI.bat** into the ComfyUI Folder.<br>
+6. Launch the **Start-Comfuyi.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+7. It wont work for now as Zluda is needed, so close everything and proceed with the next steps.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**

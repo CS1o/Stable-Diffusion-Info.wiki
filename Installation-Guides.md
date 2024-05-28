@@ -1,8 +1,8 @@
 # Installation Guides for NVIDIA and AMD GPUs:
 
 ## Preparation:
-You need to install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"
 
 ## Nvidia Install Guides:
@@ -49,31 +49,31 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 ***
 
 ## [AMD] Automatic1111 with ZLUDA<br>
-**Install Zluda on AMD Windows with Automatic1111 Directml Fork:**<br>
+**Install Automatic1111 on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
-GPUs Supported: AMD RX5600XT, 5700XT, RX 6600 and above.<br>
+GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600 and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
-***Getting the Auto1111 Directml Fork:***
+**Getting the Auto1111 Directml Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
 Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-directml && cd stable-diffusion-webui-directml && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --medvram-sdxl --update-check --skip-ort`<br>
-6. Optional: Move one 1.5 based model from your other existing directml webui install into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
+6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
 **Getting Zluda to run:**<br>
-1. Install AMD HIP SDK 5.7 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
+1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
 Dont check the Pro Driver.<br>
 2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
-3. Add the ´C:\ZLUDA´ folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:
+3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
 4. If your GPU is below a RX 6800, you need to do the following steps:<br>
@@ -108,7 +108,7 @@ to remove the nvidia stuff.
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
-2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-directml && cd stable-diffusion-webui-directml && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -119,3 +119,58 @@ C:\Ai\
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
 ***
+
+## Comfyui with ZLUDA
+**Install ComfyUI on AMD Windows with Zluda:**<br>
+*For Advanced Users*<br>
+GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600 and above.<br>
+Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+**Important: If you already installed Automatic1111 Zluda Version with my Guide, you can skip the Setup Zluda part and jump directly to the "Getting ComfyUI Zluda Fork"**
+
+**Setting up Zluda:**<br>
+1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
+Dont check the Pro Driver.<br>
+2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
+Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
+
+3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+
+4. If your GPU is below a RX 6800, you need to do the following steps:<br>
+For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX5600XT, 5700XT, VEGA 56, VEGA 64 and Radeon VII you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
+For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
+4.5 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+Open the .zip file and drag and drop all files of the ´library´ folder into the ´library´ folder. Not into the `old_library` folder.<br>
+**Important** Restart your PC after this Step before proceeding.<br>
+
+**Getting ComfyUI Zluda Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/LeagueRaINi/ComfyUI.git && cd ComfyUI && git checkout nodes-cudnn-patch`<br>
+4. Press enter and after its done you can close the cmd. You should now have a ComfyUI folder. Press F5 to reload if its not visible.<br>
+7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into ComfyUI/models/checkpoints.<br>
+You can also link your Existing models from other Webui's or Folders. For that checkout the Steps at the bottom.
+
+8. Now we need to create a Launch File to easily install and start Comfyui:
+Right click in the ComfyUI Folder and create a new .txt file.
+
+
+8. Launch the start-comfuyi.bat. It will open in your default Browser.<br>
+**Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
+
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`
+Then right click the file and edit it with Notepad or Notepad++.
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:
+`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`
+Then save and relaunch the start-comfyui.bat
+
+
+

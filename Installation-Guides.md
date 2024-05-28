@@ -1,9 +1,6 @@
 # Installation Guides for NVIDIA and AMD GPUs:
 
-## Preparation:
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
-In the first screen check "Add Python to Path"
+
 
 ## Nvidia Install Guides:
 
@@ -22,7 +19,11 @@ In the first screen check "Add Python to Path"
 - Shark Studio from Nod.ai
 
 ***
-
+## Preparation:
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"
+***
 
 ## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**

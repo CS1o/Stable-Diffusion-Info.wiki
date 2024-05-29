@@ -304,7 +304,7 @@ except:
     print("Could not pick default device.")
 ```
 
-6.. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
+6. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
 Then you copy and paste this command:<br>
 `.\python_embeded\python.exe -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118`<br>
 7. Press enter, let it load and after its done you can close the cmd and proceed with the ZLUDA setup.<br>

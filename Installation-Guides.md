@@ -278,12 +278,11 @@ except:
     print("Could not pick default device.")``
 <br>
 Change/Replace it to this:<br>
-```try:
+`
+try:
     torch_device_name = get_torch_device_name(get_torch_device())
-
     if "[ZLUDA]" in torch_device_name:
         print("Detected ZLUDA, support for it is experimental and Fooocus may not work properly.")
-
         if torch.backends.cudnn.enabled:
             torch.backends.cudnn.enabled = False
             print("Disabling cuDNN because ZLUDA does currently not support it.")
@@ -298,7 +297,8 @@ Change/Replace it to this:<br>
 
     print("Device:", torch_device_name)
 except:
-    print("Could not pick default device.")``
+    print("Could not pick default device.")
+`
 
 6. Dont launch Fooocus, proceed with the ZLUDA setup.<br>
 

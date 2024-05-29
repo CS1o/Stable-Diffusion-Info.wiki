@@ -21,6 +21,11 @@
 - Shark Studio from Nod.ai
 
 ***
+
+## Difference of DirectML vs ZLUDA:
+
+
+***
 ## Preparation:
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>

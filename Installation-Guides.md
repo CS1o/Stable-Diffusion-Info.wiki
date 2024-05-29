@@ -183,7 +183,7 @@ Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite
 6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
-**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>

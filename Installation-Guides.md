@@ -15,8 +15,10 @@
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-directml)
 - [Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda)
 - [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-directml)
+- Fooocus with ZLUDA
 - Fooocus with DirectML
 - Shark Studio from Nod.ai
+- SD.Next
 
 ***
 ## Preparation:

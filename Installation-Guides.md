@@ -304,7 +304,7 @@ except:
     print("Could not pick default device.")
 ```
 
-6. Dont launch Fooocus, proceed with the ZLUDA setup.<br>
+6. Save and close the File and proceed with the ZLUDA setup.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**

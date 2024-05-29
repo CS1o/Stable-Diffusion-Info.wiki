@@ -51,7 +51,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 
 ***
 
-## [NVIDIA] ComfyUI Webui
+## [NVIDIA] ComfyUI
 Download the latest ComfyUI build from here:<br>
 https://github.com/comfyanonymous/ComfyUI/releases/download/latest/ComfyUI_windows_portable_nvidia_cu121_or_cpu.7z<br>
 

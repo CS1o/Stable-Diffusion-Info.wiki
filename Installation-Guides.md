@@ -1,4 +1,4 @@
-# Installation Guides for NVIDIA and AMD GPUs:
+# Stable Diffusion Installation Guides for NVIDIA and AMD GPUs:
 
 
 

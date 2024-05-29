@@ -221,3 +221,36 @@ Then rename the File and change the .txt to .bat<br>
 
 ***
 
+## [AMD] Fooocus with ZLUDA
+
+***
+
+## [AMD] Fooocus with DirectML
+**Install Automatic1111 Directml Fork on Windows:**<br>
+GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
+C:\Ai\
+2. Download Fooocus from here:
+https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
+It has an Update script so it will always check and apply updates at every launch automaticly.<br>
+3. Copy and paste the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
+4. Now you need to edit the 3 .bat files in there. You can do that with Notepad or Notepad++.<br>
+Right click the run.bat and edit it, Delete everything in there and replace it with this:
+`.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio torchtext functorch xformers -y`
+`.\python_embeded\python.exe -m pip install torch-directml`
+`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml`
+`pause`<br>
+For the run_anime.bat replace everything with:<br>
+`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml --preset anime`
+`pause`<br>
+for the run_realistic.bat replace everything with:<br>
+`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml --preset realistic`
+`pause`<br>
+6. After that save and launch the run.bat File inside the Fooocus folder.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+***

@@ -18,7 +18,7 @@
 - Fooocus with ZLUDA
 - Fooocus with DirectML
 - Shark Studio from Nod.ai
-- SD.Next
+- SD.Next with ZLUDA
 
 ***
 ## Preparation:

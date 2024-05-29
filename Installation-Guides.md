@@ -273,11 +273,11 @@ It has an Update script so it will always check and apply updates at every launc
 There right click the `model_management.py` and edit it with Notepad or Notepad++.<br>
 5. in the Script at line 259-262 it looks like this:<br>
 `try:
-    print("Device:", get_torch_device_name(get_torch_device()))`
+    print("Device:", get_torch_device_name(get_torch_device()))
 except:
-    print("Could not pick default device.")
-Change/Replace it to this:
-try:
+    print("Could not pick default device.")`
+Change/Replace it to this:<br>
+`try:
     torch_device_name = get_torch_device_name(get_torch_device())
 
     if "[ZLUDA]" in torch_device_name:

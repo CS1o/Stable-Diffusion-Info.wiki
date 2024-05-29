@@ -269,38 +269,38 @@ C:\Ai\
 https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
 3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
-4. Now go into the `Fooocus\ldm_patched\modules` Folder
-There right click the `model_management.py` and edit it with Notepad or Notepad++.
-5. in the Script at line 259-262 it looks like this:
-`try:`
-    `print("Device:", get_torch_device_name(get_torch_device()))`
-`except:`
-    `print("Could not pick default device.")`
+4. Now go into the `Fooocus\ldm_patched\modules` Folder<br>
+There right click the `model_management.py` and edit it with Notepad or Notepad++.<br>
+5. in the Script at line 259-262 it looks like this:<br>
+`try:
+    print("Device:", get_torch_device_name(get_torch_device()))`
+except:
+    print("Could not pick default device.")
 Change/Replace it to this:
-`try:`
-    `torch_device_name = get_torch_device_name(get_torch_device())`
+try:
+    torch_device_name = get_torch_device_name(get_torch_device())
 
-    `if "[ZLUDA]" in torch_device_name:`
-        `print("Detected ZLUDA, support for it is experimental and Fooocus may not work properly.")`
+    if "[ZLUDA]" in torch_device_name:
+        print("Detected ZLUDA, support for it is experimental and Fooocus may not work properly.")
 
-        `if torch.backends.cudnn.enabled:`
-            `torch.backends.cudnn.enabled = False`
-            `print("Disabling cuDNN because ZLUDA does currently not support it.")`
+        if torch.backends.cudnn.enabled:
+            torch.backends.cudnn.enabled = False
+            print("Disabling cuDNN because ZLUDA does currently not support it.")
 
-        `torch.backends.cuda.enable_flash_sdp(False)`
-        `torch.backends.cuda.enable_math_sdp(True)`
-        `torch.backends.cuda.enable_mem_efficient_sdp(False)`
+        torch.backends.cuda.enable_flash_sdp(False)
+        torch.backends.cuda.enable_math_sdp(True)
+        torch.backends.cuda.enable_mem_efficient_sdp(False)
 
-        `if ENABLE_PYTORCH_ATTENTION:`
-            `print("Disabling pytorch cross attention because ZLUDA does currently not support it.")`
-            `ENABLE_PYTORCH_ATTENTION = False`
+        if ENABLE_PYTORCH_ATTENTION:
+            print("Disabling pytorch cross attention because ZLUDA does currently not support it.")
+            ENABLE_PYTORCH_ATTENTION = False
 
-    `print("Device:", torch_device_name)`
-`except:`
-    `print("Could not pick default device.")`
-Then save and close the File.
+    print("Device:", torch_device_name)
+except:
+    print("Could not pick default device.")`
+Then save and close the File.<br>
 
-6. Dont launch Fooocus, proceed with the ZLUDA setup.
+6. Dont launch Fooocus, proceed with the ZLUDA setup.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**

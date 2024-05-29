@@ -332,10 +332,15 @@ There copy the cublas.dll and the cusparse.dll and repaste them inside the folde
 Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
 Copy these two files to *python_embeded\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-6. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+6. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
+Then you copy and paste this command:<br>
+`.\python_embeded\python.exe -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118`<br>
+7. Press enter, let it load and after its done you can close the cmd.<br>
+
+8. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
-VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then on the Right at **STYLE** DISABLE **Fooocus V2**.
-If not it will crash.
+_**VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then on the Right at **STYLE** DISABLE **Fooocus V2**.**_
+_**If not it will crash.**_
 
 ***
 

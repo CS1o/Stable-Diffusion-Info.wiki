@@ -256,6 +256,79 @@ Then rename the File and change the .txt to .bat<br>
 ***
 
 ## [AMD] Fooocus with ZLUDA
+**Install Fooocus on AMD Windows with Zluda:**<br>
+*For Advanced Users*<br>
+GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600 and above.<br>
+Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
+C:\Ai\
+2. Download Fooocus from here:
+https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
+It has an Update script so it will always check and apply updates at every launch automaticly.<br>
+3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
+4. Now go into the `Fooocus\ldm_patched\modules` Folder
+There right click the `model_management.py` and edit it with Notepad or Notepad++.
+5. in the Script at line 259-262 it looks like this:
+`try:`
+    `print("Device:", get_torch_device_name(get_torch_device()))`
+`except:`
+    `print("Could not pick default device.")`
+Change/Replace it to this:
+`try:`
+    `torch_device_name = get_torch_device_name(get_torch_device())`
+
+    `if "[ZLUDA]" in torch_device_name:`
+        `print("Detected ZLUDA, support for it is experimental and Fooocus may not work properly.")`
+
+        `if torch.backends.cudnn.enabled:`
+            `torch.backends.cudnn.enabled = False`
+            `print("Disabling cuDNN because ZLUDA does currently not support it.")`
+
+        `torch.backends.cuda.enable_flash_sdp(False)`
+        `torch.backends.cuda.enable_math_sdp(True)`
+        `torch.backends.cuda.enable_mem_efficient_sdp(False)`
+
+        `if ENABLE_PYTORCH_ATTENTION:`
+            `print("Disabling pytorch cross attention because ZLUDA does currently not support it.")`
+            `ENABLE_PYTORCH_ATTENTION = False`
+
+    `print("Device:", torch_device_name)`
+`except:`
+    `print("Could not pick default device.")`
+Then save and close the File.
+
+6. Dont launch Fooocus, proceed with the ZLUDA setup.
+
+**Setting up Zluda:**<br>
+**Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
+
+1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
+Dont check the Pro Driver.<br>
+2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
+Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
+
+3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+
+4. If your GPU is below a RX 6800, you need to do the following steps:<br>
+For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX5600XT, 5700XT, VEGA 56, VEGA 64 and Radeon VII you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
+For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
+4.5 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+**Important** Restart your PC after this Step before proceeding.<br>
+
+5. Go into the `C:\ZLUDA\` Folder.<br>
+There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
+Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
+Copy these two files to *python_embeded\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+
+6. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 
 ***
 
@@ -271,7 +344,7 @@ C:\Ai\
 2. Download Fooocus from here:
 https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
-3. Copy and paste the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
+3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
 4. Now you need to edit the 3 .bat files in there. You can do that with Notepad or Notepad++.<br>
 Right click the ****run.bat**** and edit it, Delete everything in there and replace it with this:<br>
 `.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio torchtext functorch xformers -y

@@ -17,7 +17,7 @@
 - [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-directml)
 - Forge-Webui with ZLUDA
 - Forge-Webui with DirectML
-- Fooocus with ZLUDA
+- [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-zluda)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-directml)
 - SD.Next with ZLUDA
 - Shark Studio from Nod.ai

@@ -275,7 +275,7 @@ There right click the `model_management.py` and edit it with Notepad or Notepad+
 `try:
     print("Device:", get_torch_device_name(get_torch_device()))
 except:
-    print("Could not pick default device.")`
+    print("Could not pick default device.")`<br>
 Change/Replace it to this:<br>
 `try:
     torch_device_name = get_torch_device_name(get_torch_device())
@@ -297,7 +297,8 @@ Change/Replace it to this:<br>
 
     print("Device:", torch_device_name)
 except:
-    print("Could not pick default device.")`
+    print("Could not pick default device.")`<br>
+
 Then save and close the File.<br>
 
 6. Dont launch Fooocus, proceed with the ZLUDA setup.<br>

@@ -226,7 +226,7 @@ Then rename the File and change the .txt to .bat<br>
 ***
 
 ## [AMD] Fooocus with DirectML
-**Install Automatic1111 Directml Fork on Windows:**<br>
+**Install Fooocus for AMD on Windows with DirectML:**<br>
 GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 

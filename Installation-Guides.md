@@ -272,10 +272,11 @@ It has an Update script so it will always check and apply updates at every launc
 4. Now go into the `Fooocus\ldm_patched\modules` Folder<br>
 There right click the `model_management.py` and edit it with Notepad or Notepad++.<br>
 5. in the Script at line 259-262 it looks like this:<br>
-`try:
+```try:
     print("Device:", get_torch_device_name(get_torch_device()))
 except:
-    print("Could not pick default device.")`<br>
+    print("Could not pick default device.")```
+<br>
 Change/Replace it to this:<br>
 try:
     torch_device_name = get_torch_device_name(get_torch_device())

@@ -6,7 +6,7 @@
 
 - [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - Forge-Webui
-- [Comfyui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-comfyui-webui)
+- [Comfyui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-comfyui)
 - Fooocus
 
 ## AMD Install Guides:

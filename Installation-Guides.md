@@ -280,7 +280,7 @@ except:
 `
 <br>
 Change/Replace it to this:<br>
-```
+``
 try:
     torch_device_name = get_torch_device_name(get_torch_device())
     if "[ZLUDA]" in torch_device_name:
@@ -300,7 +300,7 @@ try:
     print("Device:", torch_device_name)
 except:
     print("Could not pick default device.")
-```
+``
 
 6. Dont launch Fooocus, proceed with the ZLUDA setup.<br>
 

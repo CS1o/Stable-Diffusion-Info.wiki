@@ -51,6 +51,14 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 
 ***
 
+[NVIDIA] ComfyUI Webui
+Download the latest ComfyUI build from here:
+https://github.com/comfyanonymous/ComfyUI/releases/download/latest/ComfyUI_windows_portable_nvidia_cu121_or_cpu.7z
+
+Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the installation and to start ComfyUI in general.
+
+***
+
 ## [AMD] Automatic1111 with ZLUDA<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>

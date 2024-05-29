@@ -76,6 +76,7 @@ Unzip the File into a Folder and launch the **run.bat** to start the installatio
 There are also two Presets which can be launched by running **run_anime.bat** and **run_realistic.bat**
 
 ***
+***
 
 ## [AMD] Automatic1111 with ZLUDA<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>

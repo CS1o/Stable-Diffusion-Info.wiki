@@ -6,7 +6,7 @@
 
 - [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-comfyui)
-- [Forge-Webui]
+- [Forge-Webui](https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch21.7z)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-fooocus)
 
 ## AMD Install Guides:
@@ -63,7 +63,7 @@ Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the 
 Download the latest Forge-Webui build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch21.7z<br>
 
-Unzip the File into a Folder and launch the **update.bat** to update and then the **run.bat** to start the installation and to start Forge-Webui<br>
+Unzip the File into a Folder and launch the **update.bat** to update and then the **run.bat** to start the installation and to start Forge-Webui.<br>
 Always make sure to update once in a while to get bugs fixed and new features.
 
 ***

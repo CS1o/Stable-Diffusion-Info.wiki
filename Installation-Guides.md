@@ -229,7 +229,7 @@ Then rename the File and change the .txt to .bat<br>
 **Install Fooocus for AMD on Windows with DirectML:**<br>
 GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
-
+Its not recommended to use Fooocus with DirectML as its only using large SDXL models. Better use any Zluda Webui Version or Auto1111 with DirectML.<br>
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:

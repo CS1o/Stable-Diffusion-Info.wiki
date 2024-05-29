@@ -239,7 +239,7 @@ https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
 3. Copy and paste the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
 4. Now you need to edit the 3 .bat files in there. You can do that with Notepad or Notepad++.<br>
-Right click the run.bat and edit it, Delete everything in there and replace it with this:
+Right click the run.bat and edit it, Delete everything in there and replace it with this:<br>
 `.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio torchtext functorch xformers -y
 .\python_embeded\python.exe -m pip install torch-directml
 .\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml

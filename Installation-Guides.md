@@ -240,16 +240,16 @@ It has an Update script so it will always check and apply updates at every launc
 3. Copy and paste the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
 4. Now you need to edit the 3 .bat files in there. You can do that with Notepad or Notepad++.<br>
 Right click the run.bat and edit it, Delete everything in there and replace it with this:
-`.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio torchtext functorch xformers -y`
-`.\python_embeded\python.exe -m pip install torch-directml`
-`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml`
-`pause`<br>
+`.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio torchtext functorch xformers -y
+.\python_embeded\python.exe -m pip install torch-directml
+.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml
+pause`<br>
 For the run_anime.bat replace everything with:<br>
-`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml --preset anime`
-`pause`<br>
+`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml --preset anime
+pause`<br>
 for the run_realistic.bat replace everything with:<br>
-`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml --preset realistic`
-`pause`<br>
+`.\python_embeded\python.exe -s Fooocus\entry_with_update.py --directml --preset realistic
+pause`<br>
 6. After that save and launch the run.bat File inside the Fooocus folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 

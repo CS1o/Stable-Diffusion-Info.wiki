@@ -271,7 +271,7 @@ It has an Update script so it will always check and apply updates at every launc
 3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
 4. Now go into the `Fooocus\ldm_patched\modules` Folder<br>
 There right click the `model_management.py` and edit it with Notepad or Notepad++.<br>
-5. in the Script at line `259-262` it looks like this:<br>
+5. in the Script at line `256-259` it looks like this:<br>
 
 ```
 try:

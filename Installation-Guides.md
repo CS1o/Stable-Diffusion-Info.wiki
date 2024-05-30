@@ -64,6 +64,13 @@ https://github.com/comfyanonymous/ComfyUI/releases/download/latest/ComfyUI_windo
 
 Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the installation and to start ComfyUI in general.<br>
 
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+Then right click the file and edit it with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
+`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`<br>
+Then save and relaunch the Start-Comfyui.bat<br>
+
 ***
 
 ## [NVIDIA] Forge-Webui
@@ -252,6 +259,13 @@ in Win11 View > Show > File Name Extensions<br>
 Then rename the File and change the .txt to .bat<br>
 5. Move the **Start-ComfyUI-DirectML.bat** into the ComfyUI Folder.<br>
 6. Launch the **Start-ComfyUI-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+Then right click the file and edit it with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
+`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`<br>
+Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
 

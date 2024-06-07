@@ -30,7 +30,7 @@ Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even I
 
 ### GPUs Supported by DirectML: Nearly every AMD GPU and IGPU.<br>
 
-**ZLUDA:** ZLUDA lets you run unmodified CUDA applications with near-native performance on AMD GPUs on Windows.<br>
+**ZLUDA:** ZLUDA lets you run unmodified CUDA applications with near-native performance on AMD GPUs.<br>
 Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows.<br>
 Its faster and uses alot less VRAM compared to DirectML.<br>
 

@@ -374,7 +374,7 @@ Copy these two files to *python_embeded\Lib\site-packages\torch\lib* and overwri
 
 6. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
-_**VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then on the Right at **STYLE** DISABLE **Fooocus V2**.**_
+_**VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then on the Right at **STYLE,** DISABLE **Fooocus V2**.**_
 _**If not it will crash.**_
 
 ***

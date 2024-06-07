@@ -24,7 +24,7 @@
 
 ***
 
-## Difference of DirectML vs ZLUDA:
+## [AMD] Difference of DirectML vs ZLUDA:
 **DirectML:** Its Microsofts backend for Machine Learning (ML) on Windows. DirectML provides GPU acceleration for common machine learning tasks across a broad range of supported hardware and drivers, including all DirectX 12-capable GPUs.<br>
 Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even IGPUs.<br>
 

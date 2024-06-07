@@ -91,7 +91,7 @@ Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the 
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
-`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`<br>
+`base_path: C:\SD-Zluda\stable-diffusion-webui-amdgpu`<br>
 Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
@@ -251,7 +251,7 @@ Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
-`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`<br>
+`base_path: C:\SD-Zluda\stable-diffusion-webui-amdpgu`<br>
 Then save and relaunch the Start-Comfyui.bat<br>
 
 ***

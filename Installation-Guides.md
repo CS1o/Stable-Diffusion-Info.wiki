@@ -128,7 +128,7 @@ Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 Dont use the same if you had installed the DirectML webui before.<br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
-`git clone https://github.com/lshqqytiger/stable-diffusion-webui-directml && cd stable-diffusion-webui-directml && git submodule init && git submodule update`<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --medvram-sdxl --update-check --skip-ort`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
@@ -177,12 +177,12 @@ to remove the nvidia stuff.
 C:\Ai\
 2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
-`git clone https://github.com/lshqqytiger/stable-diffusion-webui-directml && cd stable-diffusion-webui-directml && git submodule init && git submodule update`<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml --medvram --opt-sub-quad-attention --opt-split-attention --no-half-vae --upcast-sampling`<br>
 - If your GPU has only **8GB** VRAM or less and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
 - **RX 5xxx** cards additional need: `--no-half`<br>
-6. After that save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
+6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
 ***

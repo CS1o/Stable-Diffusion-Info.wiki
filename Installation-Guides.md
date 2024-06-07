@@ -25,7 +25,26 @@
 ***
 
 ## Difference of DirectML vs ZLUDA:
+**DirectML:** Its Microsofts backend for Machine Learning (ML) on Windows. DirectML provides GPU acceleration for common machine learning tasks across a broad range of supported hardware and drivers, including all DirectX 12-capable GPUs.<br>
+Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even IGPUs.<br>
 
+GPUs Supported: Nearly every AMD GPU and IGPU.<br>
+
+**ZLUDA:** ZLUDA lets you run unmodified CUDA applications with near-native performance on AMD GPUs on Windows.<br>
+Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows.<br>
+Its faster and uses alot less VRAM compared to DirectML.<br>
+
+GPUs Supported by this Guide:
+VEGA 56, Vega 64, Radeon Vii,<br>
+RX 5600XT, 5700XT,<br>
+RX 6600, XT, S, M,<br>
+RX 6700, 6750, XT, S, M,<br>
+RX 6800, XT, S, M,<br>
+RX 6900, 6950, XT, S, M,<br>
+RX 7600, XT, S, M,<br>
+RX 7700, XT, S, M,<br>
+RX 7800, XT, M,<br>
+RX 7900, XTX, XT, GRE, M,<br>
 
 ***
 ## Preparation:

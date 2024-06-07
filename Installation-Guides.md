@@ -35,8 +35,8 @@ Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows.<br
 Its faster and uses alot less VRAM compared to DirectML.<br>
 
 ### GPUs Supported by ZLUDA in this Guide:<br>
-AMD 680M-APU
-AMD 780M-APU
+AMD 680M-APU<br>
+AMD 780M-APU<br>
 RX VEGA 56, Vega 64, Radeon Vii,<br>
 RX 5600XT, 5700XT,<br>
 RX 6600, XT, S, M,<br>

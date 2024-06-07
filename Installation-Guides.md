@@ -34,6 +34,8 @@ Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even I
 Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows.<br>
 Its faster and uses alot less VRAM compared to DirectML.<br>
 
+### **ZLUDA is the recommended Version for anyone with a supported card.**
+
 ### GPUs Supported by ZLUDA in this Guide:<br>
 AMD 680M-APU<br>
 AMD 780M-APU<br>

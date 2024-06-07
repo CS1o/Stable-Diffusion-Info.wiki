@@ -34,7 +34,7 @@ GPUs Supported: Nearly every AMD GPU and IGPU.<br>
 Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows.<br>
 Its faster and uses alot less VRAM compared to DirectML.<br>
 
-GPUs Supported by this Guide:
+GPUs Supported by this Guide:<br>
 VEGA 56, Vega 64, Radeon Vii,<br>
 RX 5600XT, 5700XT,<br>
 RX 6600, XT, S, M,<br>

@@ -137,7 +137,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 **Getting Zluda to run:**<br>
 1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
 Dont check the Pro Driver.<br>
-2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
+2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
@@ -223,7 +223,7 @@ Then rename the File and change the .txt to .bat<br>
 
 1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
 Dont check the Pro Driver.<br>
-2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/
+2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>

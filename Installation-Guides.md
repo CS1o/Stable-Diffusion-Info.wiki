@@ -99,8 +99,8 @@ Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
 
-## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
-**Install Automatic1111 Webui for Nvidia GPUs on Windows**
+## [NVIDIA] StableSwarmUI (Comfyui with better UI)
+**Install StableSwarmUI for Nvidia GPUs on Windows**
 
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 

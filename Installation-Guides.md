@@ -99,6 +99,22 @@ Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
 
+## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
+**Install Automatic1111 Webui for Nvidia GPUs on Windows**
+
+[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
+C:\Ai\
+2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/Stability-AI/StableSwarmUI`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Go into the StableSwarmUI folder and run the `launch-windows.bat`
+6. It can take a while for the installation. The Ui should open in your Browser when its ready.
+
+***
+
 ## [NVIDIA] Forge-Webui
 Download the latest Forge-Webui build from here:<br>
 **Warning:** Forge will change drastically in the coming Update and wont work for daily usage anymore. Its then only for experimental stuff.

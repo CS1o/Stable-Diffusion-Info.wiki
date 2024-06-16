@@ -6,7 +6,7 @@
 
 - [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-comfyui)
-- [StableSwarmUI]
+- [StableSwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-stableswarmui-comfyui-with-better-ui)
 - [Forge-Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-forge-webui)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-fooocus)
 

@@ -95,7 +95,7 @@ If you want to link all models from an other Webui you can do that by renaming t
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
 `base_path: C:\SD-Zluda\stable-diffusion-webui-amdgpu`<br>
-Then save and relaunch the Start-Comfyui.bat<br>
+Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
 

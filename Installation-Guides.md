@@ -90,6 +90,14 @@ https://github.com/comfyanonymous/ComfyUI/releases/download/latest/ComfyUI_windo
 
 Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the installation and to start ComfyUI in general.<br>
 
+**Getting ComfyUI-Manager:**<br>
+1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Relaunch the **run_nvidia_gpu.bat**
+
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
@@ -99,7 +107,7 @@ Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
 
-## [NVIDIA] StableSwarmUI (Comfyui with better UI)
+## [NVIDIA] StableSwarmUI (ComfyUI with better UI)
 **Install StableSwarmUI for Nvidia GPUs on Windows**
 
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)

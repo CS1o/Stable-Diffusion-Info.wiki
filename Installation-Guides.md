@@ -275,6 +275,14 @@ Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite
 6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
+**Getting ComfyUI-Manager:**<br>
+1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Relaunch the **Start-ComfyUI.bat**
+
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
@@ -310,6 +318,14 @@ in Win11 View > Show > File Name Extensions<br>
 Then rename the File and change the .txt to .bat<br>
 5. Move the **Start-ComfyUI-DirectML.bat** into the ComfyUI Folder.<br>
 6. Launch the **Start-ComfyUI-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+**Getting ComfyUI-Manager:**<br>
+1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Relaunch the **Start-ComfyUI-DirectML.bat**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>

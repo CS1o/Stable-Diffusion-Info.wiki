@@ -132,6 +132,7 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
 Dont run the **update.bat**, as this can cause the Webui to change to the experimental version.
+If you want to revert to the latest working Forge build. You have to run `git checkout 29be1da` inside the forge folder.
 ***
 
 ## [NVIDIA] Fooocus

@@ -153,7 +153,7 @@ Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
-**Getting the Auto1111 Directml Fork:**
+**Getting the Autoamatic1111 AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
 Dont use the same if you had installed the DirectML webui before.<br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.

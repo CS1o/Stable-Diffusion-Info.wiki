@@ -165,7 +165,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
 **Getting Zluda to run:**<br>
-1. Install AMD HIP SDK 5.7.1 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
+1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
 2. Download the latest Stable build of ZLUDA as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>

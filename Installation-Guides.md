@@ -56,6 +56,7 @@ RX 7900, XTX, XT, GRE, M,<br>
 
 ***
 ## Preparation:
+Make sure your Graphics Card Driver is updated.
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"
@@ -192,7 +193,7 @@ There Type cmd and hit enter.Then type and run these three commands on by one:<b
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
-5. Launch the webui-user.bat. It will open in your default Browser.<br>
+5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 If you want to link all models from an other Webui you can do that by adding `--ckpt-dir "Path/to/models/stable-diffusion" --lora-dir "Path/to/models/lora" --controlnet-dir "..." --embeddings-dir "..."` to the webui-user.bat, at the line set COMMANDLINE_ARGS=
@@ -222,7 +223,7 @@ C:\Ai\
 - If your GPU has only **8GB** VRAM or less and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
 - **RX 5xxx** cards additional need: `--no-half`<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
-After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
 
 ***
 
@@ -409,7 +410,7 @@ Then you copy and paste this command:<br>
 7. Press enter, let it load and after its done you can close the cmd and proceed with the ZLUDA setup.<br>
 
 **Setting up Zluda:**<br>
-**Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
+**Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
@@ -475,5 +476,82 @@ for the ****run_realistic.bat**** replace everything with:<br>
 pause`<br>
 6. After that save and launch the ****run.bat**** File inside the Fooocus folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+***
+
+## [AMD] Forge-Webui with ZLUDA<br>
+**Install Forge on AMD Windows with Zluda:**<br>
+*For Advanced Users*<br>
+GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
+Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+
+**Getting the Forge-Webui AMD Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--zluda`<br>
+6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
+7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+
+**Setting up Zluda:**<br>
+**Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
+
+1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
+Dont check the Pro Driver.<br>
+2. Download the latest ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
+Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
+
+3. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+
+4. If your GPU is below a RX 6800, you need to do the following steps:<br>
+For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
+For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
+4.5 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+**Important** Restart your PC after this Step before proceeding.<br>
+
+4.6 ONLY for RX580 Users:<br>
+Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+
+5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
+**Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
+
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
+```
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set COMMANDLINE_ARGS=--zluda
+
+@REM Uncomment following code to reference an existing A1111 checkout.
+set A1111_HOME=D:/Programme/AI-Zeug/stable-diffusion-webui-directml
+@REM
+@REM set VENV_DIR=%A1111_HOME%/venv
+set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
+--ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
+--hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
+--embeddings-dir %A1111_HOME%/embeddings ^
+--vae-dir %A1111_HOME%/models/vae ^
+--controlnet-dir %A1111_HOME%/models/controlnet ^
+--lora-dir %A1111_HOME%/models/Lora
+
+call webui.bat
+```
 
 ***

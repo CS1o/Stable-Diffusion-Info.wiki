@@ -42,7 +42,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 ### GPUs Supported by ZLUDA in this Guide:<br>
 AMD 680M-APU<br>
 AMD 780M-APU<br>
-RX 580 8GB
+RX 580 8GB,<br>
 RX VEGA 56, Vega 64, Radeon Vii,<br>
 RX 5600, XT,<br>
 RX 5700, XT,<br>

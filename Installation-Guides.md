@@ -23,7 +23,6 @@
 - SD.Next with ZLUDA (soon)
 - AMD Shark Studio
 - Forge-Webui with ZLUDA
-- Forge-Webui with DirectML
 
 ***
 
@@ -65,7 +64,7 @@ In the first screen check "Add Python to Path"
 ## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -112,7 +111,7 @@ Then relaunch the run_nvidia_gpu.bat<br>
 ## [NVIDIA] StableSwarmUI (ComfyUI with better UI)
 **Install StableSwarmUI for Nvidia GPUs on Windows**
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -154,7 +153,7 @@ There are also two Presets which can be launched by running **run_anime.bat** an
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 **Getting the Autoamatic1111 AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
@@ -211,7 +210,7 @@ open up a cmd and type
 `pip cache purge`
 to remove the nvidia stuff.
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -233,7 +232,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 **Getting ComfyUI Zluda Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
@@ -316,7 +315,7 @@ Then save and relaunch the Start-Comfyui.bat<br>
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -361,7 +360,7 @@ Then save and relaunch the Start-Comfyui.bat<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -454,7 +453,7 @@ _**If not it will crash!**_
 GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 Its not recommended to use Fooocus with DirectML as its only using large SDXL models. Better use any Zluda Webui Version or Auto1111 with DirectML.<br>
-[Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\

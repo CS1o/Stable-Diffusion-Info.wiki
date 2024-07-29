@@ -184,6 +184,13 @@ There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
+4.6 ONLY for RX580 Users:<br>
+Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+
 5. Launch the webui-user.bat. It will open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
@@ -269,6 +276,13 @@ For AMD 780M-APU you need to follow the steps here: https://github.com/likelovew
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
+
+4.6 ONLY for RX580 Users:<br>
+Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
 5. Go into the `C:\ZLUDA\` Folder.<br>
 There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
@@ -413,6 +427,13 @@ For AMD 780M-APU you need to follow the steps here: https://github.com/likelovew
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
+
+4.6 ONLY for RX580 Users:<br>
+Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
 5. Go into the `C:\ZLUDA\` Folder.<br>
 There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>

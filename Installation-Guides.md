@@ -43,6 +43,7 @@ AMD 680M-APU<br>
 AMD 780M-APU<br>
 RX 580 8GB,<br>
 RX VEGA 56, Vega 64, Radeon Vii,<br>
+RX 5500, XT,<br>
 RX 5600, XT,<br>
 RX 5700, XT,<br>
 RX 6600, XT, S, M,<br>
@@ -151,7 +152,7 @@ There are also two Presets which can be launched by running **run_anime.bat** an
 ## [AMD] Automatic1111 with ZLUDA<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
-GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
+GPUs Supported: AMD VEGA, Vii, APUs, RX5500XT, RX5600XT, 5700XT, RX 6600, 7700S and all above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)

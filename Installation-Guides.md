@@ -187,17 +187,17 @@ There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
-4.6 ONLY for RX580 Users:<br>
+5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
+**Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
+
+Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter.Then type and run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
-5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
-**Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
-
-If you want to link all models from an other Webui you can do that by adding `--ckpt-dir "Path/to/models/stable-diffusion" --lora-dir "Path/to/models/lora" --controlnet-dir "..." --embeddings-dir "..."` to the webui-user.bat, at the line set COMMANDLINE_ARGS=
+[Sitenote] If you want to link all models from an other Webui you can do that by adding `--ckpt-dir "Path/to/models/stable-diffusion" --lora-dir "Path/to/models/lora" --controlnet-dir "..." --embeddings-dir "..."` to the webui-user.bat, at the line set COMMANDLINE_ARGS=
 
 ***
 
@@ -280,13 +280,6 @@ There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
-4.6 ONLY for RX580 Users:<br>
-Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter.Then type and run these three commands on by one:<br>
-`venv\scripts\activate`<br>
-`pip uninstall torch torchvision torchaudio -y`<br>
-`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
-
 5. Go into the `C:\ZLUDA\` Folder.<br>
 There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
 Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
@@ -294,6 +287,14 @@ Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite
 
 6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
+
+Additional Step ONLY for RX580 Users:<br>
+Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+Then do Step 5 again. After that launch the **Start-Comfuyi.bat** again.
 
 **Getting ComfyUI-Manager:**<br>
 1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>

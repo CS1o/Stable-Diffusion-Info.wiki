@@ -57,7 +57,7 @@ RX 7900, XTX, XT, GRE, M,<br>
 
 ***
 ## Preparation:
-Make sure your Graphics Card Driver is updated.
+Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"

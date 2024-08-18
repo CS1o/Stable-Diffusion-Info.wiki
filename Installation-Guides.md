@@ -113,8 +113,8 @@ Then relaunch the run_nvidia_gpu.bat<br>
 ## [NVIDIA] SwarmUI (ComfyUI with better UI)
 **Install SwarmUI for Nvidia GPUs on Windows**
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
-Note: if you're on Windows 10, you may need to manually install [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (on Windows 11 this is automated).
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)<br>
+Note: if you're on Windows 10, you may need to manually install [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (on Windows 11 this is automated).<br>
 
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -125,14 +125,14 @@ C:\Ai\
 5. Go into the StableSwarmUI folder and run the `launch-windows.bat`
 6. It can take a while for the installation. The Ui should open in your Browser when its ready.
 
-Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:
-If you want to link all models from an other Webui you can do that by:
-going into the SwarmUI\dlbackend\comfy\ComfyUI folder.
-there rename the extra_model_paths.example.yaml to extra_model_paths.yaml
-Then right click the file and edit it with Notepad or Notepad++.
-If you have Automatic1111 installed you only need to change the base_path line like in my Example that links to the Auto1111 Webui:
-base_path: C:\AI\stable-diffusion-webui
-Then relaunch the run_nvidia_gpu.bat
+Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:<br>
+If you want to link all models from an other Webui you can do that by:<br>
+going into the SwarmUI\dlbackend\comfy\ComfyUI folder.<br>
+there rename the extra_model_paths.example.yaml to extra_model_paths.yaml<br>
+Then right click the file and edit it with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the base_path line like in my Example that links to the Auto1111 Webui:<br>
+base_path: C:\AI\stable-diffusion-webui<br>
+Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
 

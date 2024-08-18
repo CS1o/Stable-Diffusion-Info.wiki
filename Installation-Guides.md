@@ -125,6 +125,15 @@ C:\Ai\
 5. Go into the StableSwarmUI folder and run the `launch-windows.bat`
 6. It can take a while for the installation. The Ui should open in your Browser when its ready.
 
+Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:
+If you want to link all models from an other Webui you can do that by:
+going into the SwarmUI\dlbackend\comfy\ComfyUI folder.
+there rename the extra_model_paths.example.yaml to extra_model_paths.yaml
+Then right click the file and edit it with Notepad or Notepad++.
+If you have Automatic1111 installed you only need to change the base_path line like in my Example that links to the Auto1111 Webui:
+base_path: C:\AI\stable-diffusion-webui
+Then relaunch the run_nvidia_gpu.bat
+
 ***
 
 ## [NVIDIA] Forge-Webui
@@ -138,6 +147,32 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/pre
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
 Dont run the **update.bat**, as this can cause the Webui to change to the latest experimental version.<br>
 If you want to revert to the latest working Forge build. You have to run `git checkout 29be1da` inside the forge folder.<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
+```
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set COMMANDLINE_ARGS=
+
+@REM Uncomment following code to reference an existing A1111 checkout.
+set A1111_HOME=C:/AI/stable-diffusion-webui
+@REM
+@REM set VENV_DIR=%A1111_HOME%/venv
+set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
+--ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
+--hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
+--embeddings-dir %A1111_HOME%/embeddings ^
+--vae-dir %A1111_HOME%/models/vae ^
+--controlnet-dir %A1111_HOME%/models/controlnet ^
+--lora-dir %A1111_HOME%/models/Lora
+
+call webui.bat
+```
+
 ***
 
 ## [NVIDIA] Fooocus

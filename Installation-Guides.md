@@ -122,13 +122,13 @@ C:\Ai\
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/mcmonkeyprojects/SwarmUI.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Go into the StableSwarmUI folder and run the `launch-windows.bat`
-6. It can take a while for the installation. The Ui should open in your Browser when its ready.
+5. Go into the StableSwarmUI folder and run the **launch-windows.bat**<br>
+6. It can take a while for the installation. The Ui should open in your Browser when its ready.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:**<br>
 If you want to link all models from an other Webui you can do that by:<br>
 going into the _SwarmUI\dlbackend\comfy\ComfyUI_ folder.<br>
-there rename the **extra_model_paths.example.yaml** to **extra_model_paths.yaml**<br>
+there rename the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the base_path line <br>
 like in my Example that links to my Auto1111 Webui:`base_path: C:\AI\stable-diffusion-webui`<br>

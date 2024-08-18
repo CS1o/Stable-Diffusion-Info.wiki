@@ -6,7 +6,7 @@
 
 - [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-comfyui)
-- [StableSwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-stableswarmui-comfyui-with-better-ui)
+- [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-stableswarmui-comfyui-with-better-ui)
 - [Forge-Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-forge-webui)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-fooocus)
 
@@ -16,8 +16,8 @@
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-directml)
 - [Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda)
 - [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-directml)
-- [StableSwarmUI with ZLUDA] (soon)
-- [StableSwarmUI with DirectML] (soon)
+- [SwarmUI with ZLUDA] (soon)
+- [SwarmUI with DirectML] (soon)
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-zluda)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-directml)
 - SD.Next with ZLUDA (soon)
@@ -41,7 +41,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 ### GPUs Supported by ZLUDA in this Guide:<br>
 AMD 680M-APU<br>
 AMD 780M-APU<br>
-RX 580 8GB,<br>
+RX 570, 580 8GB,<br>
 RX VEGA 56, Vega 64, Radeon Vii,<br>
 RX 5500, XT,<br>
 RX 5600, XT,<br>
@@ -110,8 +110,8 @@ Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
 
-## [NVIDIA] StableSwarmUI (ComfyUI with better UI)
-**Install StableSwarmUI for Nvidia GPUs on Windows**
+## [NVIDIA] SwarmUI (ComfyUI with better UI)
+**Install SwarmUI for Nvidia GPUs on Windows**
 
 Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)
 

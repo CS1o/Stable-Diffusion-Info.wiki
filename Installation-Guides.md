@@ -127,11 +127,11 @@ C:\Ai\
 
 **Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:**<br>
 If you want to link all models from an other Webui you can do that by:<br>
-going into the SwarmUI\dlbackend\comfy\ComfyUI folder.<br>
-there rename the extra_model_paths.example.yaml to extra_model_paths.yaml<br>
+going into the _SwarmUI\dlbackend\comfy\ComfyUI_ folder.<br>
+there rename the **extra_model_paths.example.yaml** to **extra_model_paths.yaml**<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the base_path line <br>
-like in my Example that links to my A1111 Webui:`base_path: C:\AI\stable-diffusion-webui`<br>
+like in my Example that links to my Auto1111 Webui:`base_path: C:\AI\stable-diffusion-webui`<br>
 Then relaunch the launch-windows.bat<br>
 
 ***

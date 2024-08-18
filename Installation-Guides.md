@@ -125,7 +125,7 @@ C:\Ai\
 5. Go into the StableSwarmUI folder and run the `launch-windows.bat`
 6. It can take a while for the installation. The Ui should open in your Browser when its ready.
 
-Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:<br>
+**Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:**<br>
 If you want to link all models from an other Webui you can do that by:<br>
 going into the SwarmUI\dlbackend\comfy\ComfyUI folder.<br>
 there rename the extra_model_paths.example.yaml to extra_model_paths.yaml<br>

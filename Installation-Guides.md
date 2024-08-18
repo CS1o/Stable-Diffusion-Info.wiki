@@ -119,7 +119,7 @@ Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Insta
 C:\Ai\
 2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
-`git clone https://github.com/Stability-AI/StableSwarmUI`<br>
+`git clone https://github.com/mcmonkeyprojects/SwarmUI.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Go into the StableSwarmUI folder and run the `launch-windows.bat`
 6. It can take a while for the installation. The Ui should open in your Browser when its ready.

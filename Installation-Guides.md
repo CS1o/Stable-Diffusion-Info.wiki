@@ -21,7 +21,7 @@
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-zluda) (Currently Broken)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-directml)
 - SD.Next with ZLUDA (soon)
-- AMD Shark Studio
+- AMD Shark Studio (Currently Broken)
 - [Forge-Webui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-forge-webui-with-zluda)
 
 ***

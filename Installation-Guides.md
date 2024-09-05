@@ -272,7 +272,7 @@ The Installation can take a while and when its done, the Webui will autolaunch i
 
 ## [AMD] Comfyui with ZLUDA
 
-For an nearly full automated install follow the Install of PatientX Comfyui AMD Fork:<br>
+For an nearly full automated install follow the Guide of PatientX Comfyui AMD Fork:<br>
 https://github.com/patientx/ComfyUI-Zluda<br>
 
 If you want to use my manual Guide follow it below:<br>

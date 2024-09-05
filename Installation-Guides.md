@@ -271,6 +271,12 @@ The Installation can take a while and when its done, the Webui will autolaunch i
 ***
 
 ## [AMD] Comfyui with ZLUDA
+
+For an nearly full automated install follow the Install of PatientX Comfyui AMD Fork:<br>
+https://github.com/patientx/ComfyUI-Zluda<br>
+
+If you want to use my manual Guide follow it below:<br>
+
 **Install ComfyUI on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>

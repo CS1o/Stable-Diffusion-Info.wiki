@@ -589,7 +589,7 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
-If you get a missing GGUF module error, do this:<br>
+**5.1 If you get a missing GGUF module error, do this:<br>**
 Go into Forges folder. Then click into the File Explorer bar (not searchbar).<br>
 type cmd and hit enter<br>
 then run the following two commands one by one:<br>

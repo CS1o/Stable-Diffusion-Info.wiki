@@ -589,6 +589,14 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
+If you get a missing GGUF module error, do this:<br>
+Go into Forges folder. Then click into the File Explorer bar (not searchbar).<br>
+type cmd and hit enter<br>
+then run the following two commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip install gguf`<br>
+Then relaunch the webui-user.bat<br>
+
 Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu-forge folder and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter.Then type and run these three commands on by one:<br>

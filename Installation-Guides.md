@@ -221,7 +221,7 @@ For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.co
 For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
 For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
@@ -326,7 +326,7 @@ For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.co
 For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
 For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
@@ -484,7 +484,7 @@ For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.co
 For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
 For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
@@ -578,7 +578,7 @@ For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.co
 For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
 For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>

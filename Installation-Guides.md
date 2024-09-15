@@ -438,6 +438,26 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ***
 
+## [AMD] SwarmUI with DirectML
+**Install SwarmUI on AMD Windows with DirectML:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)<br>
+
+Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
+
+**Getting SwarmUI:**<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/mcmonkeyprojects/SwarmUI`<br>
+4. Press enter and after its done you can close the cmd. You should now have a SwarmUI folder. Press F5 to reload if its not visible.<br>
+5. Run the **launch-windows.bat**. It will open up in Browser. Click _1. Agree_, _2. select Yes, for AMD DirectML_ _3. Just Install_.<br>
+6. The installation can take a bit. After its done and launched in the browser your done.
+
+***
+
 ## [AMD] Fooocus with ZLUDA
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>

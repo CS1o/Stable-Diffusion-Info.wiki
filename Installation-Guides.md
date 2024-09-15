@@ -234,7 +234,7 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
 Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
@@ -344,7 +344,7 @@ Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite
 
 Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
@@ -521,7 +521,7 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
 4.6 ONLY for RX580 Users:<br>
 Go into the Fooocus\python_embeded folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter.Then type and run these commands on by one:<br>
+There Type cmd and hit enter and then run these commands on by one:<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
@@ -626,7 +626,7 @@ Then relaunch the webui-user.bat<br>
 
 Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu-forge folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter.Then type and run these three commands on by one:<br>
+There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>

@@ -176,7 +176,7 @@ call webui.bat
 
 ## [NVIDIA] Fooocus
 Download the latest Fooocus build from here:<br>
-https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
+https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Fooocus in general.<br>
 There are also two Presets which can be launched by running **run_anime.bat** and **run_realistic.bat**

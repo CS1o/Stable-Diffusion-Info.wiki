@@ -138,14 +138,15 @@ Then relaunch the launch-windows.bat<br>
 ## [NVIDIA] Forge-Webui
 Download the latest Forge-Webui build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch21.7z
+Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
+To update, launch the **update.bat**.<br>
 
-**Warning:** Forge will change drastically with the coming Updates and wont work for daily usage anymore. Then it will be only for experimental stuff.
+**Warning:** Forge will change drastically with the coming Updates and wont work for daily usage anymore. Then it will be only for experimental stuff.<br>
 However the latest working Version before the Change is linked here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>
-
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
 Dont run the **update.bat**, as this can cause the Webui to change to the latest experimental version.<br>
-If you want to revert to the latest working Forge build. You have to run `git checkout 29be1da` inside the forge folder.<br>
+If you want to revert to the latest working Forge build. You have to run `git checkout 29be1da` inside the Forge folder.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:

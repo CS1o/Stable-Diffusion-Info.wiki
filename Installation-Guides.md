@@ -17,7 +17,7 @@
 - [Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda)
 - [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-directml)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-swarmui-with-zluda)
-- [SwarmUI with DirectML] (soon)
+- [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-swarmui-with-directml)
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-zluda)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-directml)
 - SD.Next with ZLUDA (soon)

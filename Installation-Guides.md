@@ -45,7 +45,7 @@ RX VEGA 56, Vega 64, Radeon Vii,<br>
 RX 5500, XT,<br>
 RX 5600, XT,<br>
 RX 5700, XT,<br>
-RX 6600, XT, S, M,<br>
+RX 6600, 6650, XT, S, M,<br>
 RX 6700, 6750, XT, S, M,<br>
 RX 6800, XT, S, M,<br>
 RX 6900, 6950, XT, S, M,<br>

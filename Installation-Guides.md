@@ -411,6 +411,33 @@ Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
 
+## [AMD] SwarmUI with ZLUDA
+**Install SwarmUI on AMD Windows with Zluda:**<br>
+*For Advanced Users*<br>
+GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
+Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+
+Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#preparation)<br>
+
+Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
+
+**Getting SwarmUI:**<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/mcmonkeyprojects/SwarmUI`<br>
+4. Press enter and after its done you can close the cmd. You should now have a SwarmUI folder. Press F5 to reload if its not visible.<br>
+5. Run the **launch-windows.bat**. It will open up in Browser. Click _1. Agree_, _2. No, for Default install (not AMD)_. _3. Just Install_.<br>
+6. The installation can take a bit. After its done and launched in the browser, close the browser and the CMD.<br>
+7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into SwarmUI/Models/Stable-Diffusion.<br>
+
+**Seting up Comfyui with ZLUDA as backend for SwarmUI:**<br>
+1. For this you need to follow my [[AMD] Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda) Guide.
+2. After you succesfully installed Comfyui with ZLUDA you need to go into the _SwarmUI\dlbackend\comfy_ Folder. There delete the exsiting ComfyUI Folder and copy your new ComfyUI Folder into.
+3. When thats done you can launch the **launch-windows.bat** file in the SwarmUI Folder and your done.
+
+***
+
 ## [AMD] Fooocus with ZLUDA
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>

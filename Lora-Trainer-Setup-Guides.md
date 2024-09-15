@@ -1,8 +1,9 @@
-Lora Trainer Sezup Guides for Nvidia and AMD:
+# Lora Trainer Sezup Guides for Nvidia and AMD:
 
-Nvidia:
+
+## Nvidia Install Guides:
 - Kohya_ss
 - OneTrainer
 
-AMD:
+## AMD Install Guides:
 - OneTrainer with ZLUDA

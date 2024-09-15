@@ -16,7 +16,7 @@
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-directml)
 - [Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda)
 - [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-directml)
-- [[SwarmUI with ZLUDA]](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-swarmui-with-zluda)
+- [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-swarmui-with-zluda)
 - [SwarmUI with DirectML] (soon)
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-zluda)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-directml)

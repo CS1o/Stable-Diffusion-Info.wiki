@@ -431,7 +431,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 6. The installation can take a bit. After its done and launched in the browser, close the browser and the CMD.<br>
 7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into SwarmUI/Models/Stable-Diffusion.<br>
 
-**Seting up Comfyui with ZLUDA as backend for SwarmUI:**<br>
+**Setting up Comfyui with ZLUDA as backend for SwarmUI:**<br>
 1. For this you need to follow my [[AMD] Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda) Guide.
 2. After you succesfully installed Comfyui with ZLUDA you need to go into the _SwarmUI\dlbackend\comfy_ Folder. There delete the exsiting ComfyUI Folder and copy your new ComfyUI Folder into.
 3. When thats done you can launch the **launch-windows.bat** file in the SwarmUI Folder and your done.

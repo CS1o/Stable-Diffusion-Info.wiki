@@ -6,7 +6,7 @@
 - OneTrainer
 
 ## AMD Install Guides:
-- OneTrainer with ZLUDA
+- [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
 
 
 

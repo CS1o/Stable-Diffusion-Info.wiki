@@ -1,17 +1,7 @@
 # Welcome to the Stable-Diffusion-Info Wiki!
 
-## **Planned Setup Guides:**
-**Nvidia:**
-* Automatic1111's Stable Diffusion Webui
-* Comfyui
-* Webui-Forge
-* Fooocus
+## **To the Setup Guides:**
+- [Webui's for Nvidia GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-install-guides)
+- [Webui's for AMD GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-install-guides)
 
-**AMD:**
-* DirectML Fork of Automatic1111's Stable Diffusion Webui
-* ZLUDA Version of Auto1111 Directml
-* Comfyui with DirectML
-* Comfyui with ZLUDA
-* Shark Webui from Nod.ai
-
-## Usage:
+## To the Usage Guides:

@@ -67,3 +67,6 @@ There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+
+For training Loras with OneTrainer checkout this Guide on Civitai.com:<br>
+https://civitai.com/articles/4789/lazy-lora-making-with-onetrainer-and-ai-generation

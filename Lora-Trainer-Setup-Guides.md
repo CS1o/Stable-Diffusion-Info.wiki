@@ -61,7 +61,7 @@ Copy these two files to *OneTrainer\venv\Lib\site-packages\torch\lib* and overwr
 5. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**
 
-6. To get Auto Image Captioning working do the following:<br>
+6. To get Auto Image Captioning working, do the following:<br>
 You go into the OneTrainer Folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 Then you copy and paste these three commands one by one:<br>
 `venv\Scripts\activate.bat`<br>

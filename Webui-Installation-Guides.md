@@ -5,24 +5,24 @@
 ## Nvidia Install Guides:
 
 - [Automatic1111 Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
-- [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-comfyui)
-- [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
-- [Forge-Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-forge-webui)
-- [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#nvidia-fooocus)
+- [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)
+- [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
+- [Forge-Webui](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-webui)
+- [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)
 
 ## AMD Install Guides:
 
-- [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-zluda)
-- [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-automatic1111-with-directml)
-- [Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda)
-- [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-directml)
-- [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-swarmui-with-zluda)
-- [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-swarmui-with-directml)
-- [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-zluda)
-- [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-fooocus-with-directml)
+- [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
+- [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
+- [Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-zluda)
+- [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
+- [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
+- [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)
+- [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-zluda)
+- [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-directml)
 - SD.Next with ZLUDA (soon)
 - AMD Shark Studio (Currently Broken)
-- [Forge-Webui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-forge-webui-with-zluda)
+- [Forge-Webui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-zluda)
 
 ***
 

@@ -142,7 +142,7 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
 To update, launch the **update.bat**.<br>
 
-Old Forge Version:
+Old Forge Version:<br>
 **Warning:** Forge can change drastically with coming Updates and is for experimental stuff.<br>
 The old Forge Version before the big Change is linked here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>

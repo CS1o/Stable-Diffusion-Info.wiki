@@ -41,7 +41,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 **GPUs Supported by ZLUDA in this Guide:**<br>
 AMD 680M-APU<br>
 AMD 780M-APU<br>
-RX 570, 580 8GB,<br>
+RX 570, 580, 590 8GB,<br>
 RX VEGA 56, Vega 64, Radeon Vii,<br>
 RX 5500, XT,<br>
 RX 5600, XT,<br>
@@ -193,7 +193,11 @@ There are also two Presets which can be launched by running **run_anime.bat** an
 GPUs Supported: AMD VEGA, Vii, APUs, RX5500XT, RX5600XT, 5700XT, RX 6600, 7700S and all above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 **Getting the Autoamatic1111 AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
@@ -256,7 +260,11 @@ open up a cmd and type
 `pip cache purge`
 to remove the nvidia stuff.
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -284,7 +292,11 @@ https://github.com/patientx/ComfyUI-Zluda<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 **Getting ComfyUI Zluda Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
@@ -374,7 +386,11 @@ Then save and relaunch the Start-Comfyui.bat<br>
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -419,7 +435,11 @@ Then save and relaunch the Start-Comfyui.bat<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)<br>
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
 
@@ -445,7 +465,11 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)<br>
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
 
@@ -466,7 +490,11 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
@@ -595,7 +623,11 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+**Preparation:<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
 
 **Getting the Forge-Webui AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>

@@ -6,7 +6,7 @@
 
 ## **To the Lora Training Setup Guides:**
 - Lora Trainer for Nvidia GPUs (coming soon)
-- Lora Trainer for AMD GPUs (comming soon)
+- [Lora Trainer for AMD GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-install-guides)
 
 ## To the Usage Guides:
 Guides coming soon.

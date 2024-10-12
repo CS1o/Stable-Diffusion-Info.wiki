@@ -193,7 +193,7 @@ There are also two Presets which can be launched by running **run_anime.bat** an
 GPUs Supported: AMD VEGA, Vii, APUs, RX5500XT, RX5600XT, 5700XT, RX 6600, 7700S and all above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -260,7 +260,7 @@ open up a cmd and type
 `pip cache purge`
 to remove the nvidia stuff.
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -292,7 +292,7 @@ https://github.com/patientx/ComfyUI-Zluda<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -386,7 +386,7 @@ Then save and relaunch the Start-Comfyui.bat<br>
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -435,7 +435,7 @@ Then save and relaunch the Start-Comfyui.bat<br>
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -465,7 +465,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -490,7 +490,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
@@ -623,7 +623,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-**Preparation:<br>
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>

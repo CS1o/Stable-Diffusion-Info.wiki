@@ -25,6 +25,8 @@
 - [Forge-Webui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-zluda)
 
 ***
+[Troubleshooting Tips](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#troubleshooting-tips) before opening an Issue.
+***
 
 ## [AMD] Difference of DirectML vs ZLUDA:
 **DirectML:** Its Microsofts backend for Machine Learning (ML) on Windows. DirectML provides GPU acceleration for common machine learning tasks across a broad range of supported hardware and drivers, including all DirectX 12-capable GPUs.<br>
@@ -761,3 +763,5 @@ You can use these 3 files to replace them in torch folders of different webuis.<
 8. Check the PATH in System Environment Variables.
 Make sure only the %HIP_PATH%bin is listed there or the correct path to the HIP SDK ROCm Version you installed.
 9. Delete the venv and the .zluda folder if a Webui has it and relaunch the Webui.
+
+***

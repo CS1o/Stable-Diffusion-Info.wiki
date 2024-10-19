@@ -739,7 +739,7 @@ In the first screen check "Add Python to Path", and Optional in the last Screen 
 
 - Clear the Pip cache and the venv:
 Open up a CMD and type: `pip cache purge`
-- Delete the venv folder. Its in the webui's main folder and then relaunch the Webui.
+- Delete the venv folder. Its in the Webui's main folder and then relaunch the Webui.
 
 **Specific for AMD:**
 - Make sure the correct HIP SDK Version is installed.

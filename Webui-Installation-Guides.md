@@ -739,7 +739,7 @@ In the first screen check "Add Python to Path", and Optional in the last Screen 
 
 - Clear the Pip cache and the venv:
 Open up a CMD and type: `pip cache purge`
-- Delete the venv folder. Its in the Webui's main folder and then relaunch the Webui.
+- Delete the **venv** folder. Its in the Webui's main folder and then relaunch the Webui.
 
 **Specific for AMD:**
 - Make sure the correct HIP SDK Version is installed.
@@ -757,10 +757,10 @@ Open up a CMD and type: `pip cache purge`
 5. Download the correct ZLUDA Version depending on your installed HIP SDK Version.
 6. Extract the files into the C:\ZLUDA folder.
 7. There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
-Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
+Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>
 You can use these 3 files to replace them in torch folders of different webuis.<br>
 8. Check the PATH in System Environment Variables.
-Make sure only the %HIP_PATH%bin is listed there or the correct path to the HIP SDK ROCm Version you installed.
+Make sure only the `%HIP_PATH%bin` is listed there or the correct path to the HIP SDK ROCm Version you installed.
 9. Delete the venv and the .zluda folder if a Webui has it and relaunch the Webui.
 
 ***

@@ -737,10 +737,9 @@ For AMD: https://www.amd.com/en/support/download/drivers.html<br>
 - Python 3.10.11 64bit needs to be installed, download the setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first screen check "Add Python to Path", and Optional in the last Screen click "Disable Windows Path Lenght Limit"<br>
 
-- Clear the Pip cache:
+- Clear the Pip cache and the venv:
 Open up a CMD and type: `pip cache purge`
-
-- Delete the venv folder. Its in the webui's main folder.
+- Delete the venv folder. Its in the webui's main folder and then relaunch the Webui.
 
 **Specific for AMD:**
 - Make sure the correct HIP SDK Version is installed.

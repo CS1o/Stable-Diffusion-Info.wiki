@@ -221,6 +221,7 @@ Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
@@ -329,6 +330,7 @@ Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
@@ -545,6 +547,7 @@ Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
@@ -638,6 +641,7 @@ Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>

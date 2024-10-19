@@ -225,7 +225,7 @@ https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-**Important** Restart your PC after this Step before proceeding.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
@@ -333,7 +333,7 @@ https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-**Important** Restart your PC after this Step before proceeding.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
@@ -549,7 +549,7 @@ https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-**Important** Restart your PC after this Step before proceeding.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
@@ -642,7 +642,7 @@ https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0
 There copy and rename the `library` folder to `old_library`<br>
 3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-**Important** Restart your PC after this Step before proceeding.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
@@ -709,7 +709,7 @@ ALternative ROCm Libs can be found here: https://github.com/likelovewant/ROCmLib
 There copy and rename the `library` folder to `old_library`<br>
 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
-**Important** Restart your PC after these Steps before proceeding.<br>
+**Important:** Restart your PC after these Steps before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>

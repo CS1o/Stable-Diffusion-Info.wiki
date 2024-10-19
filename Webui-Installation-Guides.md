@@ -218,7 +218,7 @@ Dont check the Pro Driver.<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Check your GPUs GFX Version here: GPU GFX List<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
@@ -326,7 +326,7 @@ Dont check the Pro Driver.<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Check your GPUs GFX Version here: GPU GFX List<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
@@ -542,7 +542,7 @@ Dont check the Pro Driver.<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Check your GPUs GFX Version here: GPU GFX List<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
@@ -635,7 +635,7 @@ Dont check the Pro Driver.<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Check your GPUs GFX Version here: GPU GFX List<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
 https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
 3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>

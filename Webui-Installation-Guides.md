@@ -725,8 +725,8 @@ You can use these 3 files to replace them in torch folders of different webuis.<
 
 ***
 
-## Troubleshooting Tips:<br>**
-**Here are some stuff to check before opening up an Issue:<br>
+## Troubleshooting Tips:<br>
+**Here are some stuff to check before opening up an Issue:**<br>
 - Make sure your Graphics Card Driver is updated.<br>
 For NVIDIA: https://www.nvidia.com/en-us/drivers/<br>
 For AMD: https://www.amd.com/en/support/download/drivers.html<br>

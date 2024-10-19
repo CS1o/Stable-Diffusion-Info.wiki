@@ -210,26 +210,21 @@ Dont use the same if you had installed the DirectML webui before.<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
-**Getting Zluda to run:**<br>
+**Setting up Zluda**<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
-IF your GPU is **below a RX 6800**, you need to **skip to Step 3**.<br>
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
+2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-3.1 Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Leave every setting as it is when installing.<br>
-3.2 Download the compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.11cc5844514f93161e0e74387f04e2c537705a82/ZLUDA-windows-amd64.zip<br>
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
-For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+Check your GPUs GFX Version here: GPU GFX List<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
+https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
@@ -325,33 +320,28 @@ Then rename the File and change the .txt to .bat<br>
 **Important: If you already installed Automatic1111 Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
-IF your GPU is **below a RX 6800**, you need to **skip to Step 3**.<br>
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
+2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-3.1 Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Leave every setting as it is when installing.<br>
-3.2 Download the compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.11cc5844514f93161e0e74387f04e2c537705a82/ZLUDA-windows-amd64.zip<br>
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
-For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+Check your GPUs GFX Version here: GPU GFX List<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
+https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
 5. Go into the `C:\ZLUDA\` Folder.<br>
-There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
-Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
-Copy these two files to *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
+Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
+Copy these three files into *ComfyUI\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
 6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
@@ -546,39 +536,34 @@ Then you copy and paste this command:<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
-IF your GPU is **below a RX 6800**, you need to **skip to Step 3**.<br>
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
+2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-3.1 Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Leave every setting as it is when installing.<br>
-3.2 Download the compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.11cc5844514f93161e0e74387f04e2c537705a82/ZLUDA-windows-amd64.zip<br>
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
-For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+Check your GPUs GFX Version here: GPU GFX List<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
+https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 
-4.6 ONLY for RX580 Users:<br>
+4.1 ONLY for RX580 Users:<br>
 Go into the Fooocus\python_embeded folder and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter and then run these commands on by one:<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
 5. Go into the `C:\ZLUDA\` Folder.<br>
-There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
-Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
-Copy these two files to *python_embeded\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
+Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
+Copy these two three to *python_embeded\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
 6. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
@@ -644,24 +629,19 @@ Dont use the same if you had installed the DirectML webui before.<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
 
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
-IF your GPU is **below a RX 6800**, you need to **skip to Step 3**.<br>
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
+2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-3.1 Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Leave every setting as it is when installing.<br>
-3.2 Download the compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.11cc5844514f93161e0e74387f04e2c537705a82/ZLUDA-windows-amd64.zip<br>
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
-For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+Check your GPUs GFX Version here: GPU GFX List<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from here:<br>
+https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 **Important** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
@@ -711,3 +691,36 @@ call webui.bat
 ```
 
 ***
+
+## ROCm HIP SDK 5.7 with ZLUDA Setup:
+If you want to use HIP SDK 5.7 with ZLUDA you need to do the following steps:<br>
+1. Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
+Leave every setting as it is when installing.<br>
+
+2. Download the ROCm 5.7 compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.c0804ca624963aab420cb418412b1c7fbae3454b/ZLUDA-windows-rocm5-amd64.zip<br>
+Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA.<br>
+For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
+For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
+ALternative ROCm Libs can be found here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.5.7<br>
+
+3. Go into the `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+**Important** Restart your PC after these Steps before proceeding.<br>
+
+4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+
+5. Go into the `C:\ZLUDA\` Folder.<br>
+There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
+Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
+You can use these 3 files to replace them in torch folders of different webuis.<br>
+
+***
+
+## Troubleshooting Tips:
+
+Here are some stuff to check before opening up an Issue:

@@ -721,6 +721,25 @@ You can use these 3 files to replace them in torch folders of different webuis.<
 
 ***
 
-## Troubleshooting Tips:
+## Troubleshooting Tips:<br>
+**Here are some stuff to check before opening up an Issue:<br>
+- Make sure your Graphics Card Driver is updated.<br>
+For NVIDIA: https://www.nvidia.com/en-us/drivers/<br>
+For AMD: https://www.amd.com/en/support/download/drivers.html<br>
 
-Here are some stuff to check before opening up an Issue:
+- Git 64bit needs to be installed, download the setup.exe from here: https://git-scm.com/download/win<br>
+- Python 3.10.11 64bit needs to be installed, download the setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first screen check "Add Python to Path", and Optional in the last Screen click "Disable Windows Path Lenght Limit"<br>
+
+- Clear the Pip cache:
+Open up a CMD and type: `pip cache purge`
+
+- Delete the venv folder. Its in the webui's main folder.
+
+**Specific for AMD:
+- Make sure the correct HIP SDK Version is installed.
+- Make sure the Environment Path Settings are correct like stated in the ZLUDA Guides.
+- Make sure the correct ZLUDA Version is downloaded.
+- Make sure the correct ROCm library files are downloaded and replaced the old ones.
+- Make sure the Computer got rebooted at least one time before trying to generate an Image.
+- Make sure you let the Webui loading at least for 40 Minutes and relaunched when using a ZLUDA Guide.

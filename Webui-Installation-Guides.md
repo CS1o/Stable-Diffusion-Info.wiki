@@ -725,7 +725,7 @@ You can use these 3 files to replace them in torch folders of different webuis.<
 
 ***
 
-## Troubleshooting Tips:<br>
+## Troubleshooting Tips:<br>**
 **Here are some stuff to check before opening up an Issue:<br>
 - Make sure your Graphics Card Driver is updated.<br>
 For NVIDIA: https://www.nvidia.com/en-us/drivers/<br>
@@ -740,10 +740,24 @@ Open up a CMD and type: `pip cache purge`
 
 - Delete the venv folder. Its in the webui's main folder.
 
-**Specific for AMD:
+**Specific for AMD:**
 - Make sure the correct HIP SDK Version is installed.
 - Make sure the Environment Path Settings are correct like stated in the ZLUDA Guides.
 - Make sure the correct ZLUDA Version is downloaded.
 - Make sure the correct ROCm library files are downloaded and replaced the old ones.
 - Make sure the Computer got rebooted at least one time before trying to generate an Image.
 - Make sure you let the Webui loading at least for 40 Minutes and relaunched when using a ZLUDA Guide.
+
+**How to upgrade or downgrade ROCm and ZLUDA:**
+1. Uninstall all HIP SDK programms in the System control.
+2. Download the HIP SDK Verison you want to switch to and leave everything at default settings.
+3. Reboot the PC.
+4. Delete the content of the C:\ZLUDA folder so that its empty.
+5. Download the correct ZLUDA Version depending on your installed HIP SDK Version.
+6. Extract the files into the C:\ZLUDA folder.
+7. There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
+Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
+You can use these 3 files to replace them in torch folders of different webuis.<br>
+8. Check the PATH in System Environment Variables.
+Make sure only the %HIP_PATH%bin is listed there or the correct path to the HIP SDK ROCm Version you installed.
+9. Delete the venv and the .zluda folder if a Webui has it and relaunch the Webui.

@@ -39,21 +39,21 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 **ZLUDA is the recommended Version for anyone with a supported card.**
 
 **GPUs Supported by ZLUDA in this Guide:**<br>
-AMD 680M-APU<br>
-AMD 780M-APU<br>
-RX 570, 580, 590 8GB,<br>
-RX VEGA 56, Vega 64, Radeon Vii,<br>
-RX 5500, XT,<br>
-RX 5600, XT,<br>
-RX 5700, XT,<br>
-RX 6600, 6650, XT, S, M,<br>
-RX 6700, 6750, XT, S, M,<br>
-RX 6800, XT, S, M,<br>
-RX 6900, 6950, XT, S, M,<br>
-RX 7600, XT, S, M,<br>
-RX 7700, XT, S, M,<br>
-RX 7800, XT, M,<br>
-RX 7900, XTX, XT, GRE, M,<br>
+(gfx1035) AMD 680M-APU<br>
+(gfx1103) AMD 780M-APU<br>
+(gfx803) RX 570, 580, 590 8GB,<br>
+(gfx900) RX VEGA 56, Vega 64, (gfx906) Radeon Vii,<br>
+(gfx1012) RX 5500, XT,<br>
+(gfx1010) RX 5600, XT,<br>
+(gfx1010) RX 5700, XT,<br>
+(gfx1032) RX 6600, 6650, XT, S, M,<br>
+(gfx1031) RX 6700, 6750, XT, S, M,<br>
+(gfx1030) RX 6800, XT, S, M,<br>
+(gfx1030) RX 6900, 6950, XT, S, M,<br>
+(gfx1102) RX 7600, XT, S, M,<br>
+(gfx1101) RX 7700, XT, S, M,<br>
+(gfx1101) RX 7800, XT, M,<br>
+(gfx1100) RX 7900, XTX, XT, GRE, M,<br>
 
 ***
 ## Preparation:

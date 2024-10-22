@@ -737,11 +737,11 @@ For AMD: https://www.amd.com/en/support/download/drivers.html<br>
 - Python 3.10.11 64bit needs to be installed, download the setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first screen check "Add Python to Path", and Optional in the last Screen click "Disable Windows Path Lenght Limit"<br>
 
-- Clear the Pip cache and the venv:
-Open up a CMD and type: `pip cache purge`
-- Delete the **venv** folder. Its in the Webui's main folder and then relaunch the Webui.
+- Clear the Pip cache and the venv:<br>
+Open up a CMD and type: `pip cache purge`<br>
+- Delete the **venv** folder. Its in the Webui's main folder and then relaunch the Webui.<br>
 
-**Specific for AMD:**
+**Specific for AMD:**<br>
 - Make sure the correct HIP SDK Version is installed.
 - Make sure the Environment Path Settings are correct like stated in the ZLUDA Guides.
 - Make sure the correct ZLUDA Version is downloaded.
@@ -749,12 +749,13 @@ Open up a CMD and type: `pip cache purge`
 - Make sure the Computer got rebooted at least one time before trying to generate an Image.
 - Make sure you let the Webui loading at least for 40 Minutes and relaunched when using a ZLUDA Guide.
 
-**How to upgrade or downgrade ROCm and ZLUDA:**
+**How to upgrade or downgrade ROCm and ZLUDA:**<br>
 1. Uninstall all HIP SDK programms in the System control.
 2. Download the HIP SDK Verison you want to switch to and leave everything at default settings.
 3. Reboot the PC.
 4. Delete the content of the C:\ZLUDA folder so that its empty.
-5. Download the correct ZLUDA Version depending on your installed HIP SDK Version.
+5. Download the correct ZLUDA Version depending on your installed HIP SDK Version from here:
+https://github.com/lshqqytiger/ZLUDA/releases/<br>
 6. Extract the files into the C:\ZLUDA folder.
 7. There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
 Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>

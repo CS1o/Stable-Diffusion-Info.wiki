@@ -754,7 +754,7 @@ Open up a CMD and type: `pip cache purge`<br>
 2. Download the HIP SDK Verison you want to switch to and leave everything at default settings.
 3. Reboot the PC.
 4. Delete the content of the C:\ZLUDA folder so that its empty.
-5. Download the correct ZLUDA Version depending on your installed HIP SDK Version from here:
+5. Download the correct ZLUDA Version depending on your installed HIP SDK Version from here:<br>
 https://github.com/lshqqytiger/ZLUDA/releases/<br>
 6. Extract the files into the C:\ZLUDA folder.
 7. There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>

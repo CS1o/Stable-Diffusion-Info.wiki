@@ -147,7 +147,7 @@ To update, launch the **update.bat**.<br>
 Old Forge Version:<br>
 [_**Warning:** Forge can change drastically with coming Updates and is for experimental stuff.<br>_
 _The old Forge Version before the big Change is linked here:<br>_
-_https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>_
+https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>
 _Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>_
 _Dont run the **update.bat**, as this can cause the Webui to change to the latest experimental version.<br>_
 _If you want to revert to the latest working Forge build. You have to run `git checkout 29be1da` inside the Forge folder._]<br>

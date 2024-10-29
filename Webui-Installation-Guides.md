@@ -666,7 +666,7 @@ There Type cmd and hit enter and then run these three commands on by one:<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
-**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
 @echo off

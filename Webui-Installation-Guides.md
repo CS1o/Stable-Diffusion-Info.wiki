@@ -147,7 +147,7 @@ To update, launch the **update.bat**.<br>
 Old Forge Version:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>
 
-**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
 @echo off

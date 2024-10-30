@@ -140,9 +140,12 @@ Then relaunch the launch-windows.bat<br>
 
 ## [NVIDIA] Forge-Webui
 Download the latest Forge-Webui build from here:<br>
-https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch21.7z
+https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch21.7z<br>
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
 To update, launch the **update.bat**.<br>
+
+ReForge (Community Fork):
+https://github.com/Panchovix/stable-diffusion-webui-reForge<br>
 
 Old Forge Version:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>

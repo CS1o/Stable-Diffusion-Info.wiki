@@ -348,6 +348,12 @@ Copy these three files into *ComfyUI\venv\Lib\site-packages\torch\lib* and overw
 6. Launch the **Start-Comfuyi.bat**. The Webui opens in your default Browser and is ready to Generate!<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
+**If you get a NUMPY Error do the following:**<br>
+Install the Comfyui-Manager from below, then Click on Manager > Click on Install PIP Packages > type numpy==1.26.4 > Click OK and restart the server as prompted.<br>
+If you get a security warning you have to go into _ComfyUI/custom_nodes/Comfyui-Manager_ and there edit the config.ini.<br>
+Change the Security Level to Weak, then save and try install numpy again.<br>
+After that set the Security Level back to normal.<br>
+
 Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu folder and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter and then run these three commands on by one:<br>

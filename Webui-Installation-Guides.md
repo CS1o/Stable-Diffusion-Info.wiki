@@ -43,7 +43,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 **GPUs Supported by ZLUDA in this Guide:**<br>
 (gfx1035)  - AMD 680M-APU<br>
 (gfx1103)  - AMD 780M-APU<br>
-(gfx803)   - RX 570, 580, 590 8GB,<br>
+([gfx803](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup))   - RX 570, 580, 590 8GB,<br>
 (gfx900)   - RX VEGA 56, Vega 64, (gfx906) Radeon Vii,<br>
 (gfx1012)  - RX 5500, XT,<br>
 (gfx1010)  - RX 5600, XT,<br>
@@ -212,6 +212,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 
 **Setting up Zluda**<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
+If you have RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
 2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
@@ -279,6 +280,7 @@ The Installation can take a while and when its done, the Webui will autolaunch i
 ## [AMD] Comfyui with ZLUDA
 
 For an nearly full automated install follow the Guide of PatientX Comfyui AMD Fork:<br>
+Its made for ROCm 5.7 and RX580 works with it.
 https://github.com/patientx/ComfyUI-Zluda<br>
 
 **If you have a AMD RX 6000 or 7000 Series and want ROCm 6.1 support follow my manual Guide below:**<br>
@@ -544,6 +546,7 @@ Then you copy and paste this command:<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
+If you have RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
 2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
@@ -638,6 +641,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
 
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
+If you have RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
 2. Download the latest ZLUDA build for ROCm 6 as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
@@ -703,6 +707,18 @@ call webui.bat
 ***
 
 ## ROCm HIP SDK 5.7 with ZLUDA Setup:
+
+**Getting the Autoamatic1111 AMD Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort`<br>
+6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
+7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+
 If you want to use HIP SDK 5.7 with ZLUDA you need to do the following steps:<br>
 1. Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Leave every setting as it is when installing.<br>

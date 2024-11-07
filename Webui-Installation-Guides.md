@@ -106,8 +106,8 @@ Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
-If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
-`base_path: C:\SD-Zluda\stable-diffusion-webui-amdgpu`<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
+`base_path: C:\Ai\stable-diffusion-webui`<br>
 Then relaunch the run_nvidia_gpu.bat<br>
 
 ***

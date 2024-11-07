@@ -91,7 +91,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 
 ## [NVIDIA] ComfyUI
 Download the latest ComfyUI build from here:<br>
-https://github.com/comfyanonymous/ComfyUI/releases/download/latest/ComfyUI_windows_portable_nvidia_cu121_or_cpu.7z<br>
+https://github.com/comfyanonymous/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z<br>
 
 Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the installation and to start ComfyUI in general.<br>
 

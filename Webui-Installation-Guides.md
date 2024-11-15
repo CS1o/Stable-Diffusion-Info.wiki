@@ -745,13 +745,13 @@ There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste the
 Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
 You can use these 3 files to replace them in torch folders of different webuis if needed.<br>
 
-Additional Step ONLY for RX580 Users:<br>
+Additional Step ONLY for RX570/580 Users:<br>
 Go into the main folder of the webui and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
-
+Also add `--medvram` to the webui-user.bat
 ***
 
 ## Troubleshooting Tips:<br>

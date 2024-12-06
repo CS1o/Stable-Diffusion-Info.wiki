@@ -499,7 +499,7 @@ In the first screen check "Add Python to Path"<br>
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
 2. Download Fooocus from here:
-https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
+https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
 3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
 4. Now go into the `Fooocus\ldm_patched\modules` Folder<br>

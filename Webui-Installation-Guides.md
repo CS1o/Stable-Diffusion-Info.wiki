@@ -539,7 +539,7 @@ except:
 
 6. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
 Then you copy and paste this command:<br>
-`.\python_embeded\python.exe -m pip install torch==2.3.0 torchvision==0.18.0 torchaudio==2.3.0 --index-url https://download.pytorch.org/whl/cu118`<br>
+`.\python_embeded\python.exe -m pip install torch==2.3.1 torchvision==0.18.0 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 7. Press enter, let it load and after its done you can close the cmd and proceed with the ZLUDA setup.<br>
 
 **Setting up Zluda:**<br>
@@ -594,7 +594,7 @@ Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
 C:\Ai\
 2. Download Fooocus from here:
-https://github.com/lllyasviel/Fooocus/releases/download/release/Fooocus_win64_2-1-831.7z<br>
+https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
 3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
 4. Now you need to edit the 3 .bat files in there. You can do that with Notepad or Notepad++.<br>

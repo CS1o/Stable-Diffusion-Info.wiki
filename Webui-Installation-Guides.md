@@ -502,9 +502,18 @@ C:\Ai\
 https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
 3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
-4. Now go into the `Fooocus\ldm_patched\modules` Folder<br>
+
+4. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
+Then you copy and paste this command:<br>
+`.\python_embeded\python.exe -m pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+5. Press enter, let it load and after its done you can close the cmd.<br>
+
+6. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+Its not Ready to use. Close everything and proceed with the next Steps.<br>
+
+7. Now go into the `Fooocus\ldm_patched\modules` Folder<br>
 There right click the `model_management.py` and edit it with Notepad or Notepad++.<br>
-5. In the Script at line `259-262` it looks like this:<br>
+8. In the Script at line `259-262` it looks like this:<br>
 
 ```
 try:
@@ -537,10 +546,7 @@ except:
     print("Could not pick default device.")
 ```
 
-6. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
-Then you copy and paste this command:<br>
-`.\python_embeded\python.exe -m pip install torch==2.3.1 torchvision==0.18.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu118`<br>
-7. Press enter, let it load and after its done you can close the cmd and proceed with the ZLUDA setup.<br>
+9. Save and close the File. Proceed with the Next Steps for ZLUDA.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
@@ -577,7 +583,7 @@ There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste the
 Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
 Copy these two three to *python_embeded\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-6. Launch the **run.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+6. Launch the **run.bat**. It will launch in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 _**VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then on the Right at **STYLE,** DISABLE **Fooocus V2**.**_
 _**If not it will crash!**_

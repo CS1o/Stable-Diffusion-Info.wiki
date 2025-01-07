@@ -215,7 +215,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
@@ -325,7 +325,7 @@ Then rename the File and change the .txt to .bat<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
@@ -555,7 +555,7 @@ except:
 If you have an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
@@ -650,7 +650,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 If you have an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>

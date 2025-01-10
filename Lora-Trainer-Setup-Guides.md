@@ -36,7 +36,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 IF your GPU is **below a RX 6800**, you need to **skip to Step 3**.<br>
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/<br>
+2. Download the latest ZLUDA build as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
 Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA.<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>

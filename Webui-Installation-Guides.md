@@ -24,8 +24,8 @@
 - SDnext
 
 Experimental AMD Webuis:
-- [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currentyl broken)
 - [Amuse](https://www.amuse-ai.com/)
+- [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currently broken)
 
 ***
 [Troubleshooting Tips](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#troubleshooting-tips) before opening an Issue.

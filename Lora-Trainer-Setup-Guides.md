@@ -12,14 +12,14 @@
 
 ## [AMD] OneTrainer with ZLUDA<br>
 **Install OneTrainer on AMD Windows with Zluda:**<br>
-GPUs Supported: AMD VEGA, Vii, APUs, RX5500XT, RX5600XT, 5700XT, RX 6600, 7700S and all above.<br>
+[Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
-**Preparation:
+**Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
-In the first screen check "Add Python to Path"
+In the first Python install screen check "Add Python to Path"<br>
 
 **Getting the OneTrainer AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
@@ -32,33 +32,52 @@ Dont use the same if you had installed the DirectML webui before.<br>
 6. Launch the **update.bat**, and wait until its done. Then close the cmd.<br>
 
 **Getting Zluda to run:**<br>
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **higher/newer than a RX6800**, then:<br>
+- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+- Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
+- Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
+
+If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
+- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.1](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+- If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
+- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+- Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
+- Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+- Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+- If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
+
+If your GPU is not supported by ROCm 6.2.1 then proceed with the Guide at Step 1 below:<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
-IF your GPU is **below a RX 6800**, you need to **skip to Step 3**.<br>
+
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA.<br>
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 
 3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-3.1 Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Leave every setting as it is when installing.<br>
-3.2 Download the compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.11cc5844514f93161e0e74387f04e2c537705a82/ZLUDA-windows-amd64.zip<br>
-Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
-For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
-For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
-3.3 Go into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` folder.<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
-**Important** Restart your PC after this Step before proceeding.<br>
+3.3 Open the .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
 
-4. Go into the `C:\ZLUDA\` Folder.<br>
+4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
+
+5. Go into the `C:\ZLUDA\` Folder.<br>
 There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
 Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
 Copy these two files to *OneTrainer\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-5. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
+6. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**
 
 6. To get Auto Image Captioning working, do the following:<br>

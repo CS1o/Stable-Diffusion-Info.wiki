@@ -73,9 +73,9 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
 
 5. Go into the `C:\ZLUDA\` Folder.<br>
-There copy the cublas.dll and the cusparse.dll and repaste them inside the folder again.<br>
-Rename the copys to cublas64_11.dll and cusparse64_11.dll<br>
-Copy these two files to *OneTrainer\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.
+Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll
+Copy these three files to *OneTrainer\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
 6. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**

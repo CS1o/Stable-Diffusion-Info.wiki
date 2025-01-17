@@ -296,10 +296,12 @@ The Installation can take a while and when its done, the Webui will autolaunch i
 
 ## [AMD] Comfyui with ZLUDA
 
+Option 1:
 For an nearly full automated install follow the Guide of PatientX Comfyui AMD Fork:<br>
-Its made for ROCm 5.7 and RX580 works with it.
+Its made for ROCm 5.7 but also supports 6.1 and 6.2 if you know how to manually switch. RX580 works with it.
 https://github.com/patientx/ComfyUI-Zluda<br>
 
+Option 2:
 **If you have a AMD RX 6000 or 7000 Series and want ROCm 6.2 or 6.1 support follow my manual Guide below:**<br>
 
 **Install ComfyUI on AMD Windows with Zluda:**<br>

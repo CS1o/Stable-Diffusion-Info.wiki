@@ -215,16 +215,16 @@ Dont use the same if you had installed the DirectML webui before.<br>
 **Setting up Zluda**<br>
 If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)<br>
 
-**Important:** If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **higher/newer than a RX6800**, then:<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
 
-If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
-- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.1](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
+- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
@@ -234,7 +234,7 @@ There copy and rename the `library` folder to `old_library`<br>
 **Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
 
 
-If your GPU is not supported by ROCm 6.2.1 then proceed with the Guide at Step 1 below:<br>
+If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
 
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
@@ -341,16 +341,16 @@ Then rename the File and change the .txt to .bat<br>
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 or Forge Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
-**Important:** If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **higher/newer than a RX6800**, then:<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
 
-If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
-- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.1](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
+- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
@@ -360,7 +360,7 @@ There copy and rename the `library` folder to `old_library`<br>
 **Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
 
 
-If your GPU is not supported by ROCm 6.2.1 then proceed with the Guide at Step 1 below:<br>
+If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
 
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
@@ -583,16 +583,16 @@ except:
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111, Forge or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
-**Important:** If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **higher/newer than a RX6800**, then:<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
 
-If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
-- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.1](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
+- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
@@ -602,7 +602,7 @@ There copy and rename the `library` folder to `old_library`<br>
 **Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
 
 
-If your GPU is not supported by ROCm 6.2.1 then proceed with the Guide at Step 1 below:<br>
+If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
 
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
@@ -697,16 +697,16 @@ Dont use the same if you had installed the DirectML webui before.<br>
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
 
-**Important:** If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **higher/newer than a RX6800**, then:<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
 
-If you want to use the latest ROCm HIP SDK 6.2.1 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
-- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.1](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
+- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
-- Install AMD HIP SDK 6.2.1 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip as Folder and move it onto the C: Drive and rename the Folder to ZLUDA<br>
 - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
@@ -716,7 +716,7 @@ There copy and rename the `library` folder to `old_library`<br>
 **Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
 
 
-If your GPU is not supported by ROCm 6.2.1 then proceed with the Guide at Step 1 below:<br>
+If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
 
 1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>

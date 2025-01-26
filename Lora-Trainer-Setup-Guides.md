@@ -75,7 +75,7 @@ It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/is
 5. Go into the `C:\ZLUDA\` Folder.<br>
 There make copy of the **cublas.dll** and the **cusparse.dll** and **nvrtc.dll** repaste them inside the folder.
 Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**
-Copy all files to *OneTrainer\.zluda* and overwrite if asked.<br>
+Copy all files to *OneTrainer/.zluda* and overwrite if asked.<br>
 
 6. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**

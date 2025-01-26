@@ -13,7 +13,7 @@
 ## [AMD] OneTrainer with ZLUDA<br>
 **Install OneTrainer on AMD Windows with Zluda:**<br>
 [Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+Requires AMD Adrenalin 24.1.1 Driver or **newer**.<br>
 
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>

@@ -73,20 +73,12 @@ https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
 
 5. Go into the `C:\ZLUDA\` Folder.<br>
-There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.
-Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll
+There make copy of the **cublas.dll** and the **cusparse.dll** and **nvrtc.dll** repaste them inside the folder.
+Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**
 Copy all files to *OneTrainer\.zluda* and overwrite if asked.<br>
 
 6. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**
-
-7. To get Auto Image Captioning working, do the following:<br>
-You go into the OneTrainer Folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-Then you copy and paste these three commands one by one:<br>
-`venv\Scripts\activate.bat`<br>
-`pip uninstall onnxruntime-gpu`<br>
-`pip install onnxruntime`<br>
-Then relaunch the **start-ui.bat**.<br>
 
 **Attention:**In the Training tab set the Attention to Default or SDP instead of xformers as xformers won't work on AMD and you'll get an Error.
 

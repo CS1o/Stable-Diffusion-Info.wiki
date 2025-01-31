@@ -688,7 +688,7 @@ In the first screen check "Add Python to Path"<br>
 Dont use the same if you had installed the DirectML webui before.<br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
-`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>

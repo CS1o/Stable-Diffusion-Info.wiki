@@ -824,7 +824,7 @@ You can use these 3 files to replace them in torch folders of different webuis i
 
 Additional Step ONLY for RX570/580 Users:<br>
 Go into the main folder of the webui and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter and then run these three commands on by one:<br>
+There Type cmd and hit enter and then run these three commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>

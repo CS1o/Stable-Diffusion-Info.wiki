@@ -767,7 +767,7 @@ set VENV_DIR=
 set COMMANDLINE_ARGS=--zluda
 
 @REM Uncomment following code to reference an existing A1111 checkout.
-set A1111_HOME=D:/Programme/AI-Zeug/stable-diffusion-webui-amdgpu
+set A1111_HOME=C:/SD-Zluda/stable-diffusion-webui-amdgpu
 @REM
 @REM set VENV_DIR=%A1111_HOME%/venv
 set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^

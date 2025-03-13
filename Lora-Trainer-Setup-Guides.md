@@ -3,12 +3,30 @@
 
 ## Nvidia Install Guides:
 - Kohya_ss
-- OneTrainer
+- [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#)
+
 
 ## AMD Install Guides:
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
 
+## [NVIDIA] OneTrainer<br>
+**Install OneTrainer on AMD Windows:**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first Python install screen check "Add Python to Path"<br>
 
+**Installing OneTrainer:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/Nerogar/OneTrainer.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Launch the **install.bat**, and wait until its done. Then close the cmd.<br>
+6. Launch the **update.bat**, and wait until its done. Then close the cmd.<br>
+7. Launch the **start-ui.bat** and its ready to use.
 
 ## [AMD] OneTrainer with ZLUDA<br>
 **Install OneTrainer on AMD Windows with Zluda:**<br>

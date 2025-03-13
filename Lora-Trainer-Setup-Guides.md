@@ -19,15 +19,38 @@ You need to download and install Python 3.10.11 64bit setup.exe from here: https
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing OneTrainer:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
-Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/Nerogar/OneTrainer.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Launch the **install.bat**, and wait until its done. Then close the cmd.<br>
 6. Launch the **update.bat**, and wait until its done. Then close the cmd.<br>
 7. Launch the **start-ui.bat** and its ready to use.
+
+***
+
+## [NVIDIA] Kohya_ss<br>
+**Install Kohya_ss on AMD Windows for NVIDIA GPUs:**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing OneTrainer:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone --recursive https://github.com/bmaltais/kohya_ss.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. If only Python 3.10.11 64bit is installed, launch the **setup.bat**, and wait until its done. Then close the cmd.<br>
+6. If multiple Python Versions are installed, launch the **setup-3.10.bat**, and wait until its done. Then close the cmd.<br>
+7. Launch the **gui.bat** and its ready to use.<br>
+
+**Optional: CUDNN 8.9.6.50**<br>
+The following steps are optional but will improve the learning speed for owners of **NVIDIA 30X0/40X0** GPUs. These steps enable larger training batch sizes and faster training speeds.<br>
+Run the **setup.bat** and select _2. (Optional) Install cudnn files_ (if you want to use the latest supported cudnn version).<br>
 
 ***
 

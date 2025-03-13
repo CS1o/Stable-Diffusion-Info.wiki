@@ -24,7 +24,7 @@
 - SDnext
 
 Experimental AMD Webuis:
-- [Amuse](https://www.amuse-ai.com/)
+- [Amuse](https://www.amuse-ai.com/) (uses ONNX)
 - [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currently broken)
 
 ***
@@ -73,9 +73,9 @@ In the first screen check "Add Python to Path"
 
 Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
 
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
-C:\Ai\
-2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -110,7 +110,7 @@ Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the 
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
-`base_path: C:\Ai\stable-diffusion-webui`<br>
+`base_path: C:\AI\stable-diffusion-webui`<br>
 Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
@@ -121,9 +121,9 @@ Then relaunch the run_nvidia_gpu.bat<br>
 Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)<br>
 Note: if you're on Windows 10, you may need to manually install [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (on Windows 11 this is automated).<br>
 
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai for example:
-C:\Ai\
-2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/mcmonkeyprojects/SwarmUI.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -147,10 +147,12 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Forge-Webui.<br>
 To update, launch the **update.bat**.<br>
 
-ReForge (Community Fork):
+**Alternative:** ReForge (Forge Webui Fork):
+More Frequent Updates, its a Combination of Automatic1111 and Forge.<br>
 https://github.com/Panchovix/stable-diffusion-webui-reForge<br>
 
 Old Forge Version:<br>
+For people who want the old Forge but with less features and no updates. Better switch to ReForge.<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
@@ -280,9 +282,9 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"<br>
 
-1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
-C:\Ai\
-2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -424,9 +426,9 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"<br>
 
-1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
-C:\Ai\
-2. You go into the folder you created in this case Ai, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/comfyanonymous/ComfyUI`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -528,12 +530,12 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
 In the first screen check "Add Python to Path"<br>
 
-1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
-C:\Ai\
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
 2. Download Fooocus from here:
 https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
-3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
+3. Move the Fooocus .zip file into the Folder you created, in my case AI. Then Unzip the File.<br>
 
 4. Go into the Folder where the run.bat is located. Click in the Explorer bar (not searchbar) and type `cmd` then press enter.
 Then you copy and paste this command:<br>
@@ -649,12 +651,12 @@ DirectML is slower than Zluda and requires a lot more VRAM.<br>
 Its not recommended to use Fooocus with DirectML as its only using large SDXL models. Better use any Zluda Webui Version or Auto1111 with DirectML.<br>
 Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
 
-1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it Ai for example:
-C:\Ai\
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
 2. Download Fooocus from here:
 https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 It has an Update script so it will always check and apply updates at every launch automaticly.<br>
-3. Move the Fooocus .zip file into the Folder you created, in my case Ai. Then Unzip the File.<br>
+3. Move the Fooocus .zip file into the Folder you created, in my case AI. Then Unzip the File.<br>
 4. Now you need to edit the 3 .bat files in there. You can do that with Notepad or Notepad++.<br>
 Right click the ****run.bat**** and edit it, Delete everything in there and replace it with this:<br>
 `.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio torchtext functorch xformers -y

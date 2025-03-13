@@ -18,10 +18,11 @@
 - [Comfyui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
 - [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)
+- [Forge-Webui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-zluda)
+- [Forge-Webui with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-directml)
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-zluda)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-directml)
-- [Forge-Webui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-zluda)
-- SDnext
+- [SDnext with Zluda](https://github.com/vladmandic/sdnext/wiki/ZLUDA)
 
 Experimental AMD Webuis:
 - [Amuse](https://www.amuse-ai.com/) (uses ONNX)
@@ -290,7 +291,7 @@ C:\AI\
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml --medvram --opt-sub-quad-attention --opt-split-attention --no-half-vae --upcast-sampling`<br>
 - If your GPU has only **8GB** VRAM or less and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
-- **RX 5xxx** cards additional need: `--no-half`<br>
+- **RX 5xx** cards additional need: `--no-half`<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
 
@@ -518,6 +519,167 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ***
 
+## [AMD] Forge-Webui with ZLUDA<br>
+**Install Forge on AMD Windows with Zluda:**<br>
+[GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
+Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
+
+**Getting the Forge-Webui AMD Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda`<br>
+6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
+7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+
+**Setting up Zluda:**<br>
+**Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
+
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+- Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+- Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
+
+If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
+- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+- If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
+- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+- Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+- Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+- Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+- Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+- If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
+
+
+If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
+**IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
+
+1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
+Dont check the Pro Driver.<br>
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+
+3. If your GPU is below a RX 6800, you need to do the following steps:<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+3.3 Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
+
+4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
+
+5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
+**Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
+
+**5.1 If you get a missing GGUF module error, do this:<br>**
+Go into Forges folder. Then click into the File Explorer bar (not searchbar).<br>
+type cmd and hit enter<br>
+then run the following two commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip install gguf`<br>
+Then relaunch the webui-user.bat<br>
+
+Additional Step ONLY for RX580 Users:<br>
+Go into the stable-diffusion-webui-amdgpu-forge folder and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter and then run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
+```
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set COMMANDLINE_ARGS=--zluda
+
+@REM Uncomment following code to reference an existing A1111 checkout.
+set A1111_HOME=C:/SD-Zluda/stable-diffusion-webui-amdgpu
+@REM
+@REM set VENV_DIR=%A1111_HOME%/venv
+set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
+--ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
+--hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
+--embeddings-dir %A1111_HOME%/embeddings ^
+--vae-dir %A1111_HOME%/models/vae ^
+--controlnet-dir %A1111_HOME%/models/controlnet ^
+--lora-dir %A1111_HOME%/models/Lora
+
+call webui.bat
+```
+
+***
+
+## [AMD] Forge-Webui with DirectML<br>
+**Install Forge on AMD Windows with DirectML:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"<br>
+
+**Getting the Forge-Webui AMD Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml`<br>
+- **RX 5xx** cards additional need: `--no-half`<br>
+6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
+The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
+```
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set COMMANDLINE_ARGS=--zluda
+
+@REM Uncomment following code to reference an existing A1111 checkout.
+set A1111_HOME=C:/SD-Zluda/stable-diffusion-webui-amdgpu
+@REM
+@REM set VENV_DIR=%A1111_HOME%/venv
+set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
+--ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
+--hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
+--embeddings-dir %A1111_HOME%/embeddings ^
+--vae-dir %A1111_HOME%/models/vae ^
+--controlnet-dir %A1111_HOME%/models/controlnet ^
+--lora-dir %A1111_HOME%/models/Lora
+
+call webui.bat
+```
+
+***
+
 ## [AMD] Fooocus with ZLUDA
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
@@ -671,117 +833,6 @@ for the ****run_realistic.bat**** replace everything with:<br>
 pause`<br>
 6. After that save and launch the ****run.bat**** File inside the Fooocus folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
-
-***
-
-## [AMD] Forge-Webui with ZLUDA<br>
-**Install Forge on AMD Windows with Zluda:**<br>
-[GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
-
-**Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
-In the first screen check "Add Python to Path"<br>
-
-**Getting the Forge-Webui AMD Fork:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
-Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda`<br>
-6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
-7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
-
-**Setting up Zluda:**<br>
-**Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
-
-**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
-- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-- Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
-- Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
-- Then restart your PC and skip to Step 4 below and proceed there with the Guide.<br>
-
-If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
-- Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
-- If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
-- Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-- Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
-- Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
-- Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
-There copy and rename the `library` folder to `old_library`<br>
-- Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
-- If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
-**Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
-
-
-If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
-**IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
-
-1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
-Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
-
-3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-3.1 Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
-For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
-3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-There copy and rename the `library` folder to `old_library`<br>
-3.3 Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
-If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-**Important:** Restart your PC after this Step before proceeding.<br>
-
-4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
-https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
-It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
-
-5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
-**Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
-
-**5.1 If you get a missing GGUF module error, do this:<br>**
-Go into Forges folder. Then click into the File Explorer bar (not searchbar).<br>
-type cmd and hit enter<br>
-then run the following two commands one by one:<br>
-`venv\Scripts\activate.bat`<br>
-`pip install gguf`<br>
-Then relaunch the webui-user.bat<br>
-
-Additional Step ONLY for RX580 Users:<br>
-Go into the stable-diffusion-webui-amdgpu-forge folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter and then run these three commands on by one:<br>
-`venv\scripts\activate`<br>
-`pip uninstall torch torchvision torchaudio -y`<br>
-`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
-
-**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
-If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
-```
-@echo off
-
-set PYTHON=
-set GIT=
-set VENV_DIR=
-set COMMANDLINE_ARGS=--zluda
-
-@REM Uncomment following code to reference an existing A1111 checkout.
-set A1111_HOME=C:/SD-Zluda/stable-diffusion-webui-amdgpu
-@REM
-@REM set VENV_DIR=%A1111_HOME%/venv
-set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
---ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
---hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
---embeddings-dir %A1111_HOME%/embeddings ^
---vae-dir %A1111_HOME%/models/vae ^
---controlnet-dir %A1111_HOME%/models/controlnet ^
---lora-dir %A1111_HOME%/models/Lora
-
-call webui.bat
-```
 
 ***
 

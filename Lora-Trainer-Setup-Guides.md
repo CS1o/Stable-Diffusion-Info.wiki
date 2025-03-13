@@ -3,11 +3,12 @@
 
 ## Nvidia Install Guides:
 - Kohya_ss
-- [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#)
-
+- [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-onetrainer)
 
 ## AMD Install Guides:
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
+
+***
 
 ## [NVIDIA] OneTrainer<br>
 **Install OneTrainer on AMD Windows:**<br>
@@ -27,6 +28,8 @@ Dont use the same if you had installed the DirectML webui before.<br>
 5. Launch the **install.bat**, and wait until its done. Then close the cmd.<br>
 6. Launch the **update.bat**, and wait until its done. Then close the cmd.<br>
 7. Launch the **start-ui.bat** and its ready to use.
+
+***
 
 ## [AMD] OneTrainer with ZLUDA<br>
 **Install OneTrainer on AMD Windows with Zluda:**<br>

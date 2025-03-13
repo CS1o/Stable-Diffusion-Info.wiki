@@ -28,7 +28,7 @@ In the first Python install screen check "Add Python to Path"<br>
 6. Launch the **update.bat**, and wait until its done. Then close the cmd.<br>
 7. Launch the **start-ui.bat** and its ready to use.<br>
 
-(Source)https://github.com/Nerogar/OneTrainer<br>
+(Source: https://github.com/Nerogar/OneTrainer)
 
 ***
 
@@ -54,7 +54,7 @@ In the first Python install screen check "Add Python to Path"<br>
 The following steps are optional but will improve the learning speed for owners of **NVIDIA 30X0/40X0** GPUs. These steps enable larger training batch sizes and faster training speeds.<br>
 Run the **setup.bat** and select _2. (Optional) Install cudnn files_ (if you want to use the latest supported cudnn version).<br>
 
-(Source)https://github.com/bmaltais/kohya_ss
+(Source: https://github.com/bmaltais/kohya_ss)
 
 ***
 
@@ -133,6 +133,6 @@ Copy **all** files to *OneTrainer/.zluda* and overwrite if asked.<br>
 For training Loras with OneTrainer checkout this Guide on Civitai.com:<br>
 https://civitai.com/articles/4789/lazy-lora-making-with-onetrainer-and-ai-generation
 
-(Source)https://github.com/lshqqytiger/OneTrainer
+(Source: https://github.com/lshqqytiger/OneTrainer)
 
 ***

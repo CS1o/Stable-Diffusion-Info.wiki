@@ -129,7 +129,7 @@ Copy **all** files to *OneTrainer/.zluda* and overwrite if asked.<br>
 6. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**
 
-**Attention:**In the Training tab set the Attention to Default or SDP instead of xformers as xformers won't work on AMD and you'll get an Error.
+**Attention:** In the Training tab set the Attention to Default or SDP instead of xformers as xformers won't work on AMD and you'll get an Error.
 
 For training Loras with OneTrainer checkout this Guide on Civitai.com:<br>
 https://civitai.com/articles/4789/lazy-lora-making-with-onetrainer-and-ai-generation

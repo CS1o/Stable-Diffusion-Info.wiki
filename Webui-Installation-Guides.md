@@ -767,7 +767,7 @@ There copy and rename the `library` folder to `old_library`<br>
 **Important:** Restart your PC after this Step before proceeding at Step 11 down below.<br>
 
 
-If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
+If your GPU is not supported by ROCm 6.2.4 then proceed with the three points below:<br>
 **IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Point 3**<br>
 
 - Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>

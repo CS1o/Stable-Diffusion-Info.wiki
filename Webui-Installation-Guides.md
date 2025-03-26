@@ -764,7 +764,7 @@ If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older t
 There copy and rename the `library` folder to `old_library`<br>
 - Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 - If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
-**Important:** Restart your PC after this Step before proceeding at Step 11 down below.<br>
+**Important:** Restart your PC after this Step before proceeding at Step 11. down below.<br>
 
 
 If your GPU is not supported by ROCm 6.2.4 then proceed with the three points below:<br>

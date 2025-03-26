@@ -745,7 +745,7 @@ except:
 
 9. Save and close the File. Proceed with the Next Steps for ZLUDA.<br>
 
-** 10 Setting up Zluda:**<br>
+**10 Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111, Forge or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>

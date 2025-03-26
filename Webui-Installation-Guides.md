@@ -745,7 +745,7 @@ except:
 
 9. Save and close the File. Proceed with the Next Steps for ZLUDA.<br>
 
-**Setting up Zluda:**<br>
+** 10 Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111, Forge or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
@@ -764,43 +764,43 @@ If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older t
 There copy and rename the `library` folder to `old_library`<br>
 - Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 - If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
-**Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
+**Important:** Restart your PC after this Step before proceeding at Step 11 down below.<br>
 
 
 If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
-**IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
+**IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Point 3**<br>
 
-1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
+- Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+- Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
 Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 
-3. If your GPU is below a RX 6800, you need to do the following steps:<br>
+- If your GPU is below a RX 6800, you need to do the following steps:<br>
 Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-3.1 Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
+Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
 For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
-3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 There copy and rename the `library` folder to `old_library`<br>
-3.3 Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
 If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
 **Important:** Restart your PC after this Step before proceeding.<br>
 
-4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+11. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
 
-4.1 This Step ONLY for RX580 Users:<br>
+12. This Step ONLY for RX580 Users:<br>
 Go into the Fooocus\python_embeded folder and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter and then run these commands on by one:<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
 
-5. Go into the `C:\ZLUDA\` Folder.<br>
+13. Go into the `C:\ZLUDA\` Folder.<br>
 There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
 Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
 Copy these two three to *python_embeded\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-6. Launch the **run.bat**. It will launch in your default Browser.<br>
+14. Launch the **run.bat**. It will launch in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 _**VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then on the Right at **STYLE,** DISABLE **Fooocus V2**.**_
 _**If not it will crash!**_

@@ -770,7 +770,7 @@ Then save and close the file.
 6. Go into the stable-diffusion-webui-amdgpu-reforge folder and click in the explorer bar (not searchbar)<br>
 There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
-`pip uninstall torch torchvision torchaudio -y`<br>
+`pip uninstall torch torchvision -y`<br>
 `pip install torch==2.3.1 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
 
 6. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>

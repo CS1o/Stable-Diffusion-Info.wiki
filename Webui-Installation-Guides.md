@@ -748,12 +748,7 @@ If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
 It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
 
-5. Go into the `C:\ZLUDA\` Folder.<br>
-There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
-Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
-Copy these three files into *stable-diffusion-webui-reForge\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
-
-6. Now go to "C:\SD-Zluda\stable-diffusion-webui-reForge\modules\" and there search the `shared_init.py`
+5. Now go to "C:\SD-Zluda\stable-diffusion-webui-reForge\modules\" and there search the `shared_init.py`
 Right click and edit it with Notepad/Notepad++ or IDLE 3.10.
 Below the line "from modules.shared import cmd_opts" make a new empty row (row 7) and add:
 ```
@@ -773,7 +768,12 @@ There Type cmd and hit enter and then run these three commands on by one:<br>
 `pip uninstall torch torchvision -y`<br>
 `pip install torch==2.3.1 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
 
-6. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
+7. Go into the `C:\ZLUDA\` Folder.<br>
+There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
+Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
+Copy these three files into *stable-diffusion-webui-reForge\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+
+8. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes as it compiles zluda/cuda stuff in the background. First time only.<br>**
 
 Additional Step ONLY for RX580 Users:<br>

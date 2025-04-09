@@ -58,7 +58,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 (gfx1031)  - RX 6700, 6750, XT, S, M, 6800M,<br>
 (gfx1030)  - RX 6800, XT,<br>
 (gfx1030)  - RX 6900, 6950, XT, S, M,<br>
-(gfx1102)  - RX 7600, XT, S, M,<br>
+(gfx1102)  - RX 7600, XT, S, M, 7650 GRE,<br>
 (gfx1101)  - RX 7700, XT, S, M,<br>
 (gfx1101)  - RX 7800, XT, M,<br>
 (gfx1100)  - RX 7900, XTX, XT, GRE, M,<br>

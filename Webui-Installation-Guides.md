@@ -759,9 +759,9 @@ There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste the
 Rename the copies to cublas64_11.dll and cusparse64_11.dll and nvrtc64_112_0.dll<br>
 Copy these three files into *stable-diffusion-webui-reForge\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-7. Now go to "C:\SD-Zluda\stable-diffusion-webui-reForge\modules\" and there search the `shared_init.py`
-Right click and edit it with Notepad/Notepad++ or IDLE 3.10.
-Below the line "from modules.shared import cmd_opts" make a new empty row (row 7) and add:
+7. Now go to "C:\SD-Zluda\stable-diffusion-webui-reForge\modules\" and there search the `shared_init.py`<br>
+Right click and edit it with Notepad/Notepad++ or IDLE 3.10.<br>
+Below the line "from modules.shared import cmd_opts" make a new empty row (row 7) and add:<br>
 ```
 import torch
 torch.backends.cudnn.enabled = False
@@ -771,7 +771,7 @@ torch.backends.cuda.enable_mem_efficient_sdp(False)
 if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
     torch.backends.cuda.enable_cudnn_sdp(False)
 ```
-Then save and close the file.
+Then save and close the file.<br>
 
 8. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes as it compiles zluda/cuda stuff in the background. First time only.<br>**

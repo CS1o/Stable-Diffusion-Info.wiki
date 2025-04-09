@@ -399,8 +399,8 @@ Copy these three files into *ComfyUI\venv\Lib\site-packages\torch\lib* and overw
 **If you get a NUMPY Error in the CMD do the following:**<br>
 Install the Comfyui-Manager from below, then Click on Manager > Click on Install PIP Packages > type `numpy==1.26.4` > Click OK and restart the server as prompted.<br>
 If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
-Change the Security Level to Weak, then save and try install numpy again.<br>
-After that set the Security Level back to normal.<br>
+Change the Security Level to Weak, then save, restart ComfyUI and try install numpy again.<br>
+After that set the Security Level back to normal and restart.<br>
 
 **Getting ComfyUI-Manager:**<br>
 1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>

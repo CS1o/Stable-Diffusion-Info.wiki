@@ -752,7 +752,7 @@ It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/is
 There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision -y`<br>
-`pip install torch==2.3.1 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
+`pip install torch==2.6.0 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
 
 6. Go into the `C:\ZLUDA\` Folder.<br>
 There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>

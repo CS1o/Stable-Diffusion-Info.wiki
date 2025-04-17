@@ -1010,7 +1010,6 @@ There Type cmd and hit enter and then run these three commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
-Also add `--medvram` to the webui-user.bat
 
 6. Launch the webui-user.bat<br>
 The Compiling of zluda will take 15-40 Minutes depending on the vram and RAM.<br>

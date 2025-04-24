@@ -651,7 +651,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml`<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--directml`<br>
 - **RX 5xx** cards additional need: `--no-half`<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>

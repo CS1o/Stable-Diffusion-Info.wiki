@@ -412,12 +412,12 @@ After that set the Security Level back to normal and restart.<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **Start-ComfyUI.bat**
 
-**If you get a missing GGUF module error, do this:**
-Go into the ComfyUI folder. Then click into the File Explorer bar (not searchbar).
-Type cmd and hit enter.
-Then run the following two commands one by one:
-`venv\Scripts\activate.bat`
-`pip install gguf`
+**If you get a missing GGUF module error, do this:**<br>
+Go into the ComfyUI folder. Then click into the File Explorer bar (not searchbar).<br>
+Type cmd and hit enter.<br>
+Then run the following two commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip install gguf`<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>

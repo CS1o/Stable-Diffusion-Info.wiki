@@ -12,6 +12,8 @@
 
 ## AMD Install Guides:
 
+# AMD Adrenalin Driver Version 25.5.1 is currently not compatible with ZLUDA! 25.3.1 works.
+
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
 - [ComfyUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-zluda)

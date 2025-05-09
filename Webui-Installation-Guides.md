@@ -412,6 +412,13 @@ After that set the Security Level back to normal and restart.<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **Start-ComfyUI.bat**
 
+**If you get a missing GGUF module error, do this:**
+Go into the ComfyUI folder. Then click into the File Explorer bar (not searchbar).
+Type cmd and hit enter.
+Then run the following two commands one by one:
+`venv\Scripts\activate.bat`
+`pip install gguf`
+
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
@@ -592,14 +599,6 @@ It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/is
 
 5. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
-
-**5.1 If you get a missing GGUF module error, do this:<br>**
-Go into Forges folder. Then click into the File Explorer bar (not searchbar).<br>
-type cmd and hit enter<br>
-then run the following two commands one by one:<br>
-`venv\Scripts\activate.bat`<br>
-`pip install gguf`<br>
-Then relaunch the webui-user.bat<br>
 
 Additional Step ONLY for RX580 Users:<br>
 Go into the stable-diffusion-webui-amdgpu-forge folder and click in the explorer bar (not searchbar)<br>

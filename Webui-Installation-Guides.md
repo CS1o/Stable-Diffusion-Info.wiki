@@ -153,11 +153,13 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and first launch the **update.bat** and then the **run.bat** to start the installation and to start Forge-Webui.<br>
 To update, launch the **update.bat**.<br>
 
+For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-malloc --cuda-stream`<br>
+
 **Alternative:** ReForge (Forge Webui Fork):
-More Frequent Updates, its a Combination of Automatic1111 and Forge.<br>
+Its a Combination of Automatic1111 and Forge.<br>
 https://github.com/Panchovix/stable-diffusion-webui-reForge<br>
 
-Old Forge Version:<br>
+**Old Forge Version:**<br>
 For people who want the old Forge but with less features and no updates. Better switch to ReForge.<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>
 

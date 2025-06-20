@@ -28,6 +28,7 @@
 - [SDnext with Zluda](https://github.com/vladmandic/sdnext/wiki/ZLUDA)
 
 Experimental AMD Webuis:
+- [Any native Webui with TheRock by AMD]
 - [Amuse](https://www.amuse-ai.com/) (uses ONNX)
 - [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currently broken)
 
@@ -1084,8 +1085,39 @@ https://github.com/lshqqytiger/ZLUDA/releases/<br>
 7. There make copy of the cublas.dll and the cusparse.dll and nvrtc.dll repaste them inside the folder.<br>
 Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>
 You can use these 3 files to replace them in torch folders of different webuis.<br>
-8. Check the PATH in System Environment Variables.
-Make sure only the `%HIP_PATH%bin` is listed there or the correct path to the HIP SDK ROCm Version you installed.
-9. Delete the venv and the .zluda folder if a Webui has it and relaunch the Webui.
+8. Check the PATH in System Environment Variables.<br>
+Make sure only the `%HIP_PATH%bin` is listed there or the correct path to the HIP SDK ROCm Version you installed.<br>
+9. Delete the venv and the .zluda folder if a Webui has it and relaunch the Webui.<br>
+
+***
+
+## Any Webui with TheRock by AMD:<br>
+This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ReForge / Forge / ComfyUI.<br>
+This can also work with any other programm which uses cuda primarily.<br>
+It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1201 GPUs.<br>
+Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) to be installed before starting.<br>
+
+The Steps are very similar for each Webui.<br>
+**Setup the prefered Webui:**<br>
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Rock for example:
+C:\Rock\
+2. You go into the folder you created in this case Rock, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you use the git clone command to download the the prefered webui. For example here is ReForge.<br>
+`git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--skip-python-version-check --cuda-stream`<br>
+6. Launch the webui-user.bat and let it install everything until it opens in the browser.<br>
+
+**Setup TheRock:**<br>
+1. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
+2. Copy these three files (torch, torchaudio, torchvision) to the folder of the Webui where the webui-user.bat or the venv is located.<br>
+3. In that Folder (for example: stable-diffusion-webui-reForge), click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+4. Now run these commands one by one:
+`venv\Scripts\activate.bat`
+`pip uninstall torch torchvision torchaudio`
+`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`
+`pip install torchvision-0.22.0+9eb57cd-cp312-cp312-win_amd64.whl`
+`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`
+5. Relaunch the webui-user.bat and your done.
 
 ***

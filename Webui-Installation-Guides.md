@@ -969,7 +969,7 @@ GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 Its not recommended to use Fooocus with DirectML as its only using large SDXL models. Better use any Zluda Webui Version or Auto1111 with DirectML.<br>
 
-*Preparation:
+**Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>

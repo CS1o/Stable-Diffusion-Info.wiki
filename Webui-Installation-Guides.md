@@ -77,9 +77,13 @@ In the first screen check "Add Python to Path"
 ## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+## Preparation:
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+In the first screen check "Add Python to Path"
 
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
 C:\AI\
 2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
@@ -95,6 +99,15 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+7. RTX 50XX series GPUs have to do some additional steps to make it work:<br>
+- Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+- Copy and paste these four commands one by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128`<br>
+`pip install xformers==0.0.30`<br>
+Then relaunch the webui-user.bat<br>
 
 ***
 
@@ -154,6 +167,14 @@ Unzip the File into a Folder and first launch the **update.bat** and then the **
 To update, launch the **update.bat**.<br>
 
 For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--xformers --cuda-malloc --cuda-stream`<br>
+
+RTX 50XX series GPUs have to do some additional steps to make it work:<br>
+- Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+- Copy and paste these three commands one by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128`<br>
+Then relaunch the webui-user.bat<br>
 
 **Alternative:** ReForge (Forge Webui Fork):
 Its a Combination of Automatic1111 and Forge.<br>

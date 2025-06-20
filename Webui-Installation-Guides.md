@@ -1105,7 +1105,10 @@ C:\Rock\
 3. Then you use the git clone command to download the the prefered webui. For example here is ReForge.<br>
 `git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--skip-python-version-check --cuda-stream`<br>
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS=<br> 
+For Forge and ReForge add: `--skip-python-version-check --cuda-stream`<br>
+For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (Which is insane fast but breaks RESRGAN based upscaling).<br>
+For ComfyUI add `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
 6. Launch the webui-user.bat and let it install everything until it opens in the browser.<br>
 
 **Setup TheRock:**<br>

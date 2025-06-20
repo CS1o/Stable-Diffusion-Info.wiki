@@ -1099,16 +1099,16 @@ Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3
 
 The Steps are very similar for each Webui.<br>
 **Setup the prefered Webui:**<br>
-1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Rock for example:
-C:\Rock\
-2. You go into the folder you created in this case Rock, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example:
+C:\TheRock\
+2. You go into the folder you created in this case TheRock, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you use the git clone command to download the the prefered webui. For example here is ReForge.<br>
 `git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS=<br> 
 For Forge and ReForge add: `--skip-python-version-check --cuda-stream`<br>
 For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (Which is insane fast but breaks RESRGAN based upscaling).<br>
-For ComfyUI add `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
+For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
 6. Launch the webui-user.bat and let it install everything until it opens in the browser.<br>
 
 **Setup TheRock:**<br>

@@ -1112,12 +1112,12 @@ C:\Rock\
 1. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
 2. Copy these three files (torch, torchaudio, torchvision) to the folder of the Webui where the webui-user.bat or the venv is located.<br>
 3. In that Folder (for example: stable-diffusion-webui-reForge), click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-4. Now run these commands one by one:
-`venv\Scripts\activate.bat`
-`pip uninstall torch torchvision torchaudio`
-`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`
-`pip install torchvision-0.22.0+9eb57cd-cp312-cp312-win_amd64.whl`
-`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`
-5. Relaunch the webui-user.bat and your done.
+4. Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip uninstall torch torchvision torchaudio`<br>
+`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
+`pip install torchvision-0.22.0+9eb57cd-cp312-cp312-win_amd64.whl`<br>
+`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
+5. Relaunch the webui-user.bat and your done.<br>
 
 ***

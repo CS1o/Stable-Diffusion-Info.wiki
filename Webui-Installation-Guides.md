@@ -137,7 +137,10 @@ Then relaunch the run_nvidia_gpu.bat<br>
 ## [NVIDIA] SwarmUI (ComfyUI with better UI)
 **Install SwarmUI for Nvidia GPUs on Windows**
 
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first screen check "Add Python to Path"<br>
 Note: if you're on Windows 10, you may need to manually install [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (on Windows 11 this is automated).<br>
 
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:

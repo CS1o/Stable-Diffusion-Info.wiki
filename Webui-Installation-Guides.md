@@ -72,11 +72,11 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 ## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 
-## Preparation:
+**Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
-In the first screen check "Add Python to Path"
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
 C:\AI\

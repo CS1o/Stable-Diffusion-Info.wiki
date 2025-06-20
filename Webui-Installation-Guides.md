@@ -968,7 +968,12 @@ _**If not it will crash!**_
 GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
 Its not recommended to use Fooocus with DirectML as its only using large SDXL models. Better use any Zluda Webui Version or Auto1111 with DirectML.<br>
-Check the [Preparation](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#preparation)
+
+*Preparation:
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
 C:\AI\

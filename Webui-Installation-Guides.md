@@ -28,7 +28,7 @@
 - [SDnext with Zluda](https://github.com/vladmandic/sdnext/wiki/ZLUDA)
 
 Experimental AMD Webuis:
-- [Any Webui with TheRock by AMD](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#any-webui-with-therock-by-amd)
+- [Any Webui with TheRock by AMD](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#any-webui-with-therock-by-amd)(new!)
 - [Amuse](https://www.amuse-ai.com/) (uses ONNX)
 - [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currently broken)
 

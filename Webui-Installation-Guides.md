@@ -1109,7 +1109,7 @@ C:\TheRock\
 For Forge and ReForge add: `--skip-python-version-check --cuda-stream`<br>
 For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (Which is insane fast but breaks RESRGAN based upscaling).<br>
 For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
-6. Launch the webui-user.bat and let it install everything until it opens in the browser.<br>
+6. Launch the webui-user.bat and let it install everything until it opens in the browser. Then close it.<br>
 
 **Setup TheRock:**<br>
 1. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>

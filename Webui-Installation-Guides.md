@@ -170,10 +170,11 @@ For a better Performance edit the webui-user.bat (right click), in the webui fol
 
 RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 - Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-- Copy and paste these three commands one by one:<br>
+- Copy and paste these four commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128`<br>
+`pip install xformers==0.0.30`<br>
 Then relaunch the webui-user.bat<br>
 
 **Alternative:** ReForge (Forge Webui Fork):

@@ -1119,7 +1119,7 @@ For ComfyUI add `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio`<br>
 `pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
-`pip install torchvision-0.22.0+9eb57cd-cp312-cp312-win_amd64.whl`<br>
+`pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
 `pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
 5. Relaunch the webui-user.bat and your done.<br>
 

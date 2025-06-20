@@ -161,13 +161,15 @@ Then relaunch the launch-windows.bat<br>
 ## [NVIDIA] Forge-Webui
 Download the latest Forge-Webui build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
-Unzip the File into a Folder and first launch the **update.bat** and then the **run.bat** to start the installation and to start Forge-Webui.<br>
+Unzip the File into a Folder and first launch the **update.bat**<br>
+Then right click and edit the environment.bat, set SKIP_VENV to 0 and save.<br>
+Then run the **run.bat** to start the installation and to start Forge-Webui.<br>
 To update, launch the **update.bat**.<br>
 
 For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--xformers --cuda-malloc --cuda-stream`<br>
 
 RTX 50XX series GPUs have to do some additional steps to make it work:<br>
-- Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+- Go into the _webui_forge_cu121_torch231/webui_ folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 - Copy and paste these four commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>

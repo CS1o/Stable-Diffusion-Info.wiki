@@ -7,7 +7,6 @@
 - [FluxGym]
 
 ## AMD Install Guides:
-## AMD Adrenalin Driver Version 25.5.1 is currently not compatible with ZLUDA! Driver 25.4.1 and 25.3.1 work.
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
 

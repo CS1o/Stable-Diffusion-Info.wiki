@@ -331,10 +331,12 @@ The Installation can take a while and when its done, the Webui will autolaunch i
 
 Option 1:
 For an nearly full automated install follow the Guide of PatientX Comfyui AMD Fork:<br>
-Its made for ROCm 5.7 but also supports 6.1 and 6.2 if you know how to manually switch. RX580 works with it.
-https://github.com/patientx/ComfyUI-Zluda<br>
+It supports HIP SDK 5.7, 6.1 and 6.2. You have to run the **patchzluda2.bat** after installing ComfyUI and HIP SDK. RX580 and VEGA 56/64 works with HIP SDK 5.7.<br>
+Here are the [Install Instructions](https://github.com/patientx/ComfyUI-Zluda/issues/188).
+Link to ComfyUI-Zluda by PatientX: https://github.com/patientx/ComfyUI-Zluda<br>
+If you run into issues with it, please dont open up issues here and instead on his repo.
 
-Option 2:
+Option 2 - Manual setup:
 **If you have a AMD RX 6000 or 7000 Series and want ROCm 6.2 or 6.1 support follow my manual Guide below:**<br>
 
 **Install ComfyUI on AMD Windows with Zluda:**<br>
@@ -590,6 +592,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800**, you need to do the following steps:<br>
 - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
+- If they are not available then you need to use and older HIP SDK Version ([5.7](https://github.com/patientx/ComfyUI-Zluda/issues/188) or 6.1)
 - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
@@ -600,23 +603,7 @@ There copy and rename the `library` folder to `old_library`<br>
 **Important:** Restart your PC after this Step before proceeding at Step 4 (skip 1-3) of the Guide below.<br>
 
 
-If your GPU is not supported by ROCm 6.2.4 then proceed with the Guide at Step 1 below:<br>
-**IMPORTANT:** If your GPU is **higher/newer than a RX6800**, then **skip Step 3**<br>
 
-1. Install AMD HIP SDK 6.1.2 from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
-Dont check the Pro Driver.<br>
-2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
-Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
-
-3. If your GPU is below a RX 6800, you need to do the following steps:<br>
-Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-3.1 Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
-For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
-3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-There copy and rename the `library` folder to `old_library`<br>
-3.3 Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
-If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
-**Important:** Restart your PC after this Step before proceeding.<br>
 
 4. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
 https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
@@ -1043,7 +1030,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
-If you want to use HIP SDK 5.7 with ZLUDA you need to do the following steps:<br>
+To use HIP SDK 5.7 with ZLUDA you need to do the following steps:<br>
 1. Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
 Leave every setting as it is when installing.<br>
 
@@ -1083,6 +1070,54 @@ The first image will also need to Compile 15-30 minutes before it generates.<br>
 After that it doesn't need to compile anymore.<br>
 
 RX580 Users need to relaunch the webui-user.bat everytime the cmd crashes while compiling.<br>
+After 15-20 relaunchs the webui should open up and work.<br>
+
+***
+## ROCm HIP SDK 6.1 with ZLUDA Setup:
+
+**Getting the Autoamatic1111 AMD Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort --medvram-sdxl`<br>
+6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
+7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+
+**To use HIP SDK 6.1 with ZLUDA you need to do the following steps:**<br>
+
+1. Install **AMD HIP SDK 6.1.2** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
+Leave every setting as it is when installing.<br>
+
+2. Download the latest ZLUDA build for ROCm 6.1.2 as zip file from [here](https://github.com/lshqqytiger/ZLUDA/releases/tag/rel.c0804ca624963aab420cb418412b1c7fbae3454b)<br>
+Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+
+3. If your GPU is below a RX 6800, you need to do the following steps:<br>
+Check your GPUs GFX Version here: [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
+3.1 Download the corresponding .zip File for your GPUs GFX Version from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.1.2)<br>
+For gfx900/906 - VEGA 56, 64 and Vii its [this](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/download/v0.6.1.2/rocBLAS-HIP6.1.2.7z)<br>
+3.2 Go into `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+There copy and rename the `library` folder to `old_library`<br>
+3.3 Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.1\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding.<br>
+
+Additional Step ONLY for older GPUs like VEGA 56/64:<br>
+Go into the main folder of the webui and click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter and then run these three commands one by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
+`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
+
+6. Launch the webui-user.bat<br>
+The Compiling of zluda will take 15-40 Minutes depending on the vram and RAM.<br>
+
+The first image will also need to Compile 15-30 minutes before it generates.<br>
+After that it doesn't need to compile anymore.<br>
+
+VEGA 56/64 Users may need to relaunch the webui-user.bat everytime the cmd crashes while compiling.<br>
 After 15-20 relaunchs the webui should open up and work.<br>
 
 ***

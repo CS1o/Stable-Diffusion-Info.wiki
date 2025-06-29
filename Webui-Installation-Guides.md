@@ -1104,9 +1104,13 @@ Open up a CMD and type: `pip cache purge`<br>
 - Make sure the correct HIP SDK Version is installed.
 - Make sure the Environment Path Settings are correct like stated in the ZLUDA Guides.
 - Make sure the correct ZLUDA Version is downloaded.
-- Make sure the correct ROCm library files are downloaded and replaced the old ones.
+- Make sure the correct ROCm GFX library files are downloaded and replaced the old ones.
 - Make sure the Computer got rebooted at least one time before trying to generate an Image.
 - Make sure you let the Webui loading at least for 40 Minutes and relaunched when using a ZLUDA Guide.
+- If Zluda tries to use GFX1036, that means it tried to use your CPUs iGPU (Radeon TM Graphics).<br>
+You have two options to fix it:<br>
+You can edit the webui-user.bat and add `set HIP_VISIBLE_DEVICES=1`<br>
+Or you can disable the **Radeon TM Graphics** under Display Adapters in the Device Manager.<br>
 
 **How to upgrade or downgrade ROCm and ZLUDA:**<br>
 1. Uninstall all HIP SDK programms in the System control.<br>

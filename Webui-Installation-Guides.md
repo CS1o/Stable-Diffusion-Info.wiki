@@ -52,7 +52,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 (gfx1150)  - AMD 880M-APU<br>
 (gfx1151)  - AMD Ryzen AI Max(+) Pro<br>
 ([gfx803](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup))   - RX 570, 580, 590 8GB,<br>
-(gfx900)   - RX VEGA 56, Vega 64, (gfx906) Radeon Vii,<br>
+([gfx900](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup))   - RX VEGA 56, Vega 64, (gfx906) Radeon Vii,<br>
 (gfx1012)  - RX 5500, XT,<br>
 (gfx1010)  - RX 5600, XT,<br>
 (gfx1010)  - RX 5700, XT,<br>

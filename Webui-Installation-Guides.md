@@ -540,7 +540,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --cuda-stream --attention-quad`<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --cuda-stream --attention-quad --skip-python-version-check`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
@@ -667,7 +667,7 @@ In the first screen check "Add Python to Path"<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream --attention-quad`<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream --attention-quad --skip-python-version-check`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
@@ -733,7 +733,7 @@ If you want to link all models from an other Webui you can do that by editing th
 set PYTHON=
 set GIT=
 set VENV_DIR=
-set COMMANDLINE_ARGS=--cuda-stream --attention-quad
+set COMMANDLINE_ARGS=--cuda-stream --attention-quad --skip-python-version-check
 
 @REM Uncomment following code to reference an existing A1111 checkout.
 set A1111_HOME="C:\SD-Zluda\stable-diffusion-webui-amdgpu"
@@ -910,7 +910,7 @@ C:\TheRock\
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS=<br> 
 For Forge and ReForge add: `--skip-python-version-check --cuda-stream`<br>
-For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (Which is insane fast but breaks RESRGAN based upscaling).<br>
+For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (opt-sdp-attention is insane fast but breaks RESRGAN based upscaling. Its up to you).<br>
 For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
 6. Launch the webui-user.bat and let it install everything until it opens in the browser. Then close it.<br>
 

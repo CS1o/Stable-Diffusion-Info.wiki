@@ -311,14 +311,14 @@ The Installation can take a while and when its done, the Webui will autolaunch i
 
 ## [AMD] Comfyui with ZLUDA
 
-Option 1:
+Option 1: - (Recommended)<br>
 For an nearly full automated install follow the Guide of PatientX Comfyui AMD Fork:<br>
 It supports HIP SDK 5.7, 6.1 and 6.2. You have to run the **patchzluda2.bat** after installing ComfyUI and HIP SDK. RX580 and VEGA 56/64 works with HIP SDK 5.7.<br>
 Here are the [Install Instructions](https://github.com/patientx/ComfyUI-Zluda/issues/188).
 Link to ComfyUI-Zluda by PatientX: https://github.com/patientx/ComfyUI-Zluda<br>
-If you run into issues with it, please dont open up issues here and instead on his repo.
+If you run into issues with it, please dont open up issues here and instead on his repo.<br>
 
-Option 2 - Manual setup:
+Option 2: - Manual setup:<br>
 **If you have a AMD RX 6000 or 7000 Series and want ROCm 6.2 or 6.1 support follow my manual Guide below:**<br>
 
 **Install ComfyUI on AMD Windows with Zluda:**<br>

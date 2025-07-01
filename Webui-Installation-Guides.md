@@ -85,11 +85,11 @@ C:\AI\
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers --no-half-vae`<br>
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--skip-python-version-check --xformers`<br>
 Add the following command there too depending on your **GPU Vram**. (*Check Task Manager ->Performance ->GPU ->Dedicated GPU-Memory*)
 - **+11GB**: Nothing to add besides the already added.
-- **8-11GB**: `--medvram-sdxl`<br>
-- **3-6GB**: `--medvram`<br>
+- **8-11GB**: `--medvram-sdxl --no-half-vae`<br>
+- **3-6GB**: `--medvram --no-half-vae`<br>
 - **2GB**: `--lowvram`<br>
 - **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae `<br>
 

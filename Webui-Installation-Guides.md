@@ -226,10 +226,9 @@ There are also two Presets which can be launched by running **run_anime.bat** an
 ## [AMD] Automatic1111 with ZLUDA<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>
 [Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 **Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first Python install screen check "Add Python to Path"<br>
@@ -324,10 +323,9 @@ If you have a AMD RX 6000 or 7000 Series and want ROCm 6.2 or 6.1 support follow
 **Install ComfyUI on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 **Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
@@ -356,7 +354,7 @@ Then rename the File and change the .txt to .bat<br>
 7. Launching Comfyui wont work as Zluda is needed, so close everything and proceed with the next steps.<br>
 
 **Setting up Zluda:**<br>
-**Important: If you already installed Automatic1111 or Forge Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**
+**Important: If you already installed Automatic1111 or Forge Zluda Version with my Guide, you can jump directly to Step 7. of the Zluda setup.**
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
@@ -470,11 +468,10 @@ Then save and relaunch the Start-Comfyui.bat<br>
 ## [AMD] SwarmUI with ZLUDA
 **Install SwarmUI on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
-GPUs Supported: AMD VEGA, Vii, APUs, RX5600XT, 5700XT, RX 6600, 7700S and above.<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
+[GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 
 **Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
@@ -525,10 +522,9 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 ## [AMD] Forge with ZLUDA<br>
 **Install Forge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 **Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
@@ -545,7 +541,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
 **Setting up Zluda:**<br>
-**Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
+**Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 7. of the Zluda setup.**<br>
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
@@ -653,10 +649,9 @@ call webui.bat
 ## [AMD] ReForge with ZLUDA<br>
 **Install ReForge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 **Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
@@ -672,7 +667,7 @@ In the first screen check "Add Python to Path"<br>
 7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
 
 **Setting up Zluda:**<br>
-**Important: If you already installed any Webui with Zluda from my Guide, you can jump directly to Step 5. of the Zluda setup.**<br>
+**Important: If you already installed any Webui with Zluda from my Guide, you can jump directly to Step 7. of the Zluda setup.**<br>
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
@@ -755,10 +750,9 @@ call webui.bat
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
-Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 
 **Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
@@ -816,7 +810,7 @@ except:
 9. Save and close the File. Proceed with the Next Steps for ZLUDA.<br>
 
 **Setting up Zluda:**<br>
-**Important: If you already installed Automatic1111, Forge or ComfyUI Zluda Version with my Guide, you can jump directly to Step 11.**
+**Important: If you already installed Automatic1111, Forge or ComfyUI Zluda Version with my Guide, you can jump directly to Step 8.**
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>

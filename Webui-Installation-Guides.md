@@ -7,7 +7,7 @@
 - [Automatic1111 (Stable-diffusion-webui)](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)
 - [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
-- [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-webui)
+- [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)
 
 ## AMD Install Guides:
@@ -18,8 +18,8 @@
 - [ComfyUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
 - [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)
-- [Forge with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-zluda)
-- [Forge with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-webui-with-directml)
+- [Forge with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-with-zluda)
+- [Forge with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-with-directml)
 - [ReForge with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-reforge-with-zluda)
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-zluda)
 - [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-directml)
@@ -159,12 +159,12 @@ Then relaunch the launch-windows.bat<br>
 
 ***
 
-## [NVIDIA] Forge-Webui
-Download the latest Forge-Webui build from here:<br>
+## [NVIDIA] Forge
+Download the latest Forge build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
 Unzip the File into a Folder and first launch the **update.bat**<br>
 Then right click and edit the environment.bat, set SKIP_VENV to 0 and save.<br>
-Then run the **run.bat** to start the installation and to start Forge-Webui.<br>
+Then run the **run.bat** to start the installation and to start Forge.<br>
 To update, launch the **update.bat**.<br>
 
 For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--xformers --cuda-malloc --cuda-stream`<br>
@@ -522,7 +522,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ***
 
-## [AMD] Forge Webui with ZLUDA<br>
+## [AMD] Forge with ZLUDA<br>
 **Install Forge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
@@ -533,7 +533,7 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
-**Getting the Forge-Webui AMD Fork:**
+**Getting the Forge AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
 Dont use the same if you had installed the DirectML webui before.<br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
@@ -573,13 +573,6 @@ It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/is
 7. Launch the webui-user.bat. It will install everything and open in your default Browser.<br>
 **Noteworthy: Zluda will show _Compilation please wait..._. The first image generation can take from 15 up to 40 minutes. Compilation is needed for zluda to work and will appear again when Zluda, Torch or Driver Versions change.<br>**
 
-Additional Step ONLY for RX580 Users:<br>
-Go into the stable-diffusion-webui-amdgpu-forge folder and click in the explorer bar (not searchbar)<br>
-There Type cmd and hit enter and then run these three commands on by one:<br>
-`venv\scripts\activate`<br>
-`pip uninstall torch torchvision torchaudio -y`<br>
-`pip install torch==2.2.1 torchvision==0.17.1 torchaudio==2.2.1 --index-url https://download.pytorch.org/whl/cu118`<br>
-
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
@@ -607,7 +600,7 @@ call webui.bat
 
 ***
 
-## [AMD] Forge-Webui with DirectML<br>
+## [AMD] Forge with DirectML<br>
 **Install Forge on AMD Windows with DirectML:**<br>
 GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
@@ -618,7 +611,7 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
-**Getting the Forge-Webui AMD Fork:**
+**Getting the Forge AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
 Dont use the same if you had installed the DirectML webui before.<br>
 2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.

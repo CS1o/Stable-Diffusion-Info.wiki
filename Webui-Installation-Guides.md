@@ -390,12 +390,12 @@ Copy these three files into *ComfyUI\venv\Lib\site-packages\torch\lib* and overw
 **Noteworthy: The first image generation can take from 15 up to 40 minutes. First time only.<br>**
 
 9. **Getting ComfyUI-Manager:**<br>
-1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
-2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
+- After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+- Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+- Then you copy and paste this command:<br>
 `git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Relaunch the **Start-ComfyUI.bat**
+- Press enter and after its done you can close the cmd.<br>
+- Relaunch the **Start-ComfyUI.bat**
 
 **If you get a NUMPY Error in the CMD do the following:**<br>
 Install the Comfyui-Manager from below, then Click on Manager > Click on Install PIP Packages > type `numpy==1.26.4` > Click OK and restart the server as prompted.<br>

@@ -1027,7 +1027,7 @@ For AMD: https://www.amd.com/en/support/download/drivers.html<br>
 
 - Git 64bit needs to be installed, download the setup.exe from here: https://git-scm.com/download/win<br>
 - Python 3.11.9 64bit needs to be installed, download the setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
-- Python 3.10.9 works too but should be replaced by Python 3.11.9 as its newer has more bugs fixed and supports everything.<br>
+- Python 3.10.11 works too but should be replaced by Python 3.11.9 as its newer has more bugs fixed and supports everything.<br>
 In the first screen check "Add Python to Path", and Optional in the last Screen click "Disable Windows Path Lenght Limit"<br>
 
 - Clear the Pip cache and the venv:<br>

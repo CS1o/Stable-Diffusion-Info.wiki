@@ -76,7 +76,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.10.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
@@ -85,7 +85,7 @@ C:\AI\
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--skip-python-version-check --xformers`<br>
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers`<br>
 Add the following command there too depending on your **GPU Vram**. (*Check Task Manager ->Performance ->GPU ->Dedicated GPU-Memory*)
 - **+11GB**: Nothing to add besides the already added.
 - **8-11GB**: `--medvram-sdxl --no-half-vae`<br>

@@ -67,14 +67,14 @@ Run the **setup.bat** and select _2. (Optional) Install cudnn files_ (if you wan
 
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin 24.1.1 Driver or **newer**.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Getting the OneTrainer AMD Fork:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda.<br>
 Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/OneTrainer.git && cd OneTrainer && py scripts/install_zluda.py`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -82,7 +82,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 6. Launch the **update.bat**, and wait until its done. Then close the cmd.<br>
 
 **Setting up Zluda**<br>
-**Important: If you already installed anything else with Zluda from my Guides, you can jump directly to Step 7. of the Zluda setup.**
+**Important: If you already installed anything else with Zluda from my Guides, you can jump directly to Step 7. of the Zluda setup.**<br>
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
@@ -129,14 +129,14 @@ https://civitai.com/articles/4789/lazy-lora-making-with-onetrainer-and-ai-genera
 
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin 24.1.1 Driver or **newer**<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Getting FluxGym:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda.<br>
 Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/cocktailpeanut/fluxgym && cd fluxgym && git clone -b sd3 https://github.com/kohya-ss/sd-scripts`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -156,7 +156,7 @@ Then rename the File and change the .txt to .bat<br>
 7. Using FluxGym wont work as Zluda is needed, so close everything and proceed with the next steps.<br>
 
 **Setting up Zluda**<br>
-**Important: If you already installed anything else with Zluda from my Guides, you can jump directly to Step 7. of the Zluda setup.**
+**Important: If you already installed anything else with Zluda from my Guides, you can jump directly to Step 7. of the Zluda setup.**<br>
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>

@@ -242,7 +242,8 @@ Dont use the same if you had installed the DirectML webui before.<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
-7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+Its not Ready to use. Close everything and proceed with the next Steps to setup Zluda.<br>
 
 **Setting up Zluda**<br>
 If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)<br>
@@ -538,7 +539,8 @@ Dont use the same if you had installed the DirectML webui before.<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --cuda-stream --attention-quad --skip-python-version-check`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
-7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+Its not Ready to use. Close everything and proceed with the next Steps to setup Zluda.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed Automatic1111 or ComfyUI Zluda Version with my Guide, you can jump directly to Step 7. of the Zluda setup.**<br>
@@ -664,7 +666,8 @@ In the first screen check "Add Python to Path"<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream --attention-quad --skip-python-version-check`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
-7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+Its not Ready to use. Close everything and proceed with the next Steps to setup Zluda.<br>
 
 **Setting up Zluda:**<br>
 **Important: If you already installed any Webui with Zluda from my Guide, you can jump directly to Step 7. of the Zluda setup.**<br>
@@ -933,7 +936,8 @@ Dont use the same if you had installed the DirectML webui before.<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort --medvram-sdxl`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
-7. Launch the webui-user.bat, you'll get an error. Just close and go with the next steps.<br>
+7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+Its not Ready to use. Close everything and proceed with the next Steps to setup Zluda.<br>
 
 To use HIP SDK 5.7 with ZLUDA you need to do the following steps:<br>
 1. Install **AMD HIP SDK 5.7.1** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
@@ -978,6 +982,7 @@ RX580 Users need to relaunch the webui-user.bat everytime the cmd crashes while 
 After 15-20 relaunchs the webui should open up and work.<br>
 
 ***
+
 ## ROCm HIP SDK 6.1 with ZLUDA Setup:
 **To use HIP SDK 6.1 with ZLUDA you need to do the following steps:**<br>
 

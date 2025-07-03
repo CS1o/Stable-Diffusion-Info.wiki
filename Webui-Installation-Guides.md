@@ -253,7 +253,7 @@ If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
-5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or a 9070/60**, you need to do the following steps:<br>
+5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
 > - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
@@ -362,7 +362,7 @@ Then rename the File and change the .txt to .bat<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
-5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or a 9070/60**, you need to do the following steps:<br>
+5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
 > - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
@@ -549,7 +549,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
-5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or a 9070/60**, you need to do the following steps:<br>
+5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
 > - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
@@ -675,7 +675,7 @@ In the first screen check "Add Python to Path"<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
-5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or a 9070/60**, you need to do the following steps:<br>
+5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
 > - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
@@ -818,7 +818,7 @@ except:
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
-5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or a 9070/60**, you need to do the following steps:<br>
+5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
 > - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>

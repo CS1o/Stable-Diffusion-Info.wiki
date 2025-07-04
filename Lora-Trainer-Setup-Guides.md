@@ -238,3 +238,89 @@ Save and close the File.
 **Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**
 
 (Source: https://github.com/cocktailpeanut/fluxgym)
+
+***
+
+## [AMD] Kohya_ss with Zluda<br>
+**Install Kohya_ss on AMD Windows with Zluda**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing Kohya_ss:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone --recursive https://github.com/bmaltais/kohya_ss.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. If only Python 3.10.11 64bit is installed, launch the **setup.bat**, and wait until its done. Then close the cmd.<br>
+6. If multiple Python Versions are installed, launch the **setup-3.10.bat**, and wait until its done. Then close the cmd.<br>
+7. Launch the **gui.bat** and select 1 for installing kohya_ss. After its done close everything.<br>
+8. In the Kohya_ss folder, click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter and then run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision -y`<br>
+`pip install torch==2.3.1 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
+9. Now right click and edit the gui.bat file.<br>
+At the last line where it shows: `python.exe kohya_gui.py %*`<br>
+change it to: `python.exe kohya_gui.py --noverify --inbrowser %*`<br>
+Save and close the File.
+10. Launch the gui.bat again. Let it install and close when its done. Proceed with the Zluda setup.<br>
+ 
+**Setting up Zluda**<br>
+**Important: If you already installed anything else with Zluda from my Guides, you can jump directly to Step 7. of the Zluda setup.**<br>
+**Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, then:<br>
+1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
+
+5. If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
+> - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+> - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
+> - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
+> - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+> - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+> - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+> There copy and rename the `library` folder to `old_library`<br>
+> - Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+> - If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding with the steps below.<br>
+
+6. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
+
+7. Go into the `C:\ZLUDA\` Folder.<br>
+There make copy of the **cublas.dll** and the **cusparse.dll** and **nvrtc.dll** inside the folder.
+Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>
+Copy **the three renamed** files to *kohya_ss\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+
+8. Launch the gui.bat
+
+Maybe needed steps:
+9. Now go into the kohya_ss\sd-scripts Folder.<br>
+There right click the sdxl_train_network.py and edit it with Notepad or Notepad++.<br>
+
+10. In the Script at line 5 it looks like this:
+```
+import torch
+from accelerate import Accelerator
+```
+overwrite it to:
+```
+import torch
+from accelerate import Accelerator
+import torch
+torch.backends.cudnn.enabled = False
+torch.backends.cuda.enable_flash_sdp(False)
+torch.backends.cuda.enable_math_sdp(True)
+torch.backends.cuda.enable_mem_efficient_sdp(False)
+if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
+    torch.backends.cuda.enable_cudnn_sdp(False)
+```
+Save and close the File.
+Relaunch the gui.bat

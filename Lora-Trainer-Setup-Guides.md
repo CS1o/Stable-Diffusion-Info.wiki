@@ -299,7 +299,7 @@ There make copy of the **cublas.dll** and the **cusparse.dll** and **nvrtc.dll**
 Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>
 Copy **the three renamed** files to *kohya_ss\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-8. Launch the gui.bat
+8. Launch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860
 
 Maybe needed steps:
 9. Now go into the kohya_ss\sd-scripts Folder.<br>
@@ -323,4 +323,4 @@ if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
     torch.backends.cuda.enable_cudnn_sdp(False)
 ```
 Save and close the File.
-Relaunch the gui.bat
+Relaunch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860

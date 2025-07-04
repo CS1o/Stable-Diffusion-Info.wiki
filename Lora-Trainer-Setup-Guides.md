@@ -13,11 +13,11 @@
 ***
 
 ## [NVIDIA] OneTrainer<br>
-**Install OneTrainer on AMD Windows for NVIDIA GPUs:**<br>
+**Install OneTrainer on Windows for NVIDIA GPUs:**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing OneTrainer:**
@@ -35,11 +35,11 @@ In the first Python install screen check "Add Python to Path"<br>
 ***
 
 ## [NVIDIA] Kohya_ss<br>
-**Install Kohya_ss on AMD Windows for NVIDIA GPUs:**<br>
+**Install Kohya_ss on Windows for NVIDIA GPUs:**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/ <br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing Koya_ss:**
@@ -57,6 +57,32 @@ The following steps are optional but will improve the learning speed for owners 
 Run the **setup.bat** and select _2. (Optional) Install cudnn files_ (if you want to use the latest supported cudnn version).<br>
 
 (Source: https://github.com/bmaltais/kohya_ss)
+
+***
+
+## [NVIDIA] FluxGym<br>
+**Getting FluxGym:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda.<br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/cocktailpeanut/fluxgym && cd fluxgym && git clone -b sd3 https://github.com/kohya-ss/sd-scripts`<br>
+4. Press enter and after its done you can close the cmd.<br>
+
+**Installing/Launching FluxGym:**<br>
+Now we need to create a Launch File to easily install and start FluxGym:<br>
+1. To create the File first open the link below in a new tab:<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-FluxGym-Nvidia.bat<br>
+2. Then on the Site make a right click and select "Save Site as/under"<br>
+3. Before Saving make sure to set the Filetype to All Files (.) then press Save.<br>
+4. If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
+in Win10 View > File Name Extensions<br>
+in Win11 View > Show > File Name Extensions<br>
+Then rename the File and change the .txt to .bat<br>
+5. Move the Start-FluxGym-Nvidia.bat into the fluxgym Folder.<br>
+6. Launch the Start-FluxGym-Nvidia.bat. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+(Source: https://github.com/cocktailpeanut/fluxgym)
 
 ***
 ***
@@ -144,15 +170,15 @@ Dont use the same if you had installed the DirectML webui before.<br>
 **Installing/Launching FluxGym:**<br>
 Now we need to create a Launch File to easily install and start FluxGym:<br>
 1. To create the File first open the link below in a new tab:<br>
-https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-FluxGym.bat<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-FluxGym-Zluda.bat<br>
 2. Then on the Site make a right click and select "Save Site as/under"<br>
 3. Before Saving make sure to set the Filetype to All Files (.) then press Save.<br>
 4. If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
 in Win10 View > File Name Extensions<br>
 in Win11 View > Show > File Name Extensions<br>
 Then rename the File and change the .txt to .bat<br>
-5. Move the Start-FluxGym.bat into the fluxgym Folder.<br>
-6. Launch the Start-FluxGym.bat. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+5. Move the Start-FluxGym-Zluda.bat into the fluxgym Folder.<br>
+6. Launch the Start-FluxGym-Zluda.bat. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 7. Using FluxGym wont work as Zluda is needed, so close everything and proceed with the next steps.<br>
 
 **Setting up Zluda**<br>

@@ -250,6 +250,7 @@ Save and close the File.
 ***
 
 ## [AMD] Kohya_ss with Zluda<br>
+_**WIP: Kohya_ss is very complex and has many settings. I dont have the time to test as it always complains about my test Folder structures. So if you know how to use Kohya_ss and want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
 **Install Kohya_ss on AMD Windows with Zluda**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>

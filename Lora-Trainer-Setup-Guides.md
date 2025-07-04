@@ -313,8 +313,8 @@ Copy **the three renamed** files to *kohya_ss\venv\Lib\site-packages\torch\lib* 
 
 **Maybe additional needed steps: (let me know)**<br>
 
-9. Go into the kohya_ss\sd-scripts Folder.<br>
-There right click the sdxl_train_network.py and edit it with Notepad or Notepad++.<br>
+9. Go into the _kohya_ss\sd-scripts_ Folder.<br>
+There right click the **sdxl_train_network.py** and edit it with Notepad or Notepad++.<br>
 
 10. In the Script at line 5 it looks like this:<br>
 ```

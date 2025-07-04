@@ -310,7 +310,7 @@ Copy **the three renamed** files to *kohya_ss\venv\Lib\site-packages\torch\lib* 
 8. Launch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
 **Important:** Make sure under **Parameters > Advanced > CrossAttention** to **disable xFormers**, set it to **None**.
 
-**Maybe needed steps:**<br>
+**Maybe additional needed steps: (let me know)**<br>
 9. Now go into the kohya_ss\sd-scripts Folder.<br>
 There right click the sdxl_train_network.py and edit it with Notepad or Notepad++.<br>
 

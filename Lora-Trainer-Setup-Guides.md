@@ -4,7 +4,7 @@
 ## Nvidia Install Guides:
 - [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-onetrainer)
 - [Kohya_ss](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-kohya_ss)
-- [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym) (WIP)
+- [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
 
 ## AMD Install Guides:
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
@@ -82,6 +82,14 @@ in Win11 View > Show > File Name Extensions<br>
 Then rename the File and change the .txt to .bat<br>
 5. Move the Start-FluxGym-Nvidia.bat into the fluxgym Folder.<br>
 6. Launch the Start-FluxGym-Nvidia.bat. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+7. RTX 50XX series GPUs have to do some additional steps to make it work:<br>
+Right click and edit the Start-FluyGym-Nvidia.bat<br>
+Change this line:<br>
+`pip install torch==2.3.1 torchvision==0.14.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121`<br>
+to this:<br>
+`pip install torch==2.7.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128 && pip install -U bitsandbytes`<br>
+Then save and close. Delete the venv folder before relaunching the Start-FluyGym-Nvidia.bat<br>
 
 (Source: https://github.com/cocktailpeanut/fluxgym)
 

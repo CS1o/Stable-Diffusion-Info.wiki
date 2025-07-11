@@ -91,7 +91,8 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 - **8-11GB**: `--medvram-sdxl --no-half-vae`<br>
 - **3-6GB**: `--medvram --no-half-vae`<br>
 - **2GB**: `--lowvram`<br>
-- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae `<br>
+- **RTX 50XX** cards need to use `--opt-sdp-attention` instead of `--xformers`<br>
+- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae`<br>
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
@@ -102,7 +103,6 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128`<br>
-`pip install xformers==0.0.30`<br>
 Then relaunch the webui-user.bat<br>
 
 ***
@@ -167,7 +167,7 @@ Then right click and edit the environment.bat, set SKIP_VENV to 0 and save.<br>
 Then run the **run.bat** to start the installation and to start Forge.<br>
 To update, launch the **update.bat**.<br>
 
-For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--xformers --cuda-malloc --cuda-stream`<br>
+For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-malloc --cuda-stream`<br>
 
 RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 - Go into the _webui_forge_cu121_torch231/webui_ folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
@@ -175,7 +175,6 @@ RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128`<br>
-`pip install xformers==0.0.30`<br>
 Then relaunch the webui-user.bat<br>
 
 **Alternative:** ReForge (Forge Webui Fork):

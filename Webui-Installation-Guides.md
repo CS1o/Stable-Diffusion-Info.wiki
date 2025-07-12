@@ -613,7 +613,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--directml`<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--directml --attention-quad`<br>
 - **RX 5xx** cards additional need: `--no-half`<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
@@ -626,7 +626,7 @@ If you want to link all models from an other Webui you can do that by editing th
 set PYTHON=
 set GIT=
 set VENV_DIR=
-set COMMANDLINE_ARGS=--zluda
+set COMMANDLINE_ARGS=--directml --attention-quad
 
 @REM Uncomment following code to reference an existing A1111 checkout.
 set A1111_HOME="C:/SD-Zluda/stable-diffusion-webui-amdgpu"

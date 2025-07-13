@@ -103,7 +103,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-`pip install xformers==0.0.31`
+`pip install xformers==0.0.31`<br>
 Then relaunch the webui-user.bat<br>
 
 ***

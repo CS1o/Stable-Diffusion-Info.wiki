@@ -172,7 +172,8 @@ RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 - Go into the _webui_forge_cu121_torch231/system_ folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 - Copy and paste these commands one by one:<br>
 `.\python\python.exe -m pip uninstall torch torchvision torchaudio -y`<br>
-`.\python\python.exe -m pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128`<br>
+`.\python\python.exe -m pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
+`.\python\python.exe -m pip install xformers==0.0.31`<br>
 After its done, relaunch the run.bat<br>
 
 **Alternative:** ReForge (Forge Webui Fork):

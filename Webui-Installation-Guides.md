@@ -249,7 +249,7 @@ If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
@@ -258,7 +258,7 @@ If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
 > - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-> - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 > - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 > - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
 > There copy and rename the `library` folder to `old_library`<br>
@@ -358,7 +358,7 @@ Then rename the File and change the .txt to .bat<br>
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
@@ -367,7 +367,7 @@ Then rename the File and change the .txt to .bat<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
 > - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-> - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 > - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 > - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
 > There copy and rename the `library` folder to `old_library`<br>
@@ -546,7 +546,7 @@ Its not Ready to use. Close everything and proceed with the next Steps to setup 
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
@@ -555,7 +555,7 @@ Its not Ready to use. Close everything and proceed with the next Steps to setup 
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
 > - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-> - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 > - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 > - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
 > There copy and rename the `library` folder to `old_library`<br>
@@ -673,7 +673,7 @@ Its not Ready to use. Close everything and proceed with the next Steps to setup 
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
@@ -682,7 +682,7 @@ Its not Ready to use. Close everything and proceed with the next Steps to setup 
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
 > - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-> - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 > - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 > - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
 > There copy and rename the `library` folder to `old_library`<br>
@@ -816,7 +816,7 @@ except:
 
 **Important:** If you want to use the latest ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, then:<br>
 1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-2. Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
@@ -825,7 +825,7 @@ except:
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
 > - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
-> - Download the latest Zluda files for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 > - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 > - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
 > There copy and rename the `library` folder to `old_library`<br>

@@ -103,7 +103,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 `pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-`pip install xformers==0.0.31`<br>
+`pip install xformers==0.0.31.post1`<br>
 Then relaunch the webui-user.bat<br>
 
 ***
@@ -174,7 +174,7 @@ RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 - Copy and paste these commands one by one:<br>
 `.\python\python.exe -m pip uninstall torch torchvision torchaudio -y`<br>
 `.\python\python.exe -m pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-`.\python\python.exe -m pip install xformers==0.0.31`<br>
+`.\python\python.exe -m pip install xformers==0.0.31.post1`<br>
 After its done, relaunch the run.bat<br>
 
 **Alternative:** ReForge (Forge Webui Fork):

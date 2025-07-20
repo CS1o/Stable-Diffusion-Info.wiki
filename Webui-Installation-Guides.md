@@ -91,7 +91,6 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 - **8-11GB**: `--medvram-sdxl --no-half-vae`<br>
 - **3-6GB**: `--medvram --no-half-vae`<br>
 - **2GB**: `--lowvram`<br>
-- **RTX 50XX** cards need to use `--opt-sdp-attention` instead of `--xformers`<br>
 - **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae`<br>
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
@@ -101,7 +100,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 - Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 - Copy and paste these four commands one by one:<br>
 `venv\scripts\activate`<br>
-`pip uninstall torch torchvision torchaudio -y`<br>
+`pip uninstall torch torchvision torchaudio xformers -y`<br>
 `pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
 `pip install xformers==0.0.31.post1`<br>
 Then relaunch the webui-user.bat<br>
@@ -166,7 +165,7 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and first launch the **update.bat**<br>
 Then run the **run.bat** to start the installation and to start Forge.<br>
 
-For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-malloc --cuda-stream`<br>
+For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-malloc --cuda-stream --xformers`<br>
 Then save and close the file. Relaunch the run.bat<br>
 
 RTX 50XX series GPUs have to do some additional steps to make it work:<br>

@@ -491,6 +491,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 1. For this you need to follow my [[AMD] Comfyui with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Installation-Guides#amd-comfyui-with-zluda) Guide.
 2. After you succesfully installed Comfyui with ZLUDA you need to go into the _SwarmUI\dlbackend\comfy_ Folder. There delete the exsiting ComfyUI Folder and copy your new ComfyUI Folder into.
 3. When thats done you can launch the **launch-windows.bat** file in the SwarmUI Folder and your done.
+4. You may need to adjust Model paths in the Settings of SwarmUI.
 
 ***
 

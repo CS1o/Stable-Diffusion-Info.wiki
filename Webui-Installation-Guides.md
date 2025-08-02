@@ -629,7 +629,6 @@ Dont use the same if you had installed the DirectML webui before.<br>
 - **RX 5xx** cards additional need: `--no-half`<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
-
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
 `ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
 

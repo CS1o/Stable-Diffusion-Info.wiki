@@ -95,7 +95,6 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
-
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
 `ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
 

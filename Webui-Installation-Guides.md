@@ -325,7 +325,7 @@ Here are the [Install Instructions](https://github.com/patientx/ComfyUI-Zluda/is
 Link to ComfyUI-Zluda by PatientX: https://github.com/patientx/ComfyUI-Zluda<br>
 If you run into issues with it, please dont open up issues here and instead on his repo.<br>
 
-**Option 2: - Manual setup:**<br>
+**Option 2: - Manual setup [Outdated, needs rework]:**<br>
 If you have a AMD RX 6000 or 7000 Series and want ROCm 6.2 or 6.1 support follow my manual Guide below:<br>
 
 **Install ComfyUI on AMD Windows with Zluda:**<br>

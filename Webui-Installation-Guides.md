@@ -242,13 +242,13 @@ In the first Python install screen check "Add Python to Path"<br>
 **Important: If you already had setup Zluda before from my other Guides, you can skip the Zluda setup.**<br>
 If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)<br>
 
-**Important:** To use ROCm HIP SDK 6.2.4 and your GPU is **higher/newer than a RX6800 but is not a 9070/60**, do:<br>
-1. Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+**Important:** To use ROCm HIP SDK 6.4.2 and your GPU is **higher/newer than a RX6800 or is a 9070/60**, do:<br>
+1. Download and install AMD HIP SDK 6.4.2 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
 2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
 3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
 4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
 
-5. To use the latest ROCm HIP SDK 6.2.4 and your GPU is **below/older than a RX 6800 or is a 9070/60**, you need to do the following steps:<br>
+5. For GPUs that are **below/older than a RX 6800**, you need to do the following steps:<br>
 > - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
 > - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
 > - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>

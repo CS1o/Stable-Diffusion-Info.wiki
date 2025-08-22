@@ -331,6 +331,7 @@ Link to ComfyUI-Zluda by PatientX: https://github.com/patientx/ComfyUI-Zluda<br>
 If you run into issues with it, please dont open up issues here and instead on his repo.<br>
 
 **Option 2: - Manual setup [Outdated, needs rework]:**<br>
+**Warning: (Doesnt work with HIP SDK 6.4 currently)**<br>
 If you have a AMD RX 6000 or 7000 Series and want ROCm 6.2 or 6.1 support follow my manual Guide below:<br>
 
 **Install ComfyUI on AMD Windows with Zluda:**<br>
@@ -669,7 +670,7 @@ call webui.bat
 ***
 
 ## [AMD] ReForge with ZLUDA<br>
-**Warning: (Doesnt work with HIP SDK 6.4 currently)**
+**Warning: (Doesn't work with HIP SDK 6.4 currently)**<br>
 **Install ReForge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 
@@ -773,7 +774,7 @@ call webui.bat
 ***
 
 ## [AMD] Fooocus with ZLUDA
-**Warning: (Doesnt work with HIP SDK 6.4 currently)**
+**Warning: (Doesn't work with HIP SDK 6.4 currently)**<br>
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>

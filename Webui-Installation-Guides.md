@@ -669,6 +669,7 @@ call webui.bat
 ***
 
 ## [AMD] ReForge with ZLUDA<br>
+**Warning: (Doesnt work with HIP SDK 6.4 currently)**
 **Install ReForge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 
@@ -772,6 +773,7 @@ call webui.bat
 ***
 
 ## [AMD] Fooocus with ZLUDA
+**Warning: (Doesnt work with HIP SDK 6.4 currently)**
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>

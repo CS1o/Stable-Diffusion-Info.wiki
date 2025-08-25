@@ -423,7 +423,7 @@ Then run the following two commands one by one:<br>
 `pip install gguf`<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
-If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
 `base_path: C:\SD-Zluda\stable-diffusion-webui-amdpgu`<br>

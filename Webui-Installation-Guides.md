@@ -124,10 +124,10 @@ Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the 
 5. Relaunch the **run_nvidia_gpu.bat**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
-If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
-`base_path: C:\AI\stable-diffusion-webui`<br>
+`base_path: "C:/AI/stable-diffusion-webui/"`<br>
 Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
@@ -153,10 +153,10 @@ C:\AI\
 **Linking Models, Loras, etc. from other Webui's or Folders to SwarmUI:**<br>
 If you want to link all models from an other Webui you can do that by:<br>
 going into the _SwarmUI\dlbackend\comfy\ComfyUI_ folder.<br>
-there rename the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+there rename the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the base_path line <br>
-like in my Example that links to my Auto1111 Webui:`base_path: C:\AI\stable-diffusion-webui`<br>
+like in my Example that links to my Auto1111 Webui:`base_path: "C:/AI/stable-diffusion-webui/"`<br>
 Then relaunch the launch-windows.bat<br>
 
 ***
@@ -426,7 +426,7 @@ Then run the following two commands one by one:<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
-`base_path: C:\SD-Zluda\stable-diffusion-webui-amdpgu`<br>
+`base_path: "C:/SD-Zluda/stable-diffusion-webui-amdpgu/"`<br>
 Then save and relaunch the Start-Comfyui.bat<br>
 
 ***
@@ -471,10 +471,10 @@ Then rename the File and change the .txt to .bat<br>
 5. Relaunch the **Start-ComfyUI-DirectML.bat**
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
-If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.example.yaml` to `extra_model_paths.yaml`<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
-`base_path: C:\SD-Zluda\stable-diffusion-webui-directml`<br>
+`base_path: "C:/SD-Zluda/stable-diffusion-webui-directml/"`<br>
 Then save and relaunch the Start-Comfyui.bat<br>
 
 ***

@@ -167,7 +167,7 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and first launch the **update.bat**<br>
 Then run the **run.bat** to start the installation and to start Forge.<br>
 
-For a better Performance edit the webui-user.bat (right click), in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream`<br>
+For a better Performance edit the webui-user.bat (by right click, edit), located in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream --xformers`<br>
 Then save and close the file. Relaunch the run.bat<br>
 
 RTX 50XX series GPUs have to do some additional steps to make it work:<br>
@@ -186,6 +186,7 @@ For RTX 50XX GPUs this additional commmand is also needed but currently it doesn
 **Alternative:** ReForge (Forge Webui Fork):
 Its a Combination of Automatic1111 and Forge.<br>
 https://github.com/Panchovix/stable-diffusion-webui-reForge<br>
+Same setup as Automatic1111 by Git cloning the repo and adding the launch args from Forge.<br>
 
 **Old Forge Version:**<br>
 For people who want the old Forge but with less features and no updates. Better switch to ReForge.<br>
@@ -199,7 +200,7 @@ If you want to link all models from an other Webui you can do that by editing th
 set PYTHON=
 set GIT=
 set VENV_DIR=
-set COMMANDLINE_ARGS=
+set COMMANDLINE_ARGS=--cuda-stream --xformers
 
 @REM Uncomment following code to reference an existing A1111 checkout.
 set A1111_HOME=C:/AI/stable-diffusion-webui

@@ -919,9 +919,9 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 
 ## Any Webui with TheRock by AMD:<br>
 This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ReForge / Forge / ComfyUI.<br>
-This can also work with any other programm which uses cuda primarily.<br>
-It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1201 GPUs.<br>
-Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or 3.12 to be installed before starting.<br>
+This can also work with any other programm which uses torch.<br>
+It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
+Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) to be installed before starting.<br>
 
 The Steps are very similar for each Webui.<br>
 **Setup the prefered Webui:**<br>

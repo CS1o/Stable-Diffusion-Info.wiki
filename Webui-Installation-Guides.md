@@ -921,7 +921,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ReForge / Forge / ComfyUI.<br>
 This can also work with any other programm which uses cuda primarily.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1201 GPUs.<br>
-Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) to be installed before starting.<br>
+Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or 3.12 to be installed before starting.<br>
 
 The Steps are very similar for each Webui.<br>
 **Setup the prefered Webui:**<br>
@@ -931,22 +931,20 @@ C:\TheRock\
 3. Then you use the git clone command to download the the prefered webui. For example here is ReForge.<br>
 `git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS=<br> 
-For Forge and ReForge add: `--skip-python-version-check --cuda-stream`<br>
-For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (opt-sdp-attention is insane fast but breaks RESRGAN based upscaling. Its up to you if you want to add it).<br>
+5. Edit the webui-user.bat (right click, edit)<br>
+At the second line below echo off you need to add: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+At the line COMMANDLINE_ARGS=<br>
+For Forge / ReForge / ForgeNeo add: `--skip-python-version-check --cuda-stream`<br>
+For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (opt-sdp-attention is very fast but unstable. Its up to you if you want to add it).<br>
 For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
 6. Launch the webui-user.bat and let it install everything until it opens in the browser. Then close it.<br>
 
 **Setup TheRock:**<br>
-1. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
-2. Copy these three files (torch, torchaudio, torchvision) to the folder of the Webui where the webui-user.bat or the venv is located.<br>
-3. In that Folder (for example: stable-diffusion-webui-reForge), click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+While in the webuis folder click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 4. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio`<br>
-`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
-`pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
-`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
+`pip uninstall torch torchvision torchaudio` and press y if it asks.<br>
+`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`
 5. Relaunch the webui-user.bat and your done.<br>
 
 ***

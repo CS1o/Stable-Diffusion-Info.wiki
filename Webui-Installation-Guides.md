@@ -73,7 +73,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 
 ## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
-**Not recommended for RTX 50xx Users, instead use Forge NEO or ComfyUI**
+**Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**
 
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
@@ -164,7 +164,7 @@ Then relaunch the launch-windows.bat<br>
 ***
 
 ## [NVIDIA] Forge
-**Not recommended for RTX 50xx Users, instead switch to Forge NEO**
+**Not recommended for RTX 50xx Users, instead switch to Forge Neo**
 Download the latest Forge build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
 Unzip the File into a Folder and first launch the **update.bat**<br>
@@ -214,6 +214,37 @@ set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
 
 call webui.bat
 ```
+
+***
+
+## [NVIDIA] Forge Neo
+
+**Preparation:**
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
+- **RTX 50xx**: `--cuda-stream --flash --fast-fp16` (Sage attention 2 has to be manually installed shown [here](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo?tab=readme-ov-file#install-sageattention-2)  and then you can switch --flash to --sage)
+- **RTX 30xx/40xx**: `--cuda-stream --sage --fast-fp16 --xformers`<br>
+- **RTX 20xx**: `--cuda-stream --flash --xformers`<br>
+- **GTX 1xxx**: `--cuda-stream --xformers`<br>
+
+6. After editing, save and launch the webui-user.bat.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
+`--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
+`--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
+`--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
 
 ***
 

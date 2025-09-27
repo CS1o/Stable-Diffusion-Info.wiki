@@ -218,7 +218,8 @@ call webui.bat
 ***
 
 ## [NVIDIA] Forge Neo
-
+A Fork of Forge with more updates, supported models and better performance.<br>
+**For GTX 1xxx Users please use the normal Forge instead.**<br>
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
@@ -234,8 +235,8 @@ C:\AI\
 5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
 - **RTX 50xx**: `--cuda-stream --flash --fast-fp16 --xformers` (Sage attention 2 has to be manually installed shown [here](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo?tab=readme-ov-file#install-sageattention-2)  and then you can switch --flash to --sage)
 - **RTX 30xx/40xx**: `--cuda-stream --sage --fast-fp16 --xformers`<br>
-- **RTX 20xx**: `--cuda-stream --flash --xformers`<br>
-- **GTX 1xxx**: `--cuda-stream --xformers`<br>
+- **RTX 20xx**: `--flash --xformers`<br>
+- **GTX 1xxx**: `--xformers`<br>
 
 6. After editing, save and launch the webui-user.bat.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
@@ -977,7 +978,7 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `pip uninstall torch torchvision torchaudio` and press y if it asks.<br>
 `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`
 5. Relaunch the webui-user.bat and your done.<br>
-**Warning: The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heave performance tasks are done.**
+**Warning: The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.**
 
 ***
 

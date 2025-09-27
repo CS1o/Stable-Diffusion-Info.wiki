@@ -949,7 +949,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 ***
 
 ## Any Webui with TheRock by AMD:<br>
-This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ReForge / Forge / ComfyUI.<br>
+This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ComfyUI / Forge and Forks.<br>
 This can also work with any other programm which uses torch.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Requires [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) to be installed before starting.<br>
@@ -977,6 +977,7 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `pip uninstall torch torchvision torchaudio` and press y if it asks.<br>
 `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`
 5. Relaunch the webui-user.bat and your done.<br>
+**Warning: The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heave performance tasks are done.**
 
 ***
 

@@ -73,6 +73,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 
 ## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
+**Not recommended for RTX 50xx Users, instead use Forge NEO or ComfyUI**
 
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
@@ -104,8 +105,8 @@ If you get the following error in the CMD then just restart the webui-user.bat (
 - Copy and paste these four commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio xformers -y`<br>
-`pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-`pip install xformers==0.0.31.post1`<br>
+`pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
+`pip install xformers==0.0.32`<br>
 Then relaunch the webui-user.bat<br>
 
 ***
@@ -163,6 +164,7 @@ Then relaunch the launch-windows.bat<br>
 ***
 
 ## [NVIDIA] Forge
+**Not recommended for RTX 50xx Users, instead switch to Forge NEO**
 Download the latest Forge build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
 Unzip the File into a Folder and first launch the **update.bat**<br>
@@ -175,23 +177,18 @@ RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 - Go into the _webui_forge_cu121_torch231/system_ folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 - Copy and paste these commands one by one:<br>
 `.\python\python.exe -m pip uninstall torch torchvision torchaudio -y`<br>
-`.\python\python.exe -m pip install torch==2.7.1 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
+`.\python\python.exe -m pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
 After its done, relaunch the run.bat<br>
 
 Xformers is experimental on Forge and can be activated by adding --xformers to the webui-user.bat.<br>
 
 For RTX 50XX GPUs this additional commmand is also needed but currently it doesnt work because the lack of triton.<br>
-`.\python\python.exe -m pip install xformers==0.0.31.post1`<br>
-
+`.\python\python.exe -m pip install xformers==0.0.32`<br>
 
 **Alternative:** ReForge (Forge Webui Fork):
 Its a Combination of Automatic1111 and Forge.<br>
 https://github.com/Panchovix/stable-diffusion-webui-reForge<br>
 Same setup as Automatic1111 by Git cloning the repo and adding the launch args from Forge.<br>
-
-**Old Forge Version:**<br>
-For people who want the old Forge but with less features and no updates. Better switch to ReForge.<br>
-https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/previous/webui_forge_cu121_torch21_f0017.7z<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:

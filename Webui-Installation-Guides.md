@@ -11,7 +11,7 @@
 - [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)
 
-## AMD Install Guides:
+## $${\color{AMD}Red}$$ Install Guides:
 
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)

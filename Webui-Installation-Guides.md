@@ -8,7 +8,7 @@
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)
 - [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
 - [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge)
-- [Forge NEO](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo)
+- [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)
 
 ## AMD Install Guides:
@@ -245,6 +245,8 @@ If you want to link all models from an other Webui you can do that by editing th
 `--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
 `--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
 `--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
+
+(Source: https://github.com/Haoming02/sd-webui-forge-classic/tree/neo#stable-diffusion-webui-forge---neo)
 
 ***
 

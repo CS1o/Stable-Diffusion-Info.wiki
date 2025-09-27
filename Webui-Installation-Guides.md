@@ -2,7 +2,7 @@
 
 
 
-## $\color{Green}{\textsf{NVIDIA}}$ Install Guides:
+## $\color{Lime}{\textsf{NVIDIA}}$ Install Guides:
 
 - [Automatic1111 (Stable-diffusion-webui)](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)

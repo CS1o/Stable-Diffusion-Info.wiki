@@ -865,13 +865,13 @@ The Steps are very similar for each Webui.<br>
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example:
 C:\TheRock\
 2. You go into the folder you created in this case TheRock, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you use the git clone command to download the the prefered webui. For example here is ReForge.<br>
-`git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
+3. Then you use the git clone command to download the the prefered webui. For example here is Forge Neo.<br>
+`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit)<br>
 At the second line below echo off you need to add: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 At the line COMMANDLINE_ARGS=<br>
-For Forge / ReForge / ForgeNeo add: `--skip-python-version-check --cuda-stream`<br>
+For Forge / ReForge / ForgeNeo add: `--skip-python-version-check --cuda-stream --attention-pytorch`<br>
 For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (opt-sdp-attention is very fast but unstable. Its up to you if you want to add it).<br>
 For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
 6. Launch the webui-user.bat and let it install everything until it opens in the browser. Then close it.<br>

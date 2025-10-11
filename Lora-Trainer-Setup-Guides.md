@@ -11,6 +11,10 @@
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
 - [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda) WIP, testing needed.
 
+- [OneTrainer with ROCm/TheRock] soon
+- [Khoya_ss with ROCm/TheRock] soon
+- [FluxGym with ROCm/TheRock] soon
+
 ***
 
 ## [NVIDIA] OneTrainer<br>

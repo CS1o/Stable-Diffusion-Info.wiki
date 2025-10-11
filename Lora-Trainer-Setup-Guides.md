@@ -9,7 +9,7 @@
 ## AMD Install Guides:
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
-- [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda) WIP, testing needed.
+- [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda)
 ***
 - [OneTrainer with ROCm/TheRock] soon
 - [Khoya_ss with ROCm/TheRock] soon
@@ -346,3 +346,5 @@ if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
 ```
 Save and close the File.<br>
 Relaunch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
+
+***

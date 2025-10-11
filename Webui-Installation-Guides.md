@@ -170,15 +170,15 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and first launch the **update.bat**<br>
 Then run the **run.bat** to start the installation and to start Forge.<br>
 
-For a better Performance edit the webui-user.bat (by right click, edit), located in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream`<br>
-Then save and close the file. Relaunch the run.bat<br>
+For a better Performance edit the **webui-user.bat** (by right click, edit), located in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream`<br>
+Then save and close the file. Relaunch the **run.bat**<br>
 
 RTX 50XX series GPUs have to do some additional steps to make it work:<br>
 - Go into the _webui_forge_cu121_torch231/system_ folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 - Copy and paste these commands one by one:<br>
 `.\python\python.exe -m pip uninstall torch torchvision torchaudio -y`<br>
 `.\python\python.exe -m pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-After its done, relaunch the run.bat<br>
+After its done, relaunch the **run.bat**<br>
 
 Xformers is experimental on Forge and can be activated by adding --xformers to the webui-user.bat.<br>
 
@@ -257,6 +257,13 @@ https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5
 
 Unzip the File into a Folder and launch the **run.bat** to start the installation and to start Fooocus in general.<br>
 There are also two Presets which can be launched by running **run_anime.bat** and **run_realistic.bat**
+
+RTX 50XX series GPUs have to do some additional steps to make it work:<br>
+- Go into the _Fooocus_win64_2-5-0_ folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+- Copy and paste these commands one by one:<br>
+`.\python\python.exe -m pip uninstall torch torchvision torchaudio -y`<br>
+`.\python\python.exe -m pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
+After its done, relaunch the **run.bat**<br>
 
 ***
 ***

@@ -161,6 +161,7 @@ https://civitai.com/articles/4789/lazy-lora-making-with-onetrainer-and-ai-genera
 ***
 
 ## [AMD] FluxGym with ZLUDA<br>
+**Currently broken with HIP SDK 6.4**<br>
 **Install FluxGym on AMD Windows with Zluda:**<br>
 [Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 

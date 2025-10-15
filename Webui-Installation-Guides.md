@@ -894,7 +894,8 @@ RX 7900XTX (GFX110x): `python -m pip install --index-url https://d2awnip2yjpvqn.
 AMD Strix Halo iGPU (GFX1151): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
 5. Relaunch the webui-user.bat and your done.<br>
 **$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
-It's a known bug right now and will get fixed in upcoming versions.**
+It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.**<br>
+Its recommended when upscaling (Hires fix) to also enable the Tiled VAE option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called Tiled VAE Decode.<br>
 
 ***
 

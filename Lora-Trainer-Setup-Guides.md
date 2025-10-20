@@ -377,7 +377,7 @@ Now copy and paste only the one command that is for your GPU type:<br>
 **RX 7900XTX (GFX110x):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
 **AMD Strix Halo iGPU (GFX1151):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
 9. Now right click and edit the start-ui.bat file.<br>
-Below line 40 **add** this line: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+In the second line **add** this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 Save and close the File.<br>
 9. Launch the start-ui.bat to launch OneTrainer.<br>
 10. To update OneTrainer launch the update.bat sometimes.

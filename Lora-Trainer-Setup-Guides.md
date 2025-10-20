@@ -348,3 +348,80 @@ Save and close the File.<br>
 Relaunch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
 
 ***
+
+## [AMD] OneTrainer with ROCm/TheRock<br>
+**Install OneTrainer on AMD Windows with TheRock:**<br>
+[Supported GPUs] GFX11xx and GFX12xx <br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python [3.11.9](https://www.python.org/downloads/release/python-31011/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) 64bit Windows installer .exe<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+Setup OneTrainer:<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
+2. You go into the folder you created in this case C:\Ai, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+3. Then you copy and paste this command:<br>
+`https://github.com/Nerogar/OneTrainer.git`
+4. Press enter and after its done you can close the cmd.<br>
+6. Launch the install.bat. It can take very long. After its done close the cmd.<br>
+
+Setup TheRock:<br>
+7. In the OneTrainer folder, click in the explorer bar (not searchbar) and type `cmd` then press enter.<br>
+8. Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip uninstall torch torchvision -y`<br>
+Now copy and paste only the one command that is for your GPU type:<br>
+RX 9070/9060, XT, (GFX120x): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
+RX 7900XTX (GFX110x): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
+AMD Strix Halo iGPU (GFX1151): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
+9. Now right click and edit the start-ui.bat file.<br>
+Below line 40 **add** this line: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+Save and close the File.<br>
+9. Launch the start-ui.bat to launch OneTrainer.<br>
+10. To update OneTrainer launch the update.bat sometimes.
+
+***
+
+## [AMD] Khoya_ss with ROCm/TheRock<br>
+**Install Khoya_ss on AMD Windows with TheRock:**<br>
+[Supported GPUs] GFX11xx and GFX12xx <br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python [3.11.9](https://www.python.org/downloads/release/python-31011/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) 64bit Windows installer .exe<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+Setup Kohya_ss:<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
+2. You go into the folder you created in this case C:\Ai, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone --recursive https://github.com/bmaltais/kohya_ss.git`
+4. Press enter and after its done you can close the cmd.<br>
+6. Launch the setup.bat and select 1 for installing kohya_ss. It can take very long. After its done the Menu reappears, then close the cmd.<br>
+
+Setup TheRock:<br>
+7. In the Kohya_ss folder, click in the explorer bar (not searchbar) and type `cmd` then press enter.<br>
+8. Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip uninstall torch torchvision xformers -y`<br>
+Now copy and paste only the one command that is for your GPU type:<br>
+RX 9070/9060, XT, (GFX120x): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
+RX 7900XTX (GFX110x): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
+AMD Strix Halo iGPU (GFX1151): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
+9. Now right click and edit the gui.bat file.<br>
+**Change** the Python Version in second line at `set PYTHON_VER=` to either 3.11.9 or 3.12.10<br>
+Below **add** this line: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+At the bottom part there are **two** lines where it shows: `python.exe kohya_gui.py %*`<br>
+change boath to: `python.exe kohya_gui.py --noverify --inbrowser %*`<br>
+Save and close the File.<br>
+9. Launch the gui.bat and Khoya_ss should open in the Browser.<br>
+Important: Make sure under Parameters > Advanced > CrossAttention to disable xFormers, set it to None.<br>
+
+***
+
+
+
+

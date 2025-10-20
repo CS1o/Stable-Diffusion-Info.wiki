@@ -11,7 +11,7 @@
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
 - [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda)
 ***
-- [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
+- [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock) Broken caused by mismatching dependencies!
 - [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock)
 - [FluxGym with ROCm/TheRock]
 
@@ -350,6 +350,7 @@ Relaunch the gui.bat, wait a bit and then open the local Kohya webui: http://127
 ***
 
 ## [AMD] OneTrainer with ROCm/TheRock<br>
+**Currently broken, caused by mismatching dependencies from OneTrainer itself. Feel free to let me know some fixes.
 **Install OneTrainer on AMD Windows with TheRock:**<br>
 [Supported GPUs] GFX11xx and GFX12xx <br>
 

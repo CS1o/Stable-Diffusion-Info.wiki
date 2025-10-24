@@ -889,9 +889,9 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
-RX 9070/9060, XT, (GFX120x): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
-RX 7900XTX (GFX110x): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
-AMD Strix Halo iGPU (GFX1151): `python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
+RX 9070/9060, XT, (GFX120x): `pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
+RX 7900XTX (GFX110x): `pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
+AMD Strix Halo iGPU (GFX1151): `pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
 5. Relaunch the webui-user.bat and your done.<br>
 **$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.**<br>

@@ -887,7 +887,7 @@ For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br
 While in the webuis folder click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 4. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio bitsandbytes -y`<br>
+`pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br> `pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
 RX 7900XTX (GFX110x):<br> `pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>

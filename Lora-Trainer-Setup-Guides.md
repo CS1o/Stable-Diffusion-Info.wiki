@@ -374,9 +374,9 @@ Setup TheRock:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
-**RX 9070/9060, XT, (GFX120x):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
-**RX 7900XTX (GFX110x):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
-**AMD Strix Halo iGPU (GFX1151):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
+**RX 9070/9060, XT, (GFX120x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
+**RX 7900XTX (GFX110x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
+**AMD Strix Halo iGPU (GFX1151):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
 9. Now right click and edit the start-ui.bat file.<br>
 In the second line **add** this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 Save and close the File.<br>
@@ -410,9 +410,9 @@ Setup TheRock:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision xformers -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
-**RX 9070/9060, XT, (GFX120x):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
-**RX 7900XTX (GFX110x):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
-**AMD Strix Halo iGPU (GFX1151):**<br>`python -m pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
+**RX 9070/9060, XT, (GFX120x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
+**RX 7900XTX (GFX110x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
+**AMD Strix Halo iGPU (GFX1151):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
 9. Now right click and edit the gui.bat file.<br>
 **Change** the Python Version in second line at `set PYTHON_VER=` to either 3.11.9 or 3.12.10<br>
 Below **add** this line: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>

@@ -881,7 +881,7 @@ At the line COMMANDLINE_ARGS=<br>
 For Forge / ReForge / ForgeNeo add: `--skip-python-version-check --cuda-stream --attention-pytorch`<br>
 For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (opt-sdp-attention is very fast but unstable. Its up to you if you want to add it).<br>
 For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br>
-6. Launch the webui-user.bat and let it install everything until it opens in the browser. Then close it.<br>
+6. Launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps.<br>
 
 **Setup TheRock:**<br>
 While in the webuis folder click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>

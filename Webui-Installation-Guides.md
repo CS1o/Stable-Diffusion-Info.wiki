@@ -529,7 +529,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --cuda-stream --attention-quad --skip-ort --skip-python-version-check`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
-If you get the following error in the CMD `**No model named "optimum.onnxruntime"**` do this:<br>
+If you get the following error in the CMD `No model named "optimum.onnxruntime"` do this:<br>
 Go inside the stable-diffusion-webui-amdgpu-forge folder.<br>
 Then click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
 Then you copy and paste these commands one by one:<br>

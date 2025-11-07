@@ -281,11 +281,11 @@ There Type cmd and hit enter and then run these three commands on by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision -y`<br>
 `pip install torch==2.3.1 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
-9. Now right click and edit the gui.bat file.<br>
+9. Now right click and edit the **gui.bat** file.<br>
 At the last line where it shows: `python.exe kohya_gui.py %*`<br>
 change it to: `python.exe kohya_gui.py --noverify --inbrowser %*`<br>
 Save and close the File.
-10. Launch the gui.bat again. Let it install and close when its done. Proceed with the Zluda setup.<br>
+10. Launch the **gui.bat** again. Let it install and close when its done. Proceed with the Zluda setup.<br>
  
 **Setting up Zluda**<br>
 **Important: If you already had setup Zluda before from my other Guides, you can skip the Zluda setup.**<br>
@@ -319,7 +319,7 @@ There make copy of the **cublas.dll** and the **cusparse.dll** and **nvrtc.dll**
 Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>
 Copy **the three renamed** files to *kohya_ss\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
 
-8. Launch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
+8. Launch the **gui.bat**, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
 **Important:** Make sure under **Parameters > Advanced > CrossAttention** to **disable xFormers**, set it to **None**.
 
 **Maybe additional needed steps: (let me know)**<br>
@@ -345,7 +345,7 @@ if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
     torch.backends.cuda.enable_cudnn_sdp(False)
 ```
 Save and close the File.<br>
-Relaunch the gui.bat, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
+Relaunch the **gui.bat**, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
 
 ***
 
@@ -417,13 +417,13 @@ Now copy and paste only the one command that is for your GPU type:<br>
 **RX 9070/9060, XT, (GFX120x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
 **RX 7900XTX (GFX110x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
 **AMD Strix Halo iGPU (GFX1151):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
-9. Now right click and edit the gui.bat file.<br>
+9. Now right click and edit the **gui.bat** file.<br>
 **Change** the Python Version in second line at `set PYTHON_VER=` to either 3.11.9 or 3.12.10<br>
 Below **add** this line: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 At the bottom part there are **two** lines where it shows: `python.exe kohya_gui.py %*`<br>
 change boath to: `python.exe kohya_gui.py --noverify --inbrowser %*`<br>
 Save and close the File.<br>
-9. Launch the gui.bat and Khoya_ss should open in the Browser.<br>
+9. Launch the **gui.bat** and Khoya_ss should open in the Browser.<br>
 Important: Make sure under Parameters > Advanced > CrossAttention to disable xFormers, set it to None.<br>
 
 ***

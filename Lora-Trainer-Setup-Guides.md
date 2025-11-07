@@ -154,7 +154,7 @@ Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64
 Copy **all** files to *OneTrainer/.zluda* and overwrite if asked.<br>
 
 8. Launch the **start-ui.bat**. It will open up in your default Browser.<br>
-**Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only.<br>**
+**Noteworthy: The first Training can take longer as it will first initialize ZLUDA in the background. This can take up from 15 to 40 minutes. First time only. "It will show Compilation is in progress. Please Wait..." a lot.<br>**
 
 **Attention:** In the Training tab set the Attention to Default or SDP instead of xformers as xformers won't work on AMD and you'll get an Error.
 

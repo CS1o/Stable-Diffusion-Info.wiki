@@ -530,8 +530,7 @@ In the first Python install screen check "Add Python to Path"<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/derrian-distro/LoRA_Easy_Training_Scripts`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Launch the **install.bat** and let it install everything. After its done close the cmd.<br>
-6. Now go into the **LoRA_Easy_Training_Scripts\backend** folder.
+5. Launch the **install.bat** and let it install everything. After its done close the cmd and proceed with the next steps.<br>
 
 **Setup TheRock:**<br>
 7. Download the three .whl files which include cp311 (or cp312 if your on python 3.12.10) in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>

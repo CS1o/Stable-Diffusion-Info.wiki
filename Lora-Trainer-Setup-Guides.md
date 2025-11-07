@@ -429,7 +429,7 @@ if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
 Save and close the File.<br>
 
 10. Launch the **run.bat**, wait a bit until it opens.<br>
-**Important:**Dont enable xformers as it's not compatible with AMD at the moment.
+**Important:** Dont enable xformers as it's not compatible with AMD at the moment.
 
 ***
 

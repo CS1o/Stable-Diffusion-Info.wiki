@@ -1,4 +1,4 @@
-# Lora Trainer Sezup Guides for Nvidia and AMD:
+# Lora Trainer Setup Guides for Nvidia and AMD on Windows:
 
 
 ## Nvidia Install Guides:

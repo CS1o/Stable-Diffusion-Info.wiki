@@ -350,7 +350,6 @@ Relaunch the gui.bat, wait a bit and then open the local Kohya webui: http://127
 ***
 
 ## [AMD] OneTrainer with ROCm/TheRock<br>
-**Currently broken, caused by mismatching dependencies. Feel free to let me know some fixes.
 **Install OneTrainer on AMD Windows with TheRock:**<br>
 [Supported GPUs] GFX11xx and GFX12xx <br>
 
@@ -368,20 +367,24 @@ Setup OneTrainer:<br>
 4. Press enter and after its done you can close the cmd.<br>
 6. Launch the install.bat. It can take very long. After its done close the cmd.<br>
 
-Setup TheRock:<br>
-7. In the OneTrainer folder, click in the explorer bar (not searchbar) and type `cmd` then press enter.<br>
-8. Now run these commands one by one:<br>
+**Setup TheRock:**<br>
+7. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
+8. Copy these three files (torch, torchaudio, torchvision) to the root folder of OneTrainer where the start-ui.bat or the venv is located.<br>
+9. In that Folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+10. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision -y`<br>
-Now copy and paste only the one command that is for your GPU type:<br>
-**RX 9070/9060, XT, (GFX120x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
-**RX 7900XTX (GFX110x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
-**AMD Strix Halo iGPU (GFX1151):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
-9. Now right click and edit the start-ui.bat file.<br>
+`pip uninstall torch torchvision torchaudio numpy`<br>
+`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
+`pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
+`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
+`pip install numpy==1.26.4`<br>
+Close the cmd after that.<br>
+
+11. Now right click and edit the start-ui.bat file.<br>
 In the second line **add** this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 Save and close the File.<br>
-9. Launch the start-ui.bat to launch OneTrainer.<br>
-10. To update OneTrainer launch the update.bat sometimes.
+12. Launch the start-ui.bat to launch OneTrainer.<br>
+13. To update OneTrainer launch the update.bat sometimes.
 
 ***
 

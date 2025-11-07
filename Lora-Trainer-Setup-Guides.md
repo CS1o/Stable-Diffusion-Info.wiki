@@ -261,8 +261,10 @@ Save and close the File.
 ***
 
 ## [AMD] Kohya_ss with Zluda<br>
-_**WIP: Kohya_ss is very complex and has many settings. I dont have the time to test as it always complains about my test Folder structures. So if you know how to use Kohya_ss and want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
 **Install Kohya_ss on AMD Windows with Zluda**<br>
+[Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
+_**WIP: Kohya_ss is very complex and has many settings. I dont have the time to test as it always complains about my test Folder structures. So if you know how to use Kohya_ss and want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
+
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
@@ -352,7 +354,10 @@ Relaunch the **gui.bat**, wait a bit and then open the local Kohya webui: http:/
 ***
 
 ## [AMD] LoRA_Easy_Training_Scripts with Zluda<br>
+**Install LoRA_Easy_Training_Scripts on AMD Windows with Zluda**<br>
+[Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 _**Untested: I dont train loras myself as I dont have the time to. So if you want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
+
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
@@ -474,7 +479,6 @@ Save and close the File.<br>
 ***
 
 ## [AMD] Khoya_ss with ROCm/TheRock<br>
-**Currently broken, caused by mismatching dependencies. Feel free to let me know some fixes.
 **Install Khoya_ss on AMD Windows with TheRock:**<br>
 [Supported GPUs] GFX11xx and GFX12xx <br>
 
@@ -517,7 +521,10 @@ Important: Make sure under Parameters > Advanced > CrossAttention to disable xFo
 ***
 
 ## [AMD] LoRA_Easy_Training_Scripts with ROCm/TheRock<br>
+**Install LoRA_Easy_Training_Scripts on AMD Windows with TheRock:**<br>
+[Supported GPUs] GFX11xx and GFX12xx <br>
 _**Untested: I dont train loras myself as I dont have the time to. So if you want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
+
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>

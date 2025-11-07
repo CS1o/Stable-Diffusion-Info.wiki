@@ -374,10 +374,11 @@ Setup OneTrainer:<br>
 10. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio numpy`<br>
+`pip install numpy==1.26.4`<br>
+Attention these commands below are for Python 3.11.9. For 3.12.10 just type torch... and press Tab to get the whole file name.<br>
 `pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
 `pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
 `pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
-`pip install numpy==1.26.4`<br>
 Close the cmd after that.<br>
 
 11. Now right click and edit the start-ui.bat file.<br>

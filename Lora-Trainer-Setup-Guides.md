@@ -14,6 +14,8 @@
 - [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
 - [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock)
 - [FluxGym with ROCm/TheRock]
+- [SimpleTuner with ROCm/TheRock]
+- [LoRA_Easy_Training_Scripts with ROCm/TheRock]
 
 ***
 

@@ -373,7 +373,7 @@ Setup OneTrainer:<br>
 9. In that Folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 10. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio numpy`<br>
+`pip uninstall torch torchvision torchaudio numpy -y`<br>
 `pip install numpy==1.26.4`<br>
 Attention these commands below are for Python 3.11.9. For 3.12.10 just type torch... and press Tab to get the whole file name.<br>
 `pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>

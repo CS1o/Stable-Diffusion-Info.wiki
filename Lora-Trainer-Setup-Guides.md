@@ -12,7 +12,7 @@
 - [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda)
 ***
 - [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
-- [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock) Currently broken caused by mismatching dependencies!
+- [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock)
 - [FluxGym with ROCm/TheRock]
 
 ***
@@ -370,7 +370,7 @@ Setup OneTrainer:<br>
 **Setup TheRock:**<br>
 7. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
 8. Copy these three files (torch, torchaudio, torchvision) to the root folder of OneTrainer where the start-ui.bat or the venv is located.<br>
-9. In that Folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+9. While Inside the OneTrainer folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 10. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio numpy -y`<br>
@@ -406,24 +406,28 @@ Setup Kohya_ss:<br>
 3. Then you copy and paste this command:<br>
 `git clone --recursive https://github.com/bmaltais/kohya_ss.git`
 4. Press enter and after its done you can close the cmd.<br>
-6. Launch the setup.bat and select 1 for installing kohya_ss. It can take very long. After its done the Menu reappears, then close the cmd.<br>
+6. Launch the **setup.bat** and select 1 for installing kohya_ss. It can take very long. After its done the Menu reappears, then close the cmd.<br>
 
-Setup TheRock:<br>
-7. In the Kohya_ss folder, click in the explorer bar (not searchbar) and type `cmd` then press enter.<br>
-8. Now run these commands one by one:<br>
+**Setup TheRock:**<br>
+7. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
+8. Copy these three files (torch, torchaudio, torchvision) to the root folder of Kohya_ss where the setup.bat or the venv is located.<br>
+9. While inside the Kohya_ss folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+10. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision xformers -y`<br>
-Now copy and paste only the one command that is for your GPU type:<br>
-**RX 9070/9060, XT, (GFX120x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx120X-all/ torch torchvision`<br>
-**RX 7900XTX (GFX110x):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx110X-dgpu/ torch torchvision`<br>
-**AMD Strix Halo iGPU (GFX1151):**<br>`pip install --index-url https://d2awnip2yjpvqn.cloudfront.net/v2/gfx1151/ torch torchvision`<br>
-9. Now right click and edit the **gui.bat** file.<br>
+`pip uninstall torch torchvision torchaudio numpy xformers -y`<br>
+`pip install numpy==1.26.4`<br>
+Attention these commands below are for Python 3.11.9. For 3.12.10 just type torch... and press Tab to get the whole file name.<br>
+`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
+`pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
+`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
+Close the cmd after that.<br>
+11. Now right click and edit the **gui.bat** file.<br>
 **Change** the Python Version in second line at `set PYTHON_VER=` to either 3.11.9 or 3.12.10<br>
 Below **add** this line: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 At the bottom part there are **two** lines where it shows: `python.exe kohya_gui.py %*`<br>
 change boath to: `python.exe kohya_gui.py --noverify --inbrowser %*`<br>
 Save and close the File.<br>
-9. Launch the **gui.bat** and Khoya_ss should open in the Browser.<br>
+12. Launch the **gui.bat** and Khoya_ss should open in the Browser.<br>
 Important: Make sure under Parameters > Advanced > CrossAttention to disable xFormers, set it to None.<br>
 
 ***

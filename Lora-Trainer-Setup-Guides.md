@@ -7,11 +7,13 @@
 - [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
 
 ## AMD Install Guides:
+**Using ZLUDA:**
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
 - [Khoya_ss with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda)
 - [LoRA_Easy_Training_Scripts with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-lora_easy_training_scripts-with-zluda)
-***
+
+**Using ROCm/TheRock:**
 - [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
 - [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock)
 - [FluxGym with ROCm/TheRock]

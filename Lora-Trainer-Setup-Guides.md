@@ -10,6 +10,7 @@
 - [OneTrainer with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-zluda)
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
 - [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda)
+- [LoRA_Easy_Training_Scripts with ZLUDA]
 ***
 - [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
 - [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock)
@@ -347,6 +348,88 @@ if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
 ```
 Save and close the File.<br>
 Relaunch the **gui.bat**, wait a bit and then open the local Kohya webui: http://127.0.0.1:7860<br>
+
+***
+
+## [AMD] LoRA_Easy_Training_Scripts with Zluda<br>
+_**Untested: I dont train loras myself as I dont have the time to. So if you want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing LoRA_Easy_Training_Scripts:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/derrian-distro/LoRA_Easy_Training_Scripts`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Launch the **install.bat** and let it install everything. After its done close the cmd.<br>
+6. Now go into the **LoRA_Easy_Training_Scripts\backend** folder.
+8. In the _backend_ folder, click in the explorer bar (not searchbar)<br>
+There Type cmd and hit enter and then run these three commands on by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision xformers -y`<br>
+`pip install torch==2.3.1 torchvision --extra-index-url https://download.pytorch.org/whl/cu118`<br>
+9. After thats done close the cmd and proceed with the next steps.
+ 
+**Setting up Zluda**<br>
+**Important: If you already had setup Zluda before from my other Guides, you can skip the Zluda setup.**<br>
+If you have an an RX 580 move here: [Guide for ROCm 5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup)<br>
+
+**Important:** To use ROCm HIP SDK 6.4.2 and your GPU is **higher/newer than a RX6800 or is a 9070/60**, do:<br>
+1. Download and install AMD HIP SDK 6.4.2 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+2. Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+3. Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+4. Then restart your PC and skip to Step 6. below and proceed there with the Guide.<br>
+
+5. For GPUs that are **below/older than a RX 6800**, you need to do the following steps:<br>
+> - Check if your GPU is supported by comparing the [GPU GFX List](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda) with the List of [GFX Library Files for 6.2.4](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4)<br>
+> - If the files are available for your GPU then you need to download them from [here](https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4):<br>
+> - If they are not available then you need to use an older HIP SDK Version ([5.7](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-57-with-zluda-setup) or [6.1](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocm-hip-sdk-61-with-zluda-setup))<br>
+> - Download and install AMD HIP SDK 6.2.4 from [here](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html)<br>
+> - Download the latest Zluda files (ZLUDA-windows-rocm6-amd64.zip) for ROCm 6 from [here](https://github.com/lshqqytiger/ZLUDA/releases/)<br>
+> - Unzip the ZLUDA-windows-rocm6-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
+> - Go into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+> There copy and rename the `library` folder to `old_library`<br>
+> - Open the gfx .zip file and drag and drop all files of the `library` folder into the `library` folder. Not into the `old_library` folder.<br>
+> - If the zip contains a rocblas.dll, copy that into the `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` folder.<br>
+**Important:** Restart your PC after this Step before proceeding with the steps below.<br>
+
+6. Add the `C:\ZLUDA` folder and `%HIP_PATH%bin` to your PATH in the System Variables. Like shown here:<br>
+https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows<br>
+It should look like this [here](https://github.com/CS1o/Stable-Diffusion-Info/issues/7#issuecomment-2408541054)<br>
+
+7. Go into the `C:\ZLUDA\` Folder.<br>
+There make copy of the **cublas.dll** and the **cusparse.dll** and **nvrtc.dll** inside the folder.
+Rename the copies to **cublas64_11.dll** and **cusparse64_11.dll** and **nvrtc64_112_0.dll**<br>
+Copy **the three renamed** files to *LoRA_Easy_Training_Scripts\backend\venv\Lib\site-packages\torch\lib* and overwrite if asked.<br>
+
+8. Go into the _kohya_ss\sd-scripts_ Folder.<br>
+There right click the **sdxl_train_network.py** and edit it with Notepad or Notepad++.<br>
+
+9. In the Script at line 5 it looks like this:<br>
+```
+import torch
+from accelerate import Accelerator
+```
+overwrite it to:
+```
+import torch
+from accelerate import Accelerator
+import torch
+torch.backends.cudnn.enabled = False
+torch.backends.cuda.enable_flash_sdp(False)
+torch.backends.cuda.enable_math_sdp(True)
+torch.backends.cuda.enable_mem_efficient_sdp(False)
+if hasattr(torch.backends.cuda, "enable_cudnn_sdp"):
+    torch.backends.cuda.enable_cudnn_sdp(False)
+```
+Save and close the File.<br>
+
+10. Launch the **run.bat**, wait a bit until it opens.<br>
+**Important:**Dont enable xformers as it's not compatible with AMD at the moment.
 
 ***
 

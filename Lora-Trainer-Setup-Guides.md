@@ -536,7 +536,7 @@ In the first Python install screen check "Add Python to Path"<br>
 **Setup TheRock:**<br>
 7. Download the three .whl files which include cp311 (or cp312 if your on python 3.12.10) in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
 8. Copy these three files (torch, torchaudio, torchvision) into the **LoRA_Easy_Training_Scripts\backend\sd_scripts** folder..<br>
-9. While Inside the OneTrainer folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+9. While Inside the **sd_scripts** folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 10. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio numpy xformers -y`<br>

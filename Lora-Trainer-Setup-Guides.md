@@ -11,7 +11,7 @@
 - [FluxGym with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-fluxgym-with-zluda)
 - [Khoya_ss with Zluda](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-kohya_ss-with-zluda)
 ***
-- [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock) Currently broken caused by mismatching dependencies!
+- [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
 - [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock) Currently broken caused by mismatching dependencies!
 - [FluxGym with ROCm/TheRock]
 

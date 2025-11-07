@@ -452,7 +452,7 @@ Setup OneTrainer:<br>
 6. Launch the install.bat. It can take very long. After its done close the cmd.<br>
 
 **Setup TheRock:**<br>
-7. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
+7. Download the three .whl files which include cp311 (or cp312 if your on python 3.12.10) in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
 8. Copy these three files (torch, torchaudio, torchvision) to the root folder of OneTrainer where the start-ui.bat or the venv is located.<br>
 9. While Inside the OneTrainer folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 10. Now run these commands one by one:<br>
@@ -493,7 +493,7 @@ Setup Kohya_ss:<br>
 6. Launch the **setup.bat** and select 1 for installing kohya_ss. It can take very long. After its done the Menu reappears, then close the cmd.<br>
 
 **Setup TheRock:**<br>
-7. Download the three .whl files which include cp311 in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
+7. Download the three .whl files which include cp311 (or cp312 if your on python 3.12.10) in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
 8. Copy these three files (torch, torchaudio, torchvision) to the root folder of Kohya_ss where the setup.bat or the venv is located.<br>
 9. While inside the Kohya_ss folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 10. Now run these commands one by one:<br>
@@ -513,6 +513,41 @@ change boath to: `python.exe kohya_gui.py --noverify --inbrowser %*`<br>
 Save and close the File.<br>
 12. Launch the **gui.bat** and Khoya_ss should open in the Browser.<br>
 Important: Make sure under Parameters > Advanced > CrossAttention to disable xFormers, set it to None.<br>
+
+***
+
+## [AMD] LoRA_Easy_Training_Scripts with ROCm/TheRock<br>
+_**Untested: I dont train loras myself as I dont have the time to. So if you want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing LoRA_Easy_Training_Scripts:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/derrian-distro/LoRA_Easy_Training_Scripts`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Launch the **install.bat** and let it install everything. After its done close the cmd.<br>
+6. Now go into the **LoRA_Easy_Training_Scripts\backend** folder.
+
+**Setup TheRock:**<br>
+7. Download the three .whl files which include cp311 (or cp312 if your on python 3.12.10) in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
+8. Copy these three files (torch, torchaudio, torchvision) into the **LoRA_Easy_Training_Scripts\backend\sd_scripts** folder..<br>
+9. While Inside the OneTrainer folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+10. Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip uninstall torch torchvision torchaudio numpy xformers -y`<br>
+`pip install numpy==1.26.4`<br>
+Attention these commands below are for Python 3.11.9. For 3.12.10 just type torch... and press Tab to get the whole file name.<br>
+`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
+`pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
+`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
+Close the cmd after that.<br>
+11. Now go back in the **LoRA_Easy_Training_Scripts** folder and launch the **run.bat**, your done.
+**Important:** Dont enable xformers as it's not compatible with AMD at the moment and we uninstalled it.
 
 ***
 

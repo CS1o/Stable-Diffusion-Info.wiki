@@ -26,7 +26,7 @@
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing OneTrainer:**
@@ -48,7 +48,7 @@ In the first Python install screen check "Add Python to Path"<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing Koya_ss:**
@@ -111,7 +111,7 @@ Then save and close. Delete the venv folder before relaunching the Start-FluyGym
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin 24.1.1 Driver or **newer**.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Getting the OneTrainer AMD Fork:**
@@ -176,7 +176,7 @@ https://civitai.com/articles/4789/lazy-lora-making-with-onetrainer-and-ai-genera
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin 24.1.1 Driver or **newer**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Getting FluxGym:**
@@ -270,7 +270,7 @@ _**WIP: Kohya_ss is very complex and has many settings. I dont have the time to 
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing Kohya_ss:**
@@ -363,7 +363,7 @@ _**Untested: I dont train loras myself as I dont have the time to. So if you wan
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing LoRA_Easy_Training_Scripts:**
@@ -530,7 +530,7 @@ _**Untested: I dont train loras myself as I dont have the time to. So if you wan
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing LoRA_Easy_Training_Scripts:**

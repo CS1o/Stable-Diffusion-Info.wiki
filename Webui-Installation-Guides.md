@@ -78,7 +78,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.10.11 64bit setup.exe from here: https://www.python.org/downloads/release/python-31011/<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
@@ -139,7 +139,7 @@ Then relaunch the run_nvidia_gpu.bat<br>
 
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 Note: if you're on Windows 10, you may need to manually install [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (on Windows 11 this is automated).<br>
 
@@ -223,7 +223,7 @@ A Fork of Forge with more updates, supported models and better performance.<br>
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
@@ -275,7 +275,7 @@ After its done, relaunch the **run.bat**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin 24.1.1 Driver or newer.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 **Setting up Zluda**<br>
@@ -342,7 +342,7 @@ to remove the nvidia stuff.
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
@@ -384,7 +384,7 @@ DirectML is slower than Zluda and requires a lot more VRAM.<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
@@ -432,7 +432,7 @@ Then save and relaunch the Start-Comfyui.bat<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
@@ -463,7 +463,7 @@ DirectML is slower than Zluda and requires a lot more VRAM.<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
@@ -486,7 +486,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 **Setting up Zluda**<br>
@@ -575,7 +575,7 @@ DirectML is slower than Zluda and requires a lot more VRAM.<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 **Getting the Forge AMD Fork:**
@@ -627,7 +627,7 @@ call webui.bat
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 **Getting ReForge:**
@@ -732,7 +732,7 @@ call webui.bat
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 24.1.1 or later.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
@@ -840,7 +840,7 @@ Its not recommended to use Fooocus with DirectML as its only using large SDXL mo
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 64bit setup.exe from here: https://www.python.org/downloads/release/python-3119/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:

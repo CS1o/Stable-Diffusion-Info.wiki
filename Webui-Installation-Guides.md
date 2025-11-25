@@ -13,18 +13,25 @@
 
 ## $\color{Red}{\textsf{AMD}}$ Install Guides:
 
+ZLUDA:
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
-- [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
 - [ComfyUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-zluda)
-- [ComfyUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
-- [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)
 - [Forge with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-with-zluda)
-- [Forge with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-with-directml)
 - [ReForge with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-reforge-with-zluda)
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-zluda)
-- [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-directml)
 - [SDnext with Zluda](https://github.com/vladmandic/sdnext/wiki/ZLUDA)
+
+ROCm/TheRock:
+- [Forge Neo with ROCm]
+- [ComfyUI with ROCm]
+
+DirectML:
+- [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
+- [ComfyUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
+- [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)
+- [Forge with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-with-directml)
+- [Fooocus with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-directml)
 
 Experimental AMD Webuis:
 - [Any Webui with TheRock by AMD](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#any-webui-with-therock-by-amd) (new!)
@@ -71,7 +78,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 ***
 ***
 
-## [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
+### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 **Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**
 
@@ -111,7 +118,7 @@ Then relaunch the webui-user.bat<br>
 
 ***
 
-## [NVIDIA] ComfyUI
+### [NVIDIA] ComfyUI
 Download the latest ComfyUI build from here:<br>
 https://github.com/comfyanonymous/ComfyUI/releases/latest/download/ComfyUI_windows_portable_nvidia.7z<br>
 
@@ -134,7 +141,7 @@ Then relaunch the run_nvidia_gpu.bat<br>
 
 ***
 
-## [NVIDIA] SwarmUI (ComfyUI with better UI)
+### [NVIDIA] SwarmUI (ComfyUI with better UI)
 **Install SwarmUI for Nvidia GPUs on Windows**
 
 Make sure your Graphics Card Driver is updated.<br>
@@ -163,7 +170,7 @@ Then relaunch the launch-windows.bat<br>
 
 ***
 
-## [NVIDIA] Forge
+### [NVIDIA] Forge
 **Not recommended for RTX 50xx Users, instead switch to Forge Neo**
 Download the latest Forge build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
@@ -217,7 +224,7 @@ call webui.bat
 
 ***
 
-## [NVIDIA] Forge Neo
+### [NVIDIA] Forge Neo
 A Fork of Forge with more updates, supported models and better performance.<br>
 **For GTX 1xxx Users please use the normal Forge instead.**<br>
 **Preparation:**
@@ -251,7 +258,7 @@ If you want to link all models from an other Webui you can do that by editing th
 
 ***
 
-## [NVIDIA] Fooocus
+### [NVIDIA] Fooocus
 Download the latest Fooocus build from here:<br>
 https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 
@@ -268,7 +275,9 @@ After its done, relaunch the **run.bat**<br>
 ***
 ***
 
-## [AMD] Automatic1111 with ZLUDA<br>
+## ZLUDA:<br>
+
+### [AMD] Automatic1111 with ZLUDA<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>
 [Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 
@@ -328,103 +337,17 @@ Compilation is needed for Zluda to work and will appear again when Zluda, Torch 
 
 ***
 
-## [AMD] Automatic1111 with DirectML
-**Install Automatic1111 Directml Fork on Windows:**<br>
-GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
-DirectML is slower than Zluda and requires a lot more VRAM.<br>
+### [AMD] Comfyui with ZLUDA
 
-**Important:**
-If you tried to install SD before and failed, do this:
-open up a cmd and type
-`pip cache purge`
-to remove the nvidia stuff.
-
-**Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
-In the first screen check "Add Python to Path"<br>
-
-1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
-C:\AI\
-2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml --medvram --opt-sub-quad-attention --opt-split-attention --no-half-vae --upcast-sampling`<br>
-- If your GPU has only **8GB** VRAM or less and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
-- **RX 5xx** cards additional need: `--no-half`<br>
-6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
-The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
-If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
-`ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`
-
-***
-
-## [AMD] Comfyui with ZLUDA
-
-**Option 1: - (Recommended)**<br>
 For an nearly full automated install follow the Guide of PatientX Comfyui AMD Fork:<br>
-It supports HIP SDK 5.7, 6.1 and 6.2. You have to run the **patchzluda2.bat** after installing ComfyUI and HIP SDK. RX580 and VEGA 56/64 works with HIP SDK 5.7.<br>
-Here are the [Install Instructions](https://github.com/patientx/ComfyUI-Zluda/issues/188).
+It supports HIP SDK 5.7, 6.1, 6.2 and 6.4. You have to run the **patchzluda2.bat** after installing ComfyUI and HIP SDK. RX580 and VEGA 56/64 works with HIP SDK 5.7.<br>
+Here are the [Install Instructions](https://github.com/patientx/ComfyUI-Zluda/issues/188). Follow the "New Method".<br>
 Link to ComfyUI-Zluda by PatientX: https://github.com/patientx/ComfyUI-Zluda<br>
 If you run into issues with it, please dont open up issues here and instead on his repo.<br>
 
-**Option 2: - Manual setup [Outdated, needs rework]:**<br>
-**Warning: (Doesnt work with HIP SDK 6.4 currently)**<br>
-...
-
 ***
 
-## [AMD] ComfyUI with DirectML
-**Install ComfyUI with Directml on Windows:**<br>
-GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
-DirectML is slower than Zluda and requires a lot more VRAM.<br>
-
-**Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
-In the first screen check "Add Python to Path"<br>
-
-1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
-C:\AI\
-2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/comfyanonymous/ComfyUI`<br>
-4. Press enter and after its done you can close the cmd.<br>
-
-**Launching ComfyUI**<br>
-Now we need to create a Launch File to easily install and start ComfyUI:<br>
-1. To create the File first click the link below:<br>
-https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI-DirectML.bat<br>
-2. Then on the Site make a right click and select **"Save Site as/under"**<br>
-3. Before Saving make sure to set the Filetype to **All Files (*.*)** then press Save.<br>
-4. If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
-in Win10 View > File Name Extensions<br>
-in Win11 View > Show > File Name Extensions<br>
-Then rename the File and change the .txt to .bat<br>
-5. Move the **Start-ComfyUI-DirectML.bat** into the ComfyUI Folder.<br>
-6. Launch the **Start-ComfyUI-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
-
-**Getting ComfyUI-Manager:**<br>
-1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
-2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Relaunch the **Start-ComfyUI-DirectML.bat**
-
-**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
-If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
-Then right click the file and edit it with Notepad or Notepad++.<br>
-If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
-`base_path: "C:/SD-Zluda/stable-diffusion-webui-directml/"`<br>
-Then save and relaunch the Start-Comfyui.bat<br>
-
-***
-
-## [AMD] SwarmUI with ZLUDA
+### [AMD] SwarmUI with ZLUDA
 **Install SwarmUI on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
@@ -455,31 +378,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ***
 
-## [AMD] SwarmUI with DirectML
-**Install SwarmUI on AMD Windows with DirectML:**<br>
-GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
-DirectML is slower than Zluda and requires a lot more VRAM.<br>
-
-**Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
-In the first screen check "Add Python to Path"<br>
-
-Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
-
-**Getting SwarmUI:**<br>
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/mcmonkeyprojects/SwarmUI`<br>
-4. Press enter and after its done you can close the cmd. You should now have a SwarmUI folder. Press F5 to reload if its not visible.<br>
-5. Run the **launch-windows.bat**. It will open up in Browser. Click _1. Agree_, _2. select Yes, for AMD DirectML_ _3. Just Install_.<br>
-6. The installation can take a bit. After its done and launched in the browser your done.
-
-***
-
-## [AMD] Forge with ZLUDA<br>
+### [AMD] Forge with ZLUDA<br>
 **Install Forge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 
@@ -567,59 +466,7 @@ call webui.bat
 
 ***
 
-## [AMD] Forge with DirectML<br>
-**Install Forge on AMD Windows with DirectML:**<br>
-GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
-DirectML is slower than Zluda and requires a lot more VRAM.<br>
-
-**Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
-In the first screen check "Add Python to Path"<br>
-
-**Getting the Forge AMD Fork:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
-Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--directml --attention-quad`<br>
-- **RX 5xx** cards additional need: `--no-half`<br>
-6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
-The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
-If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
-`ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
-
-**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
-If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
-```
-@echo off
-
-set PYTHON=
-set GIT=
-set VENV_DIR=
-set COMMANDLINE_ARGS=--directml --attention-quad
-
-@REM Uncomment following code to reference an existing A1111 checkout.
-set A1111_HOME="C:/SD-Zluda/stable-diffusion-webui-amdgpu"
-@REM
-@REM set VENV_DIR=%A1111_HOME%/venv
-set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
---ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
---hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
---embeddings-dir %A1111_HOME%/embeddings ^
---vae-dir %A1111_HOME%/models/vae ^
---controlnet-dir %A1111_HOME%/models/controlnet ^
---lora-dir %A1111_HOME%/models/Lora
-
-call webui.bat
-```
-
-***
-
-## [AMD] ReForge with ZLUDA<br>
+### [AMD] ReForge with ZLUDA<br>
 **Warning: (Doesn't work with HIP SDK 6.4 currently)**<br>
 **Install ReForge on AMD Windows with Zluda:**<br>
 [GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
@@ -723,7 +570,7 @@ call webui.bat
 
 ***
 
-## [AMD] Fooocus with ZLUDA
+### [AMD] Fooocus with ZLUDA
 **Warning: (Doesn't work with HIP SDK 6.4 currently)**<br>
 **Install Fooocus on AMD Windows with Zluda:**<br>
 *For Advanced Users*<br>
@@ -830,8 +677,174 @@ _**VERY IMPORTANT NOTICE: Before Generating, enable the Advanced Settings. Then 
 _**If not it will crash!**_
 
 ***
+***
 
-## [AMD] Fooocus with DirectML
+## ROCm/TheRock:<br>
+
+
+***
+***
+
+## DirectML:<br>
+
+### [AMD] Automatic1111 with DirectML
+**Install Automatic1111 Directml Fork on Windows:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+**Important:**
+If you tried to install SD before and failed, do this:
+open up a cmd and type
+`pip cache purge`
+to remove the nvidia stuff.
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml --medvram --opt-sub-quad-attention --opt-split-attention --no-half-vae --upcast-sampling`<br>
+- If your GPU has only **8GB** VRAM or less and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
+- **RX 5xx** cards additional need: `--no-half`<br>
+6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
+The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
+If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
+`ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`
+
+***
+
+### [AMD] ComfyUI with DirectML
+**Install ComfyUI with Directml on Windows:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on your drive (not on Desktop, downloads, documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/comfyanonymous/ComfyUI`<br>
+4. Press enter and after its done you can close the cmd.<br>
+
+**Launching ComfyUI**<br>
+Now we need to create a Launch File to easily install and start ComfyUI:<br>
+1. To create the File first click the link below:<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI-DirectML.bat<br>
+2. Then on the Site make a right click and select **"Save Site as/under"**<br>
+3. Before Saving make sure to set the Filetype to **All Files (*.*)** then press Save.<br>
+4. If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
+in Win10 View > File Name Extensions<br>
+in Win11 View > Show > File Name Extensions<br>
+Then rename the File and change the .txt to .bat<br>
+5. Move the **Start-ComfyUI-DirectML.bat** into the ComfyUI Folder.<br>
+6. Launch the **Start-ComfyUI-DirectML.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+**Getting ComfyUI-Manager:**<br>
+1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Relaunch the **Start-ComfyUI-DirectML.bat**
+
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
+Then right click the file and edit it with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Zluda Auto1111 Webui:<br>
+`base_path: "C:/SD-Zluda/stable-diffusion-webui-directml/"`<br>
+Then save and relaunch the Start-Comfyui.bat<br>
+
+***
+
+### [AMD] SwarmUI with DirectML
+**Install SwarmUI on AMD Windows with DirectML:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first screen check "Add Python to Path"<br>
+
+Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
+
+**Getting SwarmUI:**<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/mcmonkeyprojects/SwarmUI`<br>
+4. Press enter and after its done you can close the cmd. You should now have a SwarmUI folder. Press F5 to reload if its not visible.<br>
+5. Run the **launch-windows.bat**. It will open up in Browser. Click _1. Agree_, _2. select Yes, for AMD DirectML_ _3. Just Install_.<br>
+6. The installation can take a bit. After its done and launched in the browser your done.
+
+***
+
+### [AMD] Forge with DirectML<br>
+**Install Forge on AMD Windows with DirectML:**<br>
+GPUs Supported: Every AMD GPU and even AMD Integrated GPUs<br>
+DirectML is slower than Zluda and requires a lot more VRAM.<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first screen check "Add Python to Path"<br>
+
+**Getting the Forge AMD Fork:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+Dont use the same if you had installed the DirectML webui before.<br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--directml --attention-quad`<br>
+- **RX 5xx** cards additional need: `--no-half`<br>
+6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
+The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
+If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
+`ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
+```
+@echo off
+
+set PYTHON=
+set GIT=
+set VENV_DIR=
+set COMMANDLINE_ARGS=--directml --attention-quad
+
+@REM Uncomment following code to reference an existing A1111 checkout.
+set A1111_HOME="C:/SD-Zluda/stable-diffusion-webui-amdgpu"
+@REM
+@REM set VENV_DIR=%A1111_HOME%/venv
+set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
+--ckpt-dir %A1111_HOME%/models/Stable-diffusion ^
+--hypernetwork-dir %A1111_HOME%/models/hypernetworks ^
+--embeddings-dir %A1111_HOME%/embeddings ^
+--vae-dir %A1111_HOME%/models/vae ^
+--controlnet-dir %A1111_HOME%/models/controlnet ^
+--lora-dir %A1111_HOME%/models/Lora
+
+call webui.bat
+```
+
+***
+
+### [AMD] Fooocus with DirectML
 **Install Fooocus for AMD on Windows with DirectML:**<br>
 GPUs Supported: AMD GPUs with 8GB VRAM or more.<br>
 DirectML is slower than Zluda and requires a lot more VRAM.<br>
@@ -866,7 +879,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 
 ***
 
-## Any Webui with TheRock by AMD:<br>
+### Any Webui with TheRock by AMD:<br>
 This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ComfyUI / Forge and Forks.<br>
 This can also work with any other programm which uses torch.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
@@ -904,7 +917,7 @@ Its recommended when upscaling (Hires fix) to also enable the Tiled VAE option. 
 
 ***
 
-## ROCm HIP SDK 5.7 with ZLUDA Setup:
+### ROCm HIP SDK 5.7 with ZLUDA Setup:
 
 **Getting the Autoamatic1111 AMD Fork:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
@@ -962,7 +975,7 @@ After 15-20 relaunchs the webui should open up and work.<br>
 
 ***
 
-## ROCm HIP SDK 6.1 with ZLUDA Setup:
+### ROCm HIP SDK 6.1 with ZLUDA Setup:
 **To use HIP SDK 6.1 with ZLUDA you need to do the following steps:**<br>
 
 1. Install **AMD HIP SDK 6.1.2** from here: https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html<br>
@@ -998,7 +1011,7 @@ After 15-20 relaunchs the webui should open up and work.<br>
 
 ***
 
-## Troubleshooting Tips:<br>
+### Troubleshooting Tips:<br>
 **Here are some things to check before opening up an Issue:**<br>
 - Make sure your Graphics Card Driver is updated.<br>
 For NVIDIA: https://www.nvidia.com/en-us/drivers/<br>
@@ -1046,4 +1059,3 @@ Make sure only the `%HIP_PATH%bin` is listed there or the correct path to the HI
 9. Delete the venv and the .zluda folder if a Webui has it and relaunch the Webui.<br>
 
 ***
-

@@ -792,7 +792,7 @@ AMD Strix Halo iGPU (GFX1151):<br>
 `pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx1151/`<br>
 5. Relaunch the **run_amd_gpu.bat** and your done.<br>
 
-**$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.
+**Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.<br>
 Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.<br>
 

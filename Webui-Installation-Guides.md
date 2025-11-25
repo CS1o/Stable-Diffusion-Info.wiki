@@ -42,7 +42,7 @@ Experimental AMD Webuis:
 [Troubleshooting Tips](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#troubleshooting-tips) before opening an Issue.
 ***
 
-## $\color{Red}{\textsf{[AMD]}}$ Difference of DirectML vs ZLUDA:
+## $\color{Red}{\textsf{[AMD]}}$ Difference of DirectML vs ZLUDA vs ROCm/TheRock:
 **DirectML:** Its Microsofts backend for Machine Learning (ML) on Windows. DirectML provides GPU acceleration for common machine learning tasks across a broad range of supported hardware and drivers, including all DirectX 12-capable GPUs.<br>
 Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even IGPUs.<br>
 It can be tuned in performance by using Tools such as **MS Olive** and **ONNX**. But this requires Model conversion and a limited feature set.<br>
@@ -74,6 +74,20 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 (gfx1100)  - RX 7900, XTX, XT, GRE, M,<br>
 (gfx1200)  - RX 9060, XT,<br>
 (gfx1201)  - RX 9070, XT,<br>
+
+**ROCm/TheRock** Its AMDs equivalent to Nvidias Cuda and enables AI stuff and more on Linux and now on Windows too!<br>
+Its faster and uses less vram than Zluda and doesnt require an translation layer.<br>
+Its still in heavy development but will be the primary way in the Future to run any Webui or AI/ML Tools on Windows.<br>
+Currently only these GPUs are supported by ROCm on Windows:<br>
+(gfx942) - MI300A/MI300X
+(gfx950) - MI350X/MI355X
+(gfx1102)  - RX 7600, XT, S, M, 7650 GRE,<br>
+(gfx1101)  - RX 7700, XT, S, M,<br>
+(gfx1101)  - RX 7800, XT, M,<br>
+(gfx1100)  - RX 7900, XTX, XT, GRE, M,<br>
+(gfx1200)  - RX 9060, XT,<br>
+(gfx1201)  - RX 9070, XT,<br>
+(gfx1151)  - AMD Ryzen AI Max(+) Pro<br>
 
 ***
 ***

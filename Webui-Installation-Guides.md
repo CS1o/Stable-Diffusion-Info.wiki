@@ -775,7 +775,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 This can drastically improve Performance but adds risk of freezes and stutters if not used with Tiled VAE Decode Nodes.<br>
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
-`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`
+`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 `.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --fp16-vae --disable-smart-memory`
 `pause`<br>
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>

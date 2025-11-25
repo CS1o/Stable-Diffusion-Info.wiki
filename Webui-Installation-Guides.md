@@ -704,12 +704,12 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
-1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\<br>
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
 2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy and paste this command:<br>
-`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
+`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line set COMMANDLINE_ARGS= You add the following command there too:<br>
+5. Edit the webui-user.bat (right click, edit), At the line set COMMANDLINE_ARGS= You add the following command there:<br>
 `--cuda-stream --attention-pytorch --disable-bnb`<br>
 
 6. After editing, save and launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps.<br>

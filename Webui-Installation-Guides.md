@@ -13,7 +13,7 @@
 
 ## $\color{Red}{\textsf{AMD}}$ Install Guides:
 
-ZLUDA:
+[ZLUDA:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#zluda)
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
 - [ComfyUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-zluda)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
@@ -22,11 +22,11 @@ ZLUDA:
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-zluda)
 - [SDnext with Zluda](https://github.com/vladmandic/sdnext/wiki/ZLUDA)
 
-ROCm/TheRock:
+[ROCm/TheRock:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#zluda)
 - [Forge Neo with ROCm]
 - [ComfyUI with ROCm]
 
-DirectML:
+[DirectML:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#directml)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
 - [ComfyUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
 - [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)

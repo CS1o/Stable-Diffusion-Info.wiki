@@ -681,6 +681,104 @@ _**If not it will crash!**_
 
 ## ROCm/TheRock:<br>
 
+### [AMD] Forge Neo with ROCm<br>
+ROCm Windows support is still unstable but useable.
+It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.
+Preparation: Make sure your Graphics Card Driver is updated.
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/
+In the first screen check "Add Python to Path"
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+3. Then you copy and paste this command:
+`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`
+4. Press enter and after its done you can close the cmd.
+5. Edit the webui-user.bat (right click, edit), At the line set COMMANDLINE_ARGS= You add the following command there too:
+`--cuda-stream --attention-pytorch --disable-bnb`
+
+6. After editing, save and launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps.
+
+**Setup ROCm:**
+While in the webuis folder click in the File Explorer bar (not searchbar) and type cmd then press enter.
+4. Now run these commands one by one:
+`venv\Scripts\activate.bat`
+`pip uninstall torch torchvision torchaudio -y`
+Now copy and paste only the one command that is for your GPU type:
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`
+RX 7900XTX (GFX110x):<br>
+`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`
+AMD Strix Halo iGPU (GFX1151):<br>
+`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx1151/`
+5. Relaunch the webui-user.bat and your done.
+**$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.
+It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.
+Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.
+
+Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:
+--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"
+--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"
+--model-ref "X:\examplePathTo\ModelswithSubfolders"
+
+(Source: https://github.com/Haoming02/sd-webui-forge-classic/tree/neo#stable-diffusion-webui-forge---neo)
+
+***
+
+### [AMD] ComfyUI with ROCm<br>
+ROCm Windows support is still unstable but useable.
+It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.
+Preparation: Make sure your Graphics Card Driver is updated.
+It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.
+Requires [HIP SDK 6.4](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html), [GIT 64bit](https://git-scm.com/downloads/win) and [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) "Windows Installer (64bit)" to be installed before starting.<br>
+In the first Python install screen check "Add Python to Path"<br>
+After Installing HIP SDK 6.4 and updating your Driver reboot the PC!<br>
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example: C:\AI\
+2. Download  ComfyUI_windows_portable_amd.7z from here:<br>
+https://github.com/comfyanonymous/ComfyUI/releases
+3. Copy the zip file to C:\AI\ Folder and unpack it there.
+4. Launch the **run_amd_gpu.bat**
+
+**Getting ComfyUI-Manager:**<br>
+1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Relaunch the **run_amd_gpu.bat**
+
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
+Then right click the file and edit it with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
+`base_path: "C:/AI/stable-diffusion-webui/"`<br>
+
+(Optional) Speed Improvements:
+This can drastically improve Performance but adds risk of freezes and stutters if not used with Tiled VAE Decode Nodes.
+1. Right click and edit the **run_amd_gpu.bat**
+2. Copy and overwrite it to this:
+`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --fp16-vae --disable-smart-memory`
+`pause`
+3. Save and close and stay in the folder where the run_amd_gpu.bat is.
+4. Now click in the File Explorer bar (not searchbar) and type **cmd** then press enter.
+4. Now run these commands one by one:
+`venv\Scripts\activate.bat`
+`pip uninstall torch torchvision torchaudio -y`
+Now copy and paste only the one command that is for your GPU type:
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`
+RX 7900XTX (GFX110x):<br>
+`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`
+AMD Strix Halo iGPU (GFX1151):<br>
+`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx1151/`
+5. Relaunch the **run_amd_gpu.bat** and your done.
+
+**$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.
+It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.
+Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.
 
 ***
 ***

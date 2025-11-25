@@ -776,7 +776,7 @@ This can drastically improve Performance but adds risk of freezes and stutters i
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
 `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
-`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --fp16-vae --disable-smart-memory`
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --fp16-vae --disable-smart-memory`<br>
 `pause`<br>
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
 4. Now click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>

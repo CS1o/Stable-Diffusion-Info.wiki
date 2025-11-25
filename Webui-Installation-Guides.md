@@ -78,7 +78,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 **ROCm/TheRock** Its AMDs equivalent to Nvidias Cuda and enables AI stuff and more on Linux and now on Windows too!<br>
 Its faster and uses less vram than Zluda and doesnt require an translation layer.<br>
 Its still in heavy development but will be the primary way in the Future to run any Webui or AI/ML Tools on Windows.<br>
-Currently only these GPUs are supported by ROCm on Windows:<br>
+**GPUs Supported by ROCm on Windows:** (AMD may add RDNA2 support in the future)<br>
 (gfx942) - MI300A/MI300X
 (gfx950) - MI350X/MI355X
 (gfx1102)  - RX 7600, XT, S, M, 7650 GRE,<br>

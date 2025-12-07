@@ -155,7 +155,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 Then relaunch the run_nvidia_gpu.bat<br>
 
 **Fixing Permission Error if installing Custom Nodes or Pip packages:**<br>
-Install the Comfyui-Manager from above, then Click on Manager > Click on Install PIP Packages > type `numpy==1.26.4` > Click OK and restart the server as prompted.<br>
+Install the Comfyui-Manager from above, then Click on Manager > Try to install the custom node or pip package.<br>
 If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
 Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
 After that set the Security Level back to normal and restart.<br>
@@ -774,7 +774,7 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 5. Relaunch the **run_amd_gpu.bat**
 
 **Fixing Permission Error if installing Custom Nodes or Pip packages:**<br>
-Install the Comfyui-Manager from above, then Click on Manager > Click on Install PIP Packages > type `numpy==1.26.4` > Click OK and restart the server as prompted.<br>
+Install the Comfyui-Manager from above, then Click on Manager > Try to install the custom node or pip package.<br>
 If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
 Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
 After that set the Security Level back to normal and restart.<br>

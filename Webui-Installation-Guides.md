@@ -785,7 +785,7 @@ Then right click the file and edit it with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
 
-(Optional) Speed Improvements:<br>
+**(Optional) Speed Improvements:**<br>
 This can drastically improve Performance but adds risk of freezes and stutters if not used with Tiled VAE Decode Nodes.<br>
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>

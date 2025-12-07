@@ -154,6 +154,12 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
 Then relaunch the run_nvidia_gpu.bat<br>
 
+**Fixing Permission Error if installing Custom Nodes or Pip packages:<br>
+Install the Comfyui-Manager from above, then Click on Manager > Click on Install PIP Packages > type `numpy==1.26.4` > Click OK and restart the server as prompted.<br>
+If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
+Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
+After that set the Security Level back to normal and restart.<br>
+
 ***
 
 ### [NVIDIA] SwarmUI (ComfyUI with better UI)
@@ -446,7 +452,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 If you get the following error in the CMD `No model named "optimum.onnxruntime"` do this:<br>
 Go inside the stable-diffusion-webui-amdgpu-forge folder.<br>
 Then click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
-Then you copy and paste these commands one by one:<br>
+Then you copy, paste and run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip install optimum[onnxruntime]`<br>
 Then relaunch the **webui-user.bat**<br>
@@ -766,6 +772,12 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 `git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **run_amd_gpu.bat**
+
+**Fixing Permission Error if installing Custom Nodes or Pip packages:<br>
+Install the Comfyui-Manager from above, then Click on Manager > Click on Install PIP Packages > type `numpy==1.26.4` > Click OK and restart the server as prompted.<br>
+If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
+Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
+After that set the Security Level back to normal and restart.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>

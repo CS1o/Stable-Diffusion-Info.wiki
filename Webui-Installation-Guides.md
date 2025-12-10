@@ -718,7 +718,7 @@ In the first screen check "Add Python to Path"<br>
 5. Edit the webui-user.bat (right click, edit),<br>
 At the second line, which is empty, add this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
-`--cuda-stream --attention-pytorch --disable-bnb`<br>
+`--cuda-stream --attention-pytorch`<br>
 
 6. After editing, save and launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps.<br>
 

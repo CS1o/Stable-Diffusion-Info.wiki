@@ -4,7 +4,7 @@
 
 ## $\color{Lime}{\textsf{NVIDIA}}$ Install Guides:
 
-- [Automatic1111 (Stable-diffusion-webui)](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
+- [Automatic1111 (Stable-diffusion-webui)](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui) - currently broken
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)
 - [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
 - [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge)
@@ -14,7 +14,7 @@
 ## $\color{Red}{\textsf{AMD}}$ Install Guides:
 
 [ZLUDA:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#zluda)
-- [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
+- [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda) - currently broken
 - [ComfyUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-zluda)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
 - [Forge with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-with-zluda)
@@ -93,7 +93,8 @@ Its still in heavy development but will be the primary way in the Future to run 
 ***
 ***
 
-### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)
+### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui) 
+**Warning: - currently broken!**<br>
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 **Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**
 
@@ -299,6 +300,7 @@ After its done, relaunch the **run.bat**<br>
 ## ZLUDA:<br>
 
 ### [AMD] Automatic1111 with ZLUDA<br>
+**Warning: - currently broken!**<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>
 [Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 

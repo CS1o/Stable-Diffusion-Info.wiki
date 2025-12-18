@@ -261,7 +261,7 @@ C:\AI\
 `git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
-- **RTX 50xx**: `--cuda-stream --fast-fp16` (Sage attention 2 has to be manually installed shown [here](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo?tab=readme-ov-file#install-sageattention-2)  and then you can add --sage)
+- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
 - **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
 - **RTX 20xx**: `--flash --xformers`<br>
 - **GTX 1xxx**: `--xformers`<br>

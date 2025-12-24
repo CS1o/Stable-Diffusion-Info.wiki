@@ -265,7 +265,7 @@ C:\AI\
 6. After editing, save and launch the webui-user.bat.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
-7. For GTX 10xx Users: You need to downgrade pytorch to a supported version. Do this:<br>
+7. Only for GTX 1xxx Users: You need to downgrade pytorch to a supported version. Do this:<br>
 While in the Forge Classic folder click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
 Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
@@ -283,8 +283,8 @@ If you want to link all models from an other Webui you can do that by editing th
 ***
 
 ### [NVIDIA] Forge Neo
-A Fork of Forge with more updates, supported models and better performance.<br>
-**For GTX 1xxx Users please use the normal Forge instead.**<br>
+A Fork of Forge based on Gradio 4 with more updates, supported models and better performance.<br>
+**For GTX 1xxx Users please use the normal Forge or classic instead.**<br>
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>

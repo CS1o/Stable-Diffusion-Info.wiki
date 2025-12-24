@@ -8,6 +8,7 @@
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)
 - [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
 - [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge)
+- [Forge Classic](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-classic)
 - [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)
 
@@ -214,11 +215,6 @@ Xformers is experimental on Forge and can be activated by adding --xformers to t
 For RTX 50XX GPUs this additional commmand is also needed but currently it doesnt work because the lack of triton.<br>
 `.\python\python.exe -m pip install xformers==0.0.32`<br>
 
-**Alternative:** ReForge (Forge Webui Fork):
-Its a Combination of Automatic1111 and Forge.<br>
-https://github.com/Panchovix/stable-diffusion-webui-reForge<br>
-Same setup as Automatic1111 by Git cloning the repo and adding the launch args from Forge.<br>
-
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
@@ -243,6 +239,46 @@ set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
 
 call webui.bat
 ```
+
+***
+
+### [NVIDIA] Forge Classic
+A Fork of Forge based on Gradio 3 with more updates, and better performance.<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/Haoming02/sd-webui-forge-classic`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
+- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
+- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
+- **RTX 20xx**: `--flash --xformers`<br>
+- **GTX 1xxx**: `--xformers`<br>
+
+6. After editing, save and launch the webui-user.bat.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+7. For GTX 10xx Users: You need to downgrade pytorch to a supported version. Do this:<br>
+While in the Forge Classic folder click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
+Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip install --force-reinstall torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu126`<br>
+Then relaunch the webui-user.bat<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
+`--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
+`--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
+`--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
+
+(Source: https://github.com/Haoming02/sd-webui-forge-classic)
 
 ***
 

@@ -767,7 +767,7 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br>
-`pip install torch==2.10.0a0+rocm7.11.0a20251214 torchvision==0.25.0a0+rocm7.11.0a20251214 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
+`pip install torch==2.10.0a0+rocm7.11.0a20251128 torchvision==0.25.0a0+rocm7.11.0a20251128 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
 RX 7XXX (GFX110x):<br>
 `pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
 AMD Strix Halo iGPU (GFX1151):<br>

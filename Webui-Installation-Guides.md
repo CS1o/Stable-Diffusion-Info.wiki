@@ -792,10 +792,6 @@ If you want to link all models from an other Webui you can do that by editing th
 ROCm Windows support is still unstable but useable.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
-It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
-Requires [HIP SDK 6.4](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html), [GIT 64bit](https://git-scm.com/downloads/win) and [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) "Windows Installer (64bit)" to be installed before starting.<br>
-In the first Python install screen check "Add Python to Path"<br>
-After Installing HIP SDK 6.4 and updating your Driver reboot the PC!<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example: C:\AI\<br>
 2. Download  ComfyUI_windows_portable_amd.7z from here:<br>
@@ -828,23 +824,13 @@ This can drastically improve Performance but adds risk of freezes and stutters i
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
 `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
-`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --fp16-vae --disable-smart-memory`<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --bf16-vae --disable-smart-memory`<br>
 `pause`<br>
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
-4. Now click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
-4. Now run this command to remove the older torch version:<br>
-`.\python_embeded\python.exe -m pip uninstall torch torchvision torchaudio -y`<br>
-Now copy and paste only the one command that is for your GPU type:<br>
-RX 9070/9060, XT, (GFX120x):<br>
-`.\python_embeded\python.exe -m pip install torch==2.10.0a0+rocm7.10.0a20251016 torchvision==0.25.0a0+rocm7.10.0a20251016 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
-RX 7900XTX (GFX110x):<br>
-`.\python_embeded\python.exe -m pip install torch==2.10.0a0+rocm7.10.0a20251018 torchvision==0.25.0a0+rocm7.10.0a20251018--index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
-AMD Strix Halo iGPU (GFX1151):<br>
-`.\python_embeded\python.exe -m pip install torch==2.10.0a0+rocm7.10.0a20251016 torchvision==0.25.0a0+rocm7.10.0a20251016 --index-url https://rocm.nightlies.amd.com/v2/gfx1151/`<br>
-5. Relaunch the **run_amd_gpu.bat** and your done.<br>
+4. Relaunch the **run_amd_gpu.bat** and your done.<br>
 
 **Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.
-It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.<br>
+It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of ROCm and TheRock.<br>
 Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.<br>
 
 ***

@@ -95,7 +95,6 @@ Its still in heavy development but will be the primary way in the Future to run 
 ***
 
 ### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui) 
-**Warning: - currently broken!**<br>
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**
 **Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**
 
@@ -336,7 +335,6 @@ After its done, relaunch the **run.bat**<br>
 ## ZLUDA:<br>
 
 ### [AMD] Automatic1111 with ZLUDA<br>
-**Warning: - currently broken!**<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>
 [Supported GPUs](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
 

@@ -94,9 +94,9 @@ Its still in heavy development but will be the primary way in the Future to run 
 ***
 ***
 
-### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui) 
-**Install Automatic1111 Webui for Nvidia GPUs on Windows**
-**Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**
+### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)<br>
+**Install Automatic1111 Webui for Nvidia GPUs on Windows**<br>
+**Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**<br>
 
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>

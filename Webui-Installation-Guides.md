@@ -129,7 +129,7 @@ If you get the following error in the CMD then just restart the webui-user.bat (
 `venv\scripts\activate`<br>
 `pip uninstall torch torchvision torchaudio xformers -y`<br>
 `pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-`pip install xformers==0.0.32`<br>
+`pip install xformers==0.0.32.post1`<br>
 Then relaunch the webui-user.bat<br>
 
 ***
@@ -212,7 +212,7 @@ After its done, relaunch the **run.bat**<br>
 Xformers is experimental on Forge and can be activated by adding --xformers to the webui-user.bat.<br>
 
 For RTX 50XX GPUs this additional commmand is also needed but currently it doesnt work because the lack of triton.<br>
-`.\python\python.exe -m pip install xformers==0.0.32`<br>
+`.\python\python.exe -m pip install xformers==0.0.32.post1`<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:

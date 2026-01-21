@@ -767,9 +767,9 @@ Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>
 RX 7XXX (GFX110x):<br>
-`pip install torch==2.10.0a0+rocm7.10.0a20251021 torchvision==0.25.0a0+rocm7.10.0a20251021 --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
 AMD Strix Halo iGPU (GFX1151):<br>
-`pip install torch==2.10.0a0+rocm7.10.0a20251016 torchvision==0.25.0a0+rocm7.10.0a20251016 --index-url https://rocm.nightlies.amd.com/v2/gfx1151/`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
 5. Relaunch the webui-user.bat and your done.<br>
 
 **Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>

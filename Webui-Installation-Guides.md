@@ -778,7 +778,7 @@ AMD Strix Halo iGPU (GFX1151):<br>
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.<br>
 Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.<br>
 
-Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:<br>
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
 --forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"<br>
 --forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"<br>

@@ -755,12 +755,14 @@ In the first screen check "Add Python to Path"<br>
 At the second line, which is empty, add this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
 `--cuda-stream --use-pytorch-cross-attention`<br>
+Then Save and close the file.
 
-6. After editing, save and launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps.<br>
+6. Now you need to first download a Checkpoint (Model) from Civitai.com, for example an [Anime Model](https://civitai.com/models/376130/nova-anime-xl) or an [Semi Realism Model](https://civitai.com/models/1025051?modelVersionId=2546233) or any other 6gb one, needed for Forge Neo to launch.
+7. Then launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps as we need to install ROCm (AMD) instead of Cuda (Nvidia).<br>
 
 **Setup ROCm:**<br>
 While in the webuis folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
-4. Now run these commands one by one:<br>
+8. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
@@ -770,7 +772,7 @@ RX 7XXX (GFX110x):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
 AMD Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
-5. Relaunch the webui-user.bat and your done.<br>
+9. Relaunch the webui-user.bat and your done.<br>
 
 **Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.<br>

@@ -764,7 +764,7 @@ Then Save and close the file.
 While in the webuis folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 8. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio -y`<br>
+`pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br>
 `pip install --pre torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>

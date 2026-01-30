@@ -793,7 +793,7 @@ ROCm Windows support is still in development but useable.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 
-**(Easy Setup for normal AMD Users):**
+# **(Easy Setup for normal AMD Users):**
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example: C:\AI\<br>
 2. Download  ComfyUI_windows_portable_amd.7z from here:<br>
 https://github.com/comfyanonymous/ComfyUI/releases<br>
@@ -832,7 +832,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
 
 
-**(Manual ComfyUI Setup for Advanced AMD Users) - (Supports Sage Attention)**<br>
+# **(Manual ComfyUI Setup for Advanced AMD Users) - (Supports Sage Attention)**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
 In the first screen check "Add Python to Path"<br>

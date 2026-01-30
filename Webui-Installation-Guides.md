@@ -823,7 +823,7 @@ If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-
 Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
 After that set the Security Level back to normal and restart.<br>
 
-**Warning:**Very large image/video generation or upscaling may cause system freezes or GPU driver crashes ([known ROCm/TheRock bug](https://github.com/ROCm/TheRock/issues/1542)). Using Tiled VAE Decode Node is recommended to reduce the issue.<br>
+**Warning:** Very large image/video generation or upscaling may cause system freezes or GPU driver crashes ([known ROCm/TheRock bug](https://github.com/ROCm/TheRock/issues/1542)). Using Tiled VAE Decode Node is recommended to mitigate that issue.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
@@ -887,9 +887,13 @@ Sage Attention saves vram and can enhance the performance on heavy workflows.<br
 `curl -s -o venv\Lib\site-packages\sageattention\attn_qk_int8_per_block_causal.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/attn_qk_int8_per_block_causal.py`<br>
 `curl -s -o venv\Lib\site-packages\sageattention\quant_per_block.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/quant_per_block.py`<br>
 
-4. Now edit the Start-ComfyUI-AMD.bat and change `--use-pytorch-cross-attention` to `--use-sage-attention`. Save and launch.
+4. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-sage-attention`. Save and launch.
 
-
+**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
+Then right click and edit the file with Notepad or Notepad++.<br>
+If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
+`base_path: "C:/AI/stable-diffusion-webui/"`<br>
 
 ***
 ***

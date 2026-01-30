@@ -792,6 +792,7 @@ If you want to link all models from an other Webui you can do that by editing th
 ROCm Windows support is still in development but useable.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
+There are two setup guides here, Easy and Manual.<br>
 
 **Easy Setup for normal AMD Users:**
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example: C:\AI\<br>

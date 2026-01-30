@@ -880,6 +880,7 @@ Sage Attention saves vram and can enhance the performance on heavy workflows.<br
 1. Install Visual Studio Build Tools 2022: https://aka.ms/vs/17/release/vs_BuildTools.exe and add it to the system environment path. Reboot required.<br>
 2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy,paste and run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
 `pip install triton-windows`<br>
 `pip install sageattention==1.0.6`<br>
 `curl -s -o venv\Lib\site-packages\sageattention\attn_qk_int8_per_block.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/attn_qk_int8_per_block.py`<br>

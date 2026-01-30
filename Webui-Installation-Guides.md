@@ -789,15 +789,25 @@ If you want to link all models from an other Webui you can do that by editing th
 ***
 
 ### [AMD] ComfyUI with ROCm<br>
-ROCm Windows support is still unstable but useable.<br>
+ROCm Windows support is still in development but useable.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 
+**(Easy Setup for normal AMD Users):**
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example: C:\AI\<br>
 2. Download  ComfyUI_windows_portable_amd.7z from here:<br>
 https://github.com/comfyanonymous/ComfyUI/releases<br>
 3. Copy the zip file to C:\AI\ Folder and unpack it there.<br>
 4. Launch the **run_amd_gpu.bat**<br>
+
+**(Optional) Speed Improvement:**<br>
+1. Right click and edit the **run_amd_gpu.bat**<br>
+2. Copy and overwrite it to this:<br>
+`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --bf16-vae --disable-smart-memory`<br>
+`pause`<br>
+3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
+4. Relaunch the **run_amd_gpu.bat** and your done.<br>
 
 **Getting ComfyUI-Manager:**<br>
 1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
@@ -813,25 +823,72 @@ If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-
 Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
 After that set the Security Level back to normal and restart.<br>
 
+**Warning:**Very large image/video generation or upscaling may cause system freezes or GPU driver crashes ([known ROCm/TheRock bug](https://github.com/ROCm/TheRock/issues/1542)). Using Tiled VAE Decode Node is recommended to reduce the issue.<br>
+
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
-Then right click the file and edit it with Notepad or Notepad++.<br>
+Then right click and edit the file with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
 
-**(Optional) Speed Improvements:**<br>
-This can drastically improve Performance but adds risk of freezes and stutters if not used with Tiled VAE Decode Nodes.<br>
-1. Right click and edit the **run_amd_gpu.bat**<br>
-2. Copy and overwrite it to this:<br>
-`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
-`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --reserve-vram 2 --bf16-vae --disable-smart-memory`<br>
-`pause`<br>
-3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
-4. Relaunch the **run_amd_gpu.bat** and your done.<br>
 
-**Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.
-It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of ROCm and TheRock.<br>
-Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.<br>
+**(Manual ComfyUI Setup for Advanced AMD Users) - (Supports Sage Attention)**<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+3. Then you copy,paste and run these commands one by one:<br>
+`git clone https://github.com/Comfy-Org/ComfyUI.git`<br>
+`cd ComfyUI`<br>
+`py -3.12 -m venv venv`<br>
+`venv\scripts\activate`<br>
+`pip install -r requirements.txt`<br>
+Keep the cmd open and proceed:<br>
+4. Now copy and paste only the one command that is for your GPU type:<br>
+RX 9070/9060, XT, (GFX120x):<br>
+`python -m pip install --pre torch==2.11.0a0+rocm7.11.0a20260121 torchaudio==2.11.0a0+rocm7.11.0a20260121 torchvision==0.25.0a0+rocm7.11.0a20260121 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
+RX 7XXX (GFX110x):<br>
+`python -m pip install --pre torch==2.11.0a0+rocm7.11.0a20260121 torchaudio==2.11.0a0+rocm7.11.0a20260121 torchvision==0.25.0a0+rocm7.11.0a20260121 --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/`<br>
+AMD Strix Halo iGPU (GFX1151):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+
+Now we need to create a Launch File to easily start ComfyUI:<br>
+
+1. To create the File first click the link below:<br>
+`https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI-AMD.bat`<br>
+2. Then on the Site make a right click and select "Save Site as/under"<br>
+3. Before Saving make sure to set the Filetype to All Files (.) then press Save.<br>
+If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>
+in Win10 View > File Name Extensions<br>
+in Win11 View > Show > File Name Extensions<br>
+4. Then rename the File and change the .txt to .bat<br>
+5. Move the Start-ComfyUI-AMD.bat into the ComfyUI Folder.<br>
+6. Launch the Start-ComfyUI-AMD.bat. It will open up in your default Browser.<br>
+
+**Getting ComfyUI-Manager:**<br>
+1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
+2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Relaunch the **run_amd_gpu.bat**
+
+(Optional) Sage Attention Support:<br>
+Sage Attention saves vram and can enhance the performance on heavy workflows.<br>
+1. Install Visual Studio Build Tools 2022: https://aka.ms/vs/17/release/vs_BuildTools.exe and add it to the system environment path. Reboot required.<br>
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+3. Then you copy,paste and run these commands one by one:<br>
+`pip install triton-windows`<br>
+`pip install sageattention==1.0.6`<br>
+`curl -s -o venv\Lib\site-packages\sageattention\attn_qk_int8_per_block.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/attn_qk_int8_per_block.py`<br>
+`curl -s -o venv\Lib\site-packages\sageattention\attn_qk_int8_per_block_causal.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/attn_qk_int8_per_block_causal.py`<br>
+`curl -s -o venv\Lib\site-packages\sageattention\quant_per_block.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/quant_per_block.py`<br>
+
+4. Now edit the Start-ComfyUI-AMD.bat and change `--use-pytorch-cross-attention` to `--use-sage-attention`. Save and launch.
+
+
 
 ***
 ***

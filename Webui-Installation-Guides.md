@@ -837,9 +837,6 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
 In the first screen check "Add Python to Path"<br>
-You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>
-Then install and enable the boxes lik in this image below and then restart the PC:<br>
-<img width="1221" height="430" alt="{3C449EAE-57C4-49A9-848F-71BBA922A88F}" src="https://github.com/user-attachments/assets/4263be03-04c8-4b96-9618-9765f4d0e57b" /><br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
 2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
@@ -881,9 +878,11 @@ in Win11 View > Show > File Name Extensions<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **Start-ComfyUI-AMD.bat**
 
-(Optional) Sage Attention Support:<br>
+(Optional) Sage Attention Support (and Flash WIP):<br>
 Sage Attention saves vram and can enhance the performance on heavy workflows.<br>
-1. Install Visual Studio Build Tools 2022: https://aka.ms/vs/17/release/vs_BuildTools.exe and add it to the system environment path. Reboot required.<br>
+1. You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>
+Then install and enable the boxes lik in this image below and then restart the PC:<br>
+<img width="1221" height="430" alt="{3C449EAE-57C4-49A9-848F-71BBA922A88F}" src="https://github.com/user-attachments/assets/4263be03-04c8-4b96-9618-9765f4d0e57b" /><br>
 2. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy,paste and run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>

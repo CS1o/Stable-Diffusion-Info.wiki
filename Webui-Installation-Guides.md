@@ -852,7 +852,9 @@ Then install and enable the boxes lik in this image below and then restart the P
 Keep the cmd open and proceed:<br>
 4. Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br>
-`python -m pip install --pre torch==2.11.0a0+rocm7.11.0a20260121 torchaudio==2.11.0a0+rocm7.11.0a20260121 torchvision==0.25.0a0+rocm7.11.0a20260121 --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
+`pip install https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm_sdk_core-7.2.0.dev0-py3-none-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm_sdk_devel-7.2.0.dev0-py3-none-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm_sdk_libraries_custom-7.2.0.dev0-py3-none-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm-7.2.0.dev0.tar.gz`
+
+`pip install https://repo.radeon.com/rocm/windows/rocm-rel-7.2/torch-2.9.1%2Brocmsdk20260116-cp312-cp312-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/torchaudio-2.9.1%2Brocmsdk20260116-cp312-cp312-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/torchvision-0.24.1%2Brocmsdk20260116-cp312-cp312-win_amd64.whl`<br>
 RX 7XXX (GFX110x):<br>
 `python -m pip install --pre torch==2.11.0a0+rocm7.11.0a20260121 torchaudio==2.11.0a0+rocm7.11.0a20260121 torchvision==0.25.0a0+rocm7.11.0a20260121 --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/`<br>
 AMD Strix Halo iGPU (GFX1151):<br>
@@ -877,12 +879,12 @@ in Win11 View > Show > File Name Extensions<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Relaunch the **run_amd_gpu.bat**
+5. Relaunch the **Start-ComfyUI-AMD.bat**
 
 (Optional) Sage Attention Support:<br>
 Sage Attention saves vram and can enhance the performance on heavy workflows.<br>
 1. Install Visual Studio Build Tools 2022: https://aka.ms/vs/17/release/vs_BuildTools.exe and add it to the system environment path. Reboot required.<br>
-2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+2. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy,paste and run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip install triton-windows`<br>

@@ -838,7 +838,7 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
 In the first screen check "Add Python to Path"<br>
 You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>
-Then install and enable the boxes lik in this image below:<br>
+Then install and enable the boxes lik in this image below and then restart the PC:<br>
 <img width="1221" height="430" alt="{3C449EAE-57C4-49A9-848F-71BBA922A88F}" src="https://github.com/user-attachments/assets/4263be03-04c8-4b96-9618-9765f4d0e57b" /><br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\

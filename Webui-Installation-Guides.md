@@ -1101,7 +1101,8 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ComfyUI / Forge and Forks.<br>
 This can also work with any other programm which uses torch.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
-Requires [HIP SDK 6.4](https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html), [GIT 64bit](https://git-scm.com/downloads/win) and [Python 3.11.9 64bit](https://www.python.org/downloads/release/python-3119/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) to be installed before starting.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+Requires Python [3.12.10](https://www.python.org/downloads/release/python-31210/) to be installed before starting.<br>
 
 The Steps are very similar for each Webui.<br>
 **Setup the prefered Webui:**<br>

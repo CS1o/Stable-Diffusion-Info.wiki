@@ -860,7 +860,7 @@ AMD Strix Halo iGPU (GFX1151):<br>
 Now we need to create a Launch File to easily start ComfyUI:<br>
 
 1. To create the File first click the link below:<br>
-`https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI-AMD.bat`<br>
+https://raw.githubusercontent.com/CS1o/Stable-Diffusion-Info/main/Resources/Start-ComfyUI-AMD.bat<br>
 2. Then on the Site make a right click and select "Save Site as/under"<br>
 3. Before Saving make sure to set the Filetype to All Files (.) then press Save.<br>
 If it's still a .txt file, then you need to Enable the File Extensions in the File Explorer by clicking:<br>

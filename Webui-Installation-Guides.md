@@ -766,6 +766,7 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
+
 RX 9070/9060, XT, (GFX120x):<br>
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
 RX 7XXX (GFX110x):<br>
@@ -853,6 +854,7 @@ In the first screen check "Add Python to Path"<br>
 `pip install -r requirements.txt`<br>
 Keep the cmd open and proceed:<br>
 4. Now copy and paste only the one command that is for your GPU type:<br>
+
 RX 9070/9060, XT, (GFX120x):<br>
 `pip install https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm_sdk_core-7.2.0.dev0-py3-none-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm_sdk_devel-7.2.0.dev0-py3-none-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm_sdk_libraries_custom-7.2.0.dev0-py3-none-win_amd64.whl https://repo.radeon.com/rocm/windows/rocm-rel-7.2/rocm-7.2.0.dev0.tar.gz`
 

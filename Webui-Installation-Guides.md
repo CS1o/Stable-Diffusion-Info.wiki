@@ -36,7 +36,7 @@
 
 Experimental AMD Webuis:
 - [Any Webui with TheRock by AMD](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#any-webui-with-therock-by-amd) (new!)
-- [Amuse](https://www.amuse-ai.com/) (uses ONNX)
+- [Diffuse](https://github.com/TensorStack-AI/Diffuse) (formerly Amuse, uses ONNX)
 - [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currently broken)
 
 ***

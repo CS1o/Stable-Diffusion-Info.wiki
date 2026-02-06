@@ -770,8 +770,13 @@ RX 9070/9060, XT, (GFX120x):<br>
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
 RX 7XXX (GFX110x):<br>
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
-AMD Strix Halo iGPU (GFX1151):<br>
+Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 6800/6900 XT (GFX1030)<br>
+`pip install https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm-7.12.0a20260204.tar.gz https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_core-7.12.0a20260204-py3-none-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_devel-7.12.0a20260204-py3-none-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_libraries_gfx103x_dgpu-7.12.0a20260204-py3-none-win_amd64.whl`<br>
+
+`pip install https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torch-2.10.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torchaudio-2.10.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torchvision-0.25.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl`<br>
+
 9. Relaunch the webui-user.bat and your done.<br>
 
 **Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>

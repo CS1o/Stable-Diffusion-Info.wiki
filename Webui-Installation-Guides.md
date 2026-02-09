@@ -743,7 +743,7 @@ ROCm Windows support is still unstable but useable.<br>
 It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
+You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
@@ -841,7 +841,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 
 **Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage Attention)**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
+You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\

@@ -849,7 +849,7 @@ In the first screen check "Add Python to Path"<br>
 3. Then you copy,paste and run these commands one by one:<br>
 `git clone https://github.com/Comfy-Org/ComfyUI.git`<br>
 `cd ComfyUI`<br>
-`py -3.12 -m venv venv`<br>
+`py -3.13 -m venv venv`<br>
 `venv\scripts\activate`<br>
 `pip install -r requirements.txt`<br>
 Keep the cmd open and proceed:<br>

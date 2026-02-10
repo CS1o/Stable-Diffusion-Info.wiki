@@ -193,7 +193,7 @@ Then relaunch the launch-windows.bat<br>
 ***
 
 ### [NVIDIA] Forge
-**Not recommended for RTX 50xx Users, instead switch to Forge Neo**
+**Not recommended for RTX 50xx Users, instead switch to Forge Neo**<br>
 Download the latest Forge build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
 Unzip the File into a Folder and first launch the **update.bat**<br>

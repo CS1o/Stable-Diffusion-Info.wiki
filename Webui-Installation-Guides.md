@@ -901,6 +901,7 @@ Then install and enable the boxes lik in this image below and then restart the P
 2. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy,paste and run these commands one by one:<br>
 `venv\Scripts\activate`<br>
+`pip install triton-windows`<br>
 `git clone https://github.com/Dao-AILab/flash-attention.git`<br>
 `cd flash-attention`<br>
 `pip install ninja`<br>

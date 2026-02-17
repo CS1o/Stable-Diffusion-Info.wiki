@@ -899,14 +899,14 @@ Then install and enable the boxes lik in this image below and then restart the P
 <img width="1221" height="430" alt="{3C449EAE-57C4-49A9-848F-71BBA922A88F}" src="https://github.com/user-attachments/assets/4263be03-04c8-4b96-9618-9765f4d0e57b" /><br>
 2. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy,paste and run these commands one by one:<br>
-`venv\Scripts\activate`
-`git clone https://github.com/Dao-AILab/flash-attention.git`
-`cd flash-attention`
-`pip install ninja`
-`pip install wheel`
-`set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`
-`python setup.py install`
-4. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-flash-attention`. Save and launch.
+`venv\Scripts\activate`<br>
+`git clone https://github.com/Dao-AILab/flash-attention.git`<br>
+`cd flash-attention`<br>
+`pip install ninja`<br>
+`pip install wheel`<br>
+`set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
+`python setup.py install`<br>
+4. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-flash-attention`. Save and launch.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>

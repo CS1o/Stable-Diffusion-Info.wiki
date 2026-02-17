@@ -906,7 +906,13 @@ Then install and enable the boxes lik in this image below and then restart the P
 `pip install wheel`<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 `python setup.py install`<br>
-4. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-flash-attention`. Save and launch.<br>
+
+4. Then go into the ComfyUI\flash-attention\flash_attn\utils folder.<br>
+There edit the distributed.py so that it looks like the green lines from here:<br>
+https://github.com/ROCm/flash-attention/pull/171/changes/ba5cc054c4f7e345d47edc2c565a3caf3ff9c6bc<br>
+Then save the file and close.<br>
+
+5. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-flash-attention`. Save and launch.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>

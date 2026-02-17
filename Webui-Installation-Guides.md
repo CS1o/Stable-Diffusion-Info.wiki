@@ -909,7 +909,7 @@ Then install and enable the boxes lik in this image below and then restart the P
 `python setup.py install`<br>
 
 4. Then go into the _ComfyUI\flash-attention\flash_attn\utils_ folder.<br>
-There edit the distributed.py so that it looks like the green lines from here:<br>
+There edit the **distributed.py** so that it looks like the green lines from here:<br>
 https://github.com/ROCm/flash-attention/pull/171/changes/ba5cc054c4f7e345d47edc2c565a3caf3ff9c6bc<br>
 Then save the file and close.<br>
 

@@ -81,8 +81,8 @@ Its faster and uses less vram than Zluda and doesnt require an translation layer
 Its still in heavy development but will be the primary way in the Future to run any Webui or AI/ML Tools on Windows.<br>
 
 **GPUs Supported by ROCm on Windows:**<br>
-(gfx942) - MI300A/MI300X
-(gfx950) - MI350X/MI355X
+(gfx942) - MI300A/MI300X<br>
+(gfx950) - MI350X/MI355X<br>
 (gfx1032)  - RX 6600, 6650, XT, S, M, 6800S, 6700S,<br>
 (gfx1031)  - RX 6700, 6750, XT, S, M, 6800M,<br>
 (gfx1030)  - RX 6800, XT,<br>

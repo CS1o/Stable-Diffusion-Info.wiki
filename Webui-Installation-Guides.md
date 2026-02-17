@@ -892,21 +892,21 @@ in Win11 View > Show > File Name Extensions<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **Start-ComfyUI-AMD.bat**
 
-(Optional) Sage Attention Support (and Flash WIP):<br>
+(Optional) Flash-Attention v2 support (Sage is WIP):<br>
 Sage Attention saves vram and can enhance the performance on heavy workflows.<br>
 1. You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>
 Then install and enable the boxes lik in this image below and then restart the PC:<br>
 <img width="1221" height="430" alt="{3C449EAE-57C4-49A9-848F-71BBA922A88F}" src="https://github.com/user-attachments/assets/4263be03-04c8-4b96-9618-9765f4d0e57b" /><br>
 2. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 3. Then you copy,paste and run these commands one by one:<br>
-`venv\Scripts\activate.bat`<br>
-`pip install triton-windows`<br>
-`pip install sageattention==1.0.6`<br>
-`curl -s -o venv\Lib\site-packages\sageattention\attn_qk_int8_per_block.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/attn_qk_int8_per_block.py`<br>
-`curl -s -o venv\Lib\site-packages\sageattention\attn_qk_int8_per_block_causal.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/attn_qk_int8_per_block_causal.py`<br>
-`curl -s -o venv\Lib\site-packages\sageattention\quant_per_block.py https://raw.githubusercontent.com/patientx/ComfyUI-Zluda/refs/heads/master/comfy/customzluda/sa/quant_per_block.py`<br>
-
-4. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-sage-attention`. Save and launch.
+`venv\Scripts\activate`
+`git clone https://github.com/Dao-AILab/flash-attention.git`
+`cd flash-attention`
+`pip install ninja`
+`pip install wheel`
+`set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`
+`python setup.py install`
+4. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-flash-attention`. Save and launch.
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>

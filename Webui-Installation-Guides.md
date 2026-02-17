@@ -892,8 +892,9 @@ in Win11 View > Show > File Name Extensions<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **Start-ComfyUI-AMD.bat**
 
-(Optional) Flash-Attention v2 support (Sage is WIP):<br>
-Sage Attention saves vram and can enhance the performance on heavy workflows.<br>
+(Optional) Flash-Attention v2 support & (Sage is WIP):<br>
+Sage Attention saves vram and can enhance the performance on heavy workflows (Guide coming soon).<br>
+Flash-Attention speeds up the generation time alot.<br>
 1. You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>
 Then install and enable the boxes lik in this image below and then restart the PC:<br>
 <img width="1221" height="430" alt="{3C449EAE-57C4-49A9-848F-71BBA922A88F}" src="https://github.com/user-attachments/assets/4263be03-04c8-4b96-9618-9765f4d0e57b" /><br>

@@ -775,7 +775,7 @@ RX 9070/9060, XT, (GFX120x):<br>
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
 RX 7XXX (GFX110x):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
-only RX 7900 XT/X (more speed but older torch, better use gfx110x-all)(GFX1100):<br>
+RX 7900 XT/X (GFX1100) only (more speed but older torch, better use the above one):<br>
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
 Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>

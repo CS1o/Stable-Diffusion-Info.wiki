@@ -6,6 +6,8 @@
 - (AI-Toolkit) soon
 - [Kohya_ss](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-kohya_ss)
 - [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
+- (LoRA_Easy_Training_Scripts) soon
+- (SD-Scripts) soon
 
 ## AMD Install Guides:
 **Using ZLUDA:**

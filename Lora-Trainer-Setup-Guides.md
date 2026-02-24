@@ -605,12 +605,12 @@ _0_<br>
 _fp16_<br>
 
 6. Installing Bitsandbytes:<br>
-Download the .whl file from here:
-https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/v0.49.2.dev0-py312-rocm7.12-all
-Go into the sd-scripts folder and there open a cmd like you did with the initial install.
-Then run these 2 commands one by one:
-`venv\scripts\activate`
-`pip install bitsandbytes-0.49.2.dev0-cp312-cp312-win_amd64.whl`
+Download the .whl file from here:<br>
+https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/v0.49.2.dev0-py312-rocm7.12-all<br>
+Go into the sd-scripts folder and there open a cmd like you did with the initial install.<br>
+Then run these 2 commands one by one:<br>
+`venv\scripts\activate`<br>
+`pip install bitsandbytes-0.49.2.dev0-cp312-cp312-win_amd64.whl`<br>
 
 7. Now your done. Read the Docs on how to use this cli-only tool:<br>
 Source: https://github.com/kohya-ss/sd-scripts?tab=readme-ov-file#documentation<br>

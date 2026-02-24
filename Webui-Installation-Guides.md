@@ -124,6 +124,15 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+If you get the (**clip, pkg_resources**) error in the CMD it can be fixed  by doing this:<br>
+After getting the error close the cmd. Open up a new cmd inside the stable-diffusion-webui folder by clicking inside the explorer bar and type cmd.<br>
+then run these three commands one by one:<br>
+`venv\scripts\activate`<br>
+`python -m pip install setuptools==81.0.0`<br>
+`python -m pip install --no-build-isolation https://github.com/openai/CLIP/archive/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1.zip`<br>
+then relaunch the **webui-user.bat**<br>
+
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
 `ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
 
@@ -203,6 +212,13 @@ https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/lat
 Unzip the File into a Folder and first launch the **update.bat**<br>
 Then run the **run.bat** to start the installation and to start Forge.<br>
 
+If you get the (**clip, pkg_resources**) error in the CMD it can be fixed  by doing this:<br>
+After getting the error close the cmd. Open up a new cmd inside the Forge folder by clicking inside the explorer bar and type cmd.<br>
+then run these commands one by one:<br>
+`.\python\python.exe -m pip install setuptools==81.0.0`<br>
+`.\python\python.exe -m pip install --no-build-isolation https://github.com/openai/CLIP/archive/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1.zip`<br>
+then relaunch the **webui-user.bat**<br>
+
 For a better Performance edit the **webui-user.bat** (by right click, edit), located in the webui folder. At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream`<br>
 Then save and close the file. Relaunch the **run.bat**<br>
 
@@ -215,7 +231,8 @@ After its done, relaunch the **run.bat**<br>
 
 Xformers is experimental on Forge and can be activated by adding --xformers to the webui-user.bat.<br>
 
-For RTX 50XX GPUs this additional commmand is also needed but currently it doesnt work because the lack of triton.<br>
+For RTX 50XX GPUs these additional commmands are needed for xformers.<br>
+`.\python\python.exe -m pip install triton-windows`<br>
 `.\python\python.exe -m pip install xformers==0.0.32.post1`<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge:**<br>
@@ -388,6 +405,14 @@ Dont use the same if you had installed the DirectML webui before.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort --skip-python-version-check`<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
+
+If you get the (**clip, pkg_resources**) error in the CMD it can be fixed  by doing this:<br>
+After getting the error close the cmd. Open up a new cmd inside the stable-diffusion-webui-amdgpu folder by clicking inside the explorer bar and type cmd.<br>
+then run these commands one by one:<br>
+`.\python\python.exe -m pip install setuptools==81.0.0`<br>
+`.\python\python.exe -m pip install --no-build-isolation https://github.com/openai/CLIP/archive/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1.zip`<br>
+then relaunch the **webui-user.bat**<br>
+
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
 `ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
 
@@ -496,6 +521,13 @@ Then you copy, paste and run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip install optimum[onnxruntime]`<br>
 Then relaunch the **webui-user.bat**<br>
+
+If you get the (**clip, pkg_resources**) error in the CMD it can be fixed  by doing this:<br>
+After getting the error close the cmd. Open up a new cmd inside the stable-diffusion-webui-amdgpu-forge folder by clicking inside the explorer bar and type cmd.<br>
+then run these commands one by one:<br>
+`.\python\python.exe -m pip install setuptools==81.0.0`<br>
+`.\python\python.exe -m pip install --no-build-isolation https://github.com/openai/CLIP/archive/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1.zip`<br>
+then relaunch the **webui-user.bat**<br>
 
 **Noteworthy: The cmd will show "Compiling... Please wait". The compiling and the first image generation can take from 15 up to 40 minutes. First time only.<br>
 Compilation is needed for Zluda to work and will appear again when Zluda, Torch or Driver Versions change.<br>**

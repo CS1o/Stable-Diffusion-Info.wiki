@@ -596,13 +596,13 @@ last two commands:<br>
 
 `accelerate config`<br>
 Then in the cmd select:<br>
-This machine<br>
-No distributed training<br>
-NO<br>
-NO<br>
-NO<br>
-0<br>
-fp16<br>
+_This machine_<br>
+_No distributed training_<br>
+_NO_<br>
+_NO_<br>
+_NO_<br>
+_0_<br>
+_fp16_<br>
 
 6. Now your done. Read the Docs on how to use this cli tool:<br>
 Source: https://github.com/kohya-ss/sd-scripts?tab=readme-ov-file#documentation<br>

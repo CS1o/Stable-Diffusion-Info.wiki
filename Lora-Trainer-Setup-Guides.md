@@ -562,6 +562,50 @@ Close the cmd after that.<br>
 
 ***
 
+## [AMD] SD-Scripts with ROCm/TheRock<br>
+**Install SD-Scripts on AMD Windows with ROCm/TheRock:**<br>
+[Supported GPUs] GFX11xx, GFX12xx, GFX103x, <br>
 
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first Python install screen check "Add Python to Path"<br>
 
+**Installing SD-Scripts:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/kohya-ss/sd-scripts.git`<br>
+4. Press enter and keep the cmd open, now run these commands one by one:<br>
+`cd sd-scripts`<br>
+`py -3.12 -m venv venv`<br>
+`.\venv\Scripts\activate`<br>
+5. Then depending on your GPU:<br>
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
+RX 7XXX (GFX110x):<br>
+`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
+Strix Halo iGPU (GFX1151):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 6800/6900 XT (GFX1030):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+
+last two commands:<br>
+`pip install --upgrade -r requirements.txt`<br>
+
+`accelerate config`<br>
+Then in the cmd select:<br>
+This machine<br>
+No distributed training<br>
+NO<br>
+NO<br>
+NO<br>
+0<br>
+fp16<br>
+
+6. Now your done. Read the Docs on how to use this cli tool:<br>
+Source: https://github.com/kohya-ss/sd-scripts?tab=readme-ov-file#documentation<br>
+
+***
 

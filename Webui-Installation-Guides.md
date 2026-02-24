@@ -779,10 +779,9 @@ RX 7900 XT/X (GFX1100) only (more speed but older torch, better use the above on
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
 Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
-RX 6800/6900 XT (GFX1030):<br>
-`pip install https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm-7.12.0a20260204.tar.gz https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_core-7.12.0a20260204-py3-none-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_devel-7.12.0a20260204-py3-none-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_libraries_gfx103x_dgpu-7.12.0a20260204-py3-none-win_amd64.whl`<br>
-
-`pip install https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torch-2.10.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torchaudio-2.10.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torchvision-0.25.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl`<br>
+RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
 
 9. Relaunch the webui-user.bat and your done.<br>
 
@@ -867,11 +866,9 @@ RX 7XXX (GFX110x):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
 AMD Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
-
-RX 6800/6900 XT (GFX1030):<br>
-`pip install https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm-7.12.0a20260204.tar.gz https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_core-7.12.0a20260204-py3-none-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_devel-7.12.0a20260204-py3-none-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/rocm_sdk_libraries_gfx103x_dgpu-7.12.0a20260204-py3-none-win_amd64.whl`<br>
-
-`pip install https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torch-2.10.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torchaudio-2.10.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/torchvision-0.25.0%%2Brocm7.12.0a20260204-cp312-cp312-win_amd64.whl`<br>
+RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
 
 Now we need to create a Launch File to easily start ComfyUI:<br>
 

@@ -7,7 +7,7 @@
 - (SD-Scripts) soon
 - [Kohya_ss](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-kohya_ss)
 - [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
-- (LoRA_Easy_Training_Scripts) soon
+- [LoRA_Easy_Training_Scripts](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-lora_easy_training_scripts)
 - (SD-Trainer)
 
 ## AMD Install Guides:

@@ -189,7 +189,7 @@ _fp16_<br>
 ***
 
 ## [NVIDIA] SD-Trainer<br>
-**Install SD-Trainer on Windows for NVIDIA GPUs:**<br>
+**Install SD-Trainer (lora-scripts) on Windows for NVIDIA GPUs:**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>

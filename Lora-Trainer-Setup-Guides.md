@@ -187,6 +187,27 @@ _fp16_<br>
 (Source: https://github.com/derrian-distro/LoRA_Easy_Training_Scripts)
 
 ***
+
+## [NVIDIA] SD-Trainer<br>
+**Install SD-Trainer on Windows for NVIDIA GPUs:**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing SD-Trainer:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone --recurse-submodules https://github.com/Akegarasu/lora-scripts`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Launch the **install.ps1**, and wait until its done and close.<br>
+6. To train, launch the run **run_gui.ps1**, the program will open http://127.0.0.1:28000/ automantically.
+
+(Source: https://github.com/Akegarasu/lora-scripts)
+
+***
 ***
 
 ## [AMD] OneTrainer with ZLUDA<br>

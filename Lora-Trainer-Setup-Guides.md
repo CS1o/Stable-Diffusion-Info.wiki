@@ -63,6 +63,42 @@ https://github.com/Tavris1/AI-Toolkit-Easy-Install)
 
 ***
 
+## [NVIDIA] OneTrainer<br>
+**Install OneTrainer on Windows for NVIDIA GPUs:**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing SD-Scripts:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste and run these commands one by one:<br>
+`git clone https://github.com/kohya-ss/sd-scripts.git`<br>
+`cd sd-scripts`<br>
+`python -m venv venv`<br>
+`.\venv\Scripts\activate`<br>
+`pip install torch torchvision--index-url https://download.pytorch.org/whl/cu128`<br>
+`pip install xformers --index-url https://download.pytorch.org/whl/cu128`<br>
+`pip install --upgrade -r requirements.txt`<br>
+`accelerate config`<br>
+Then in the cmd select:<br>
+_This machine_<br>
+_No distributed training_<br>
+_NO_<br>
+_NO_<br>
+_NO_<br>
+_0_<br>
+_fp16_<br>
+
+4. Now your done. Read the Docs on how to use this cli-only tool:<br>
+Source: https://github.com/kohya-ss/sd-scripts?tab=readme-ov-file#documentation<br>
+
+(Source: https://github.com/kohya-ss/sd-scripts)
+
+***
+
 ## [NVIDIA] Kohya_ss<br>
 **Install Kohya_ss on Windows for NVIDIA GPUs:**<br>
 **Preparation:**<br>

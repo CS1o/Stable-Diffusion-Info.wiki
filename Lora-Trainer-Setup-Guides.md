@@ -4,10 +4,11 @@
 ## Nvidia Install Guides:
 - [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-onetrainer)
 - [AI-Toolkit](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-ai-toolkit)
+- (SD-Scripts) soon
 - [Kohya_ss](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-kohya_ss)
 - [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
 - (LoRA_Easy_Training_Scripts) soon
-- (SD-Scripts) soon
+- (SD-Trainer)
 
 ## AMD Install Guides:
 **Using ZLUDA:**
@@ -119,6 +120,35 @@ to this:<br>
 Then save and close. Delete the venv folder before relaunching the Start-FluyGym-Nvidia.bat<br>
 
 (Source: https://github.com/cocktailpeanut/fluxgym)
+
+***
+
+## [NVIDIA] LoRA_Easy_Training_Scripts<br>
+**Install LoRA_Easy_Training_Scripts on Windows for NVIDIA GPUs:**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing LoRA_Easy_Training_Scripts:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/derrian-distro/LoRA_Easy_Training_Scripts`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Launch the **install.bat**, it will start installing and asks a few questions along the way.<br>
+6. You need to answer them like this:<br>
+In the cmd select:<br>
+_This machine_<br>
+_No distributed training_<br>
+_NO_<br>
+_NO_<br>
+_NO_<br>
+_0_<br>
+_fp16_<br>
+
+(Source: https://github.com/derrian-distro/LoRA_Easy_Training_Scripts)
 
 ***
 ***

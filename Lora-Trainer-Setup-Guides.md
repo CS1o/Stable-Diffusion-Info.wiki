@@ -63,8 +63,8 @@ https://github.com/Tavris1/AI-Toolkit-Easy-Install)
 
 ***
 
-## [NVIDIA] OneTrainer<br>
-**Install OneTrainer on Windows for NVIDIA GPUs:**<br>
+## [NVIDIA] SD-Scripts<br>
+**Install SD-Scripts on Windows for NVIDIA GPUs:**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>

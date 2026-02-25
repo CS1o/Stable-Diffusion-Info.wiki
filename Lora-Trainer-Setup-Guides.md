@@ -4,7 +4,7 @@
 ## Nvidia Install Guides:
 - [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-onetrainer)
 - [AI-Toolkit](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-ai-toolkit)
-- (SD-Scripts) soon
+- [SD-Scripts](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-sd-scripts)
 - [Kohya_ss](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-kohya_ss)
 - [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
 - [LoRA_Easy_Training_Scripts](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-lora_easy_training_scripts)

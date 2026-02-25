@@ -3,7 +3,7 @@
 
 ## Nvidia Install Guides:
 - [OneTrainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-onetrainer)
-- (AI-Toolkit) soon
+- [AI-Toolkit](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-ai-toolkit)
 - [Kohya_ss](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-kohya_ss)
 - [FluxGym](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-fluxgym)
 - (LoRA_Easy_Training_Scripts) soon
@@ -43,6 +43,20 @@ In the first Python install screen check "Add Python to Path"<br>
 7. Launch the **start-ui.bat** and its ready to use.<br>
 
 (Source: https://github.com/Nerogar/OneTrainer)
+
+
+***
+
+## [NVIDIA] AI-Toolkit<br>
+**Install AI-Toolkit on Windows for NVIDIA GPUs:**<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
+2. In that AI folder create a new folder and name it AI-Toolkit.<br>
+3. Download the Latest Release of the [All-In-One Installscript
+](https://github.com/Tavris1/AI-Toolkit-Easy-Install)<br>
+4. Unzip the folder and put the AI-Toolkit-Easy-Install.bat into the AI-Toolkit folder and run it. (Don't run as Administrator!)<br>
+5. Wait a bit until its done and After that the Ai-Toolkit is ready to use.<br>
 
 ***
 

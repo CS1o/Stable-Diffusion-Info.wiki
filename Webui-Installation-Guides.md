@@ -877,7 +877,7 @@ If you want to link all models from an other Webui you can do that by renaming t
 Then right click and edit the file with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
-
+***
 
 **Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage/Flash Attention)**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>

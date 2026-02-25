@@ -44,7 +44,6 @@ In the first Python install screen check "Add Python to Path"<br>
 
 (Source: https://github.com/Nerogar/OneTrainer)
 
-
 ***
 
 ## [NVIDIA] AI-Toolkit<br>
@@ -57,6 +56,9 @@ Make sure your Graphics Card Driver is updated.<br>
 ](https://github.com/Tavris1/AI-Toolkit-Easy-Install)<br>
 4. Unzip the folder and put the AI-Toolkit-Easy-Install.bat into the AI-Toolkit folder and run it. (Don't run as Administrator!)<br>
 5. Wait a bit until its done and After that the Ai-Toolkit is ready to use.<br>
+
+(Source: https://github.com/ostris/ai-toolkit
+https://github.com/Tavris1/AI-Toolkit-Easy-Install)
 
 ***
 

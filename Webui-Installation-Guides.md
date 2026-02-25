@@ -267,7 +267,7 @@ A Fork of Forge based on Gradio 3 with more updates, and better performance.<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
@@ -901,7 +901,7 @@ RX 7XXX (GFX110x):<br>
 AMD Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
 RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
 
 Now we need to create a Launch File to easily start ComfyUI:<br>

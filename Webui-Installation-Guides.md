@@ -863,7 +863,7 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **run_amd_gpu.bat**
 
-**Fixing Permission Error if installing Custom Nodes or Pip packages:**<br>
+**(Optional) Fixing Permission Error if installing Custom Nodes or Pip packages:**<br>
 Install the Comfyui-Manager from above, then Click on Manager > Try to install the custom node or pip package.<br>
 If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
 Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
@@ -871,7 +871,7 @@ After that set the Security Level back to normal and restart.<br>
 
 **Warning:** Very large image/video generation or upscaling may cause system freezes or GPU driver crashes ([known ROCm/TheRock bug](https://github.com/ROCm/TheRock/issues/1542)). Using Tiled VAE Decode Node is recommended to mitigate that issue.<br>
 
-**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+**(Optional) Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click and edit the file with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
@@ -879,7 +879,6 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 
 
 **Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage/Flash Attention)**<br>
-
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
 In the first screen check "Add Python to Path"<br>

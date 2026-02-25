@@ -849,6 +849,7 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 **(Optional) Speed Improvement:**<br>
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
+`set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 `.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --bf16-vae --disable-smart-memory`<br>
 `pause`<br>

@@ -878,7 +878,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
 
 
-**Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage Attention)**<br>
+**Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage/Flash Attention)**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
 In the first screen check "Add Python to Path"<br>
@@ -925,7 +925,7 @@ in Win11 View > Show > File Name Extensions<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Relaunch the **Start-ComfyUI-AMD.bat**
 
-(Optional) Flash-Attention v2 support & (Sage is WIP):<br>
+(Optional) Flash-Attention v2:<br>
 Sage Attention saves vram and can enhance the performance on heavy workflows (Guide coming soon).<br>
 Flash-Attention speeds up the generation time alot.<br>
 1. You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>
@@ -948,6 +948,18 @@ https://github.com/ROCm/flash-attention/pull/171/changes/ba5cc054c4f7e345d47edc2
 Then save the file and close.<br>
 
 5. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-flash-attention`. Save and launch.<br>
+
+(Optional & WIP) Sage-Attention v1:<br>
+Sage Attention v1 for RDNA3+4:<br>
+1. Download Triton Windows 3.6.0.Post26 build from here until it merges in the stable release:<br>
+https://github.com/Comfy-Org/wheels/actions/runs/21343435018 (Github Login required) (Press the artifact button on the bottom left to download the package)<br>
+2. Unzip and copy and paste the file with cp313 in the name, into the ComfyUI folder.
+3. In the ComfyUI, click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+4. Then you copy,paste and run these commands one by one:<br>
+`venv\Scripts\activate`<br>
+`pip install triton_windows-3.6.0+git31452020a0.post26-cp313-cp313-win_amd64.whl`<br>
+`pip install sageattention==1.0.6`<br>
+5. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-sage-attention`. Save and launch.<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>

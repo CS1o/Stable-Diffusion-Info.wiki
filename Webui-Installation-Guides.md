@@ -953,7 +953,7 @@ Then save the file and close.<br>
 (Optional & WIP) Sage-Attention v1:<br>
 Sage Attention v1 for RDNA3+4:<br>
 1. Download Triton Windows 3.6.0.Post26 build from here until it merges in the stable release:<br>
-https://github.com/Comfy-Org/wheels/actions/runs/21343435018 (Github Login required) (Press the artifact button on the bottom left to download the package)<br>
+https://github.com/triton-lang/triton-windows/actions/runs/22293933928 (Github Login required) (Press the artifact button on the bottom left to download the package)<br>
 2. Unzip and copy and paste the file with cp313 in the name, into the ComfyUI folder.
 3. In the ComfyUI, click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 4. Then you copy,paste and run these commands one by one:<br>

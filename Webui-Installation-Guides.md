@@ -814,7 +814,7 @@ RX 7900 XT/X (GFX1100) only (more speed but older torch, better use the above on
 Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
 RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
 
 9. Relaunch the webui-user.bat and your done.<br>

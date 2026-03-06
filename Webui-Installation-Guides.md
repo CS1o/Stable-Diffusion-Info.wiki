@@ -796,7 +796,7 @@ At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
 Then Save and close the file.
 
 6. Now you need to first download a Checkpoint (Model) from Civitai.com, for example an [Anime Model](https://civitai.com/models/376130/nova-anime-xl) or an [Semi Realism Model](https://civitai.com/models/1025051?modelVersionId=2546233) or any other 6gb one, needed for Forge Neo to launch.
-7. Then launch the webui-user.bat and let it install everything until it opens in the browser or you get a cuda error. Then close it and proceed with the next steps as we need to install ROCm (AMD) instead of Cuda (Nvidia).<br>
+7. Then launch the webui-user.bat and let it install everything until you get a cu130 (cuda) error. Then close it and proceed with the next steps as we need to install ROCm (AMD) instead of Cuda (Nvidia).<br>
 
 **Setup ROCm:**<br>
 While in the webuis folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>

@@ -934,12 +934,14 @@ Sage Attention saves vram and can enhance the performance on heavy workflows whi
 You can install only one of them or boath. Sage install is by far easier so start with that one.<br>
 
 **Sage Attention v1 for RDNA3+4:<br>**
-1. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
-2. Then you copy,paste and run these commands one by one:<br>
+1. Download the Artefacts (Triton-Windows) file at the bottom from here (Github Login required): https://github.com/Comfy-Org/wheels/actions/runs/21343435018<br>
+2. Extract and move only the file with **cp312** in its Name into the ComfyUI Folder.<br>
+3. In the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+4. Then you copy,paste and run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip install triton-windows`<br>
+`pip install "triton_windows-3.6.0+git31452020a0.post26-cp312-cp312-win_amd64.whl"`<br>
 `pip install sageattention==1.0.6`<br>
-3. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-sage-attention`. Save and launch.<br>
+5. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-sage-attention`. Save and launch.<br>
 
 **Flash-Attention v2:**<br>
 1. You need to download and install Visual Studio Build Tools 2022 from here: https://aka.ms/vs/17/release/vs_BuildTools.exe<br>

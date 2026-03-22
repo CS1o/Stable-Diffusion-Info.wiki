@@ -585,7 +585,7 @@ RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
 
-8. Relaunch the webui-user.bat and your done.<br>
+8. Then close the cmd.<br>
 
 9. Now right click and edit the start-ui.bat file.<br>
 In the second line **add** these:<br>
@@ -601,6 +601,7 @@ https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/v0.49.2.dev0-py31
 Go into the sd-scripts folder and there open a cmd like you did with the initial install.<br>
 Then run these 2 commands one by one:<br>
 `venv\scripts\activate`<br>
+`pip uninstall triton-windows -y`<br>
 `pip install triton-windows`<br>
 `pip install bitsandbytes-0.49.2.dev0-cp312-cp312-win_amd64.whl`<br>
 Now you can use AdamW8bit in OneTrainer.<br>

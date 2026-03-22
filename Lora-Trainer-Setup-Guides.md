@@ -559,10 +559,12 @@ In the first Python install screen check "Add Python to Path"<br>
 Setup OneTrainer:<br>
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
 2. You go into the folder you created in this case C:\Ai, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/Nerogar/OneTrainer.git`
-4. Press enter and after its done you can close the cmd.<br>
-6. Launch the install.bat. It can take very long. After its done close the cmd.<br>
+3. Then you copy and paste und run these commands one by one:<br>
+`git clone https://github.com/Nerogar/OneTrainer.git`<br>
+`cd OneTrainer`<br>
+`py -3.12 -m venv venv`<br>
+4. After its done you can close the cmd.<br>
+6. Launch the **install.bat**. It can take very long. After its done close the cmd.<br>
 
 **Setup TheRock:**<br>
 While inside the OneTrainer folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>

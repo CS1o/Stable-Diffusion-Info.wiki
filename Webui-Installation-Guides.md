@@ -790,7 +790,9 @@ In the first screen check "Add Python to Path"<br>
 `git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit),<br>
-At the second line, which is empty, add this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+At the second line, which is empty, add these:<br>
+`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1
+set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
 `--cuda-stream --use-pytorch-cross-attention`<br>
 Then Save and close the file.

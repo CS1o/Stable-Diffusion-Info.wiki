@@ -595,11 +595,11 @@ Save and close the File.<br>
 10. Launch the start-ui.bat to launch OneTrainer.<br>
 11. To update OneTrainer launch the update.bat sometimes.<br>
 
-(Optional) Instaling BitsandBytes:
+(Optional) Installing BitsandBytes:
 Download the .whl file from here:<br>
 https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/v0.49.2.dev0-py312-rocm7.12-all<br>
-Go into the sd-scripts folder and there open a cmd like you did with the initial install.<br>
-Then run these 2 commands one by one:<br>
+Go into the OneTrainer folder and there open a cmd like you did with the initial install.<br>
+Then run these 4 commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall triton-windows -y`<br>
 `pip install triton-windows`<br>

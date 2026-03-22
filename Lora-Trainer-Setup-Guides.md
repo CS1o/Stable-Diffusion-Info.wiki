@@ -553,7 +553,7 @@ Save and close the File.<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python [3.11.9](https://www.python.org/downloads/release/python-31011/) or [3.12.10](https://www.python.org/downloads/release/python-31210/) 64bit Windows installer .exe<br>
+You need to download and install Python [3.12.10](https://www.python.org/downloads/release/python-31210/) 64bit Windows installer .exe<br>
 In the first Python install screen check "Add Python to Path"<br>
 
 Setup OneTrainer:<br>
@@ -565,24 +565,31 @@ Setup OneTrainer:<br>
 6. Launch the install.bat. It can take very long. After its done close the cmd.<br>
 
 **Setup TheRock:**<br>
-7. Download the three .whl files which include cp311 (or cp312 if your on python 3.12.10) in their name from here: https://github.com/scottt/rocm-TheRock/releases/tag/v6.5.0rc-pytorch-gfx110x<br>
-8. Copy these three files (torch, torchaudio, torchvision) to the root folder of OneTrainer where the start-ui.bat or the venv is located.<br>
-9. While Inside the OneTrainer folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-10. Now run these commands one by one:<br>
+While inside the OneTrainer folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+7. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio numpy -y`<br>
-`pip install numpy==1.26.4`<br>
-Attention these commands below are for Python 3.11.9. For 3.12.10 just type torch... and press Tab to get the whole file name.<br>
-`pip install torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl`<br>
-`pip install torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl`<br>
-`pip install torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl`<br>
-Close the cmd after that.<br>
+`pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
+Now copy and paste only the one command that is for your GPU type:<br>
 
-11. Now right click and edit the start-ui.bat file.<br>
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
+RX 7XXX XT (GFX110x):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
+RX 7900 XT/X (GFX1100 only) (more speed but older torch, better use the above one):<br>
+`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
+Strix Halo iGPU (GFX1151):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+
+8. Relaunch the webui-user.bat and your done.<br>
+
+9. Now right click and edit the start-ui.bat file.<br>
 In the second line **add** this: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 Save and close the File.<br>
-12. Launch the start-ui.bat to launch OneTrainer.<br>
-13. To update OneTrainer launch the update.bat sometimes.
+10. Launch the start-ui.bat to launch OneTrainer.<br>
+11. To update OneTrainer launch the update.bat sometimes.
 
 ***
 

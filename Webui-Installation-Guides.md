@@ -934,6 +934,8 @@ You can install only one of them or boath. Sage install is by far easier so star
 **Sage Attention v1 for RDNA3+4:<br>**
 1. You go into the ComfyUI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 2. Then you copy,paste and run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip install triton-windows`<br>
 `pip install sageattention==1.0.6`<br>
 3. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` with `--use-sage-attention`. Save and launch.<br>
 

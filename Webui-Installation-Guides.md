@@ -156,7 +156,7 @@ Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the 
 **Getting ComfyUI-Manager:**<br>
 1. Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 2. Copy, paste and run this command: `python_embeded\python -m pip install -r manager_requirements.txt`<br>
-3. Now edit the **run_nvidia_gpu.bat** and add  `--enable-manager  --enable-manager-legacy-ui` to the end of the first line, so it looks like this:<br>
+3. Now edit the **run_nvidia_gpu.bat** and add  `--enable-manager --enable-manager-legacy-ui` to the end of the first line, so it looks like this:<br>
 `.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --enable-manager --enable-manager-legacy-ui`<br>
 4. Run **run_nvidia_gpu.bat**<br>
 
@@ -860,7 +860,7 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 **Getting ComfyUI-Manager:**<br>
 1. Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 2. Copy, paste and run this command: `python_embeded\python -m pip install -r manager_requirements.txt`<br>
-3. Now edit the **run_amd_gpu.bat** and add  `--enable-manager  --enable-manager-legacy-ui` to the end of the first line, so it looks like this:<br>
+3. Now edit the **run_amd_gpu.bat** and add  `--enable-manager --enable-manager-legacy-ui` to the end of the first line, so it looks like this:<br>
 `.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --enable-manager --enable-manager-legacy-ui`<br>
 4. Run **run_amd_gpu.bat**<br>
 
@@ -923,7 +923,7 @@ in Win11 View > Show > File Name Extensions<br>
 2. Copy, paste and run these commands:<br>
 `venv\Scripts\activate.bat`<br>
 `pip install -r manager_requirements.txt`<br>
-3. Now edit the **Start-ComfyUI-AMD.bat** and add `--enable-manager  --enable-manager-legacy-ui` to the end of the launch args at the bottom.<br>
+3. Now edit the **Start-ComfyUI-AMD.bat** and add `--enable-manager --enable-manager-legacy-ui` to the end of the launch args at the bottom.<br>
 It should look like: `python main.py --auto-launch --use-sage-attention --disable-smart-memory --bf16-vae --enable-manager  --enable-manager-legacy-ui`
 4. Relaunch the **Start-ComfyUI-AMD.bat**
 

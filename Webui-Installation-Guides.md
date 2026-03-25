@@ -26,7 +26,7 @@
 [ROCm/TheRock:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocmtherock)
 - [Forge Neo with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-neo-with-rocm)
 - [ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm)
-- [SwarmUI] - coming soon!
+- [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-rocm)
 
 [DirectML:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#directml)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)

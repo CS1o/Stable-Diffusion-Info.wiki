@@ -900,6 +900,7 @@ In the first screen check "Add Python to Path"<br>
 `py -3.12 -m venv venv`<br>
 `venv\scripts\activate`<br>
 `pip install -r requirements.txt`<br>
+`pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
 Keep the cmd open and proceed:<br>
 4. Now copy and paste only the one command that is for your GPU type:<br>
 

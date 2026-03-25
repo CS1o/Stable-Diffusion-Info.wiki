@@ -836,7 +836,7 @@ If you want to link all models from an other Webui you can do that by editing th
 
 ### [AMD] ComfyUI with ROCm<br>
 ROCm Windows support is still in development but useable.<br>
-It currently supports gfx1200, gfx1201, gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, gfx103x, GPUs.<br>
+It currently supports gfx1200, gfx1201, gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, gfx103x GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 There are two setup guides here, **Easy** below and **Manual** further down.<br>
 
@@ -847,7 +847,15 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 3. Copy the zip file to C:\AI\ Folder and unpack it there.<br>
 4. Launch the **run_amd_gpu.bat**<br>
 
-**(Optional) Speed Improvement:**<br>
+**(Steps only needed for RDNA2/gfx103x GPUs)**<br>
+Inside the ComfyUI_windows_portable Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+Copy, paste and run these commands one by one:<br>
+`python_embeded\python -m pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+Then relaunch the **run_amd_gpu.bat**<br>
+
+**(Optional for all GPUs) Speed Improvement:**<br>
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>

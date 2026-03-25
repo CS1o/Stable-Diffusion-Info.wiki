@@ -26,6 +26,7 @@
 [ROCm/TheRock:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocmtherock)
 - [Forge Neo with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-neo-with-rocm)
 - [ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm)
+- [SwarmUI] - coming soon!
 
 [DirectML:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#directml)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
@@ -978,6 +979,34 @@ If you want to link all models from an other Webui you can do that by renaming t
 Then right click and edit the file with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
 `base_path: "C:/AI/stable-diffusion-webui/"`<br>
+
+***
+
+### [AMD] SwarmUI with ROCm<br>
+**Install SwarmUI on AMD Windows with ROCm/TheRock:**<br>
+*For Advanced Users*<br>
+[GPUs Supported](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-difference-of-directml-vs-zluda)<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated. Requires AMD Adrenalin Version 25.9.2 or later.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
+
+**Getting SwarmUI:**<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
+2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/mcmonkeyprojects/SwarmUI`<br>
+4. Press enter and after its done you can close the cmd. You should now have a SwarmUI folder. Press F5 to reload if its not visible.<br>
+5. Run the **launch-windows.bat**. It will open up in Browser. Click _1. Agree_, _2. No, for Default install (not AMD)_. _3. Just Install_.<br>
+6. The installation can take a bit. After its done and launched in the browser, close the browser and the CMD.<br>
+7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into SwarmUI/Models/Stable-Diffusion.<br>
+
+**Setting up Comfyui with ZLUDA as backend for SwarmUI:**<br>
+1. For this you need to follow my [[AMD] ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm) Guide.
+2. After you succesfully installed Comfyui with ROCm you need to go into the _SwarmUI\dlbackend\comfy_ Folder. There delete the exsiting ComfyUI Folder and copy your new ComfyUI Folder into.
+3. When thats done you can launch the **launch-windows.bat** file in the SwarmUI Folder and your done.
+4. You may need to adjust Model paths in the Settings of SwarmUI.
 
 ***
 ***

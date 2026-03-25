@@ -848,7 +848,7 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 4. Launch the **run_amd_gpu.bat**<br>
 
 **(Steps only needed for RDNA2/gfx103x GPUs)**<br>
-Inside the ComfyUI_windows_portable Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
 Copy, paste and run these commands one by one:<br>
 `python_embeded\python -m pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
 `python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>

@@ -154,12 +154,11 @@ https://github.com/comfyanonymous/ComfyUI/releases/latest/download/ComfyUI_windo
 Unzip the File into a Folder and launch the **run_nvidia_gpu.bat** to start the installation and to start ComfyUI in general.<br>
 
 **Getting ComfyUI-Manager:**<br>
-1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
-2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Relaunch the **run_nvidia_gpu.bat**
+1. Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+2. Copy, paste an run this command: `python_embeded\python -m pip install -r manager_requirements.txt`<br>
+3. Now edit the **run_nvidia_gpu.bat** and add  `--enable-manager  --enable-manager-legacy-ui` to the end of the first line, so it looks like this;<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --enable-manager --enable-manager-legacy-ui`<br>
+4. Run **run_nvidia_gpu.bat**<br>
 
 **Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
@@ -859,12 +858,11 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 4. Relaunch the **run_amd_gpu.bat** and your done.<br>
 
 **Getting ComfyUI-Manager:**<br>
-1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
-2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Relaunch the **run_amd_gpu.bat**
+1. Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+2. Copy, paste an run this command: `python_embeded\python -m pip install -r manager_requirements.txt`<br>
+3. Now edit the **run_amd_gpu.bat** and add  `--enable-manager  --enable-manager-legacy-ui` to the end of the first line, so it looks like this;<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --enable-manager --enable-manager-legacy-ui`<br>
+4. Run **run_amd_gpu.bat**<br>
 
 **(Optional) Fixing Permission Error if installing Custom Nodes or Pip packages:**<br>
 Install the Comfyui-Manager from above, then Click on Manager > Try to install the custom node or pip package.<br>
@@ -921,11 +919,11 @@ in Win11 View > Show > File Name Extensions<br>
 6. Launch the Start-ComfyUI-AMD.bat. It will open up in your default Browser.<br>
 
 **Getting ComfyUI-Manager:**<br>
-1. After the installation is done go into **ComfyUI/custom_nodes folder**<br>
-2. Click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/ltdrdata/ComfyUI-Manager.git`<br>
-4. Press enter and after its done you can close the cmd.<br>
+1. Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
+2. Copy, paste an run this command: `python_embeded\python -m pip install -r manager_requirements.txt`<br>
+3. Now edit the **run_amd_gpu.bat** and add  `--enable-manager  --enable-manager-legacy-ui` to the end of the first line, so it looks like this;<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --enable-manager --enable-manager-legacy-ui`<br>
+4. Run **run_amd_gpu.bat**<br>
 5. Relaunch the **Start-ComfyUI-AMD.bat**
 
 

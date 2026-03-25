@@ -1003,7 +1003,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 7. Download any Model from Civitai.com like for example [Dreamshaper v8](https://civitai.com/models/4384/dreamshaper) and move it into SwarmUI/Models/Stable-Diffusion.<br>
 
 **Setting up Comfyui with ZLUDA as backend for SwarmUI:**<br>
-1. For this you need to follow my [[AMD] ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm) Guide.
+1. For this you need to follow the second (manual) method of setting up [[AMD] ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm) Guide.
 2. After you succesfully installed Comfyui with ROCm you need to go into the _SwarmUI\dlbackend\comfy_ Folder. There delete the exsiting ComfyUI Folder and copy your new ComfyUI Folder into.
 3. When thats done you can launch the **launch-windows.bat** file in the SwarmUI Folder and your done.
 4. You may need to adjust Model paths in the Settings of SwarmUI.

@@ -595,7 +595,7 @@ Save and close the File.<br>
 10. Launch the start-ui.bat to launch OneTrainer.<br>
 11. To update OneTrainer launch the update.bat sometimes.<br>
 
-(Optional) Installing BitsandBytes:
+(Optional) Installing BitsandBytes:<br>
 Download the .whl file from here:<br>
 https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/v0.49.2.dev0-py312-rocm7.12-all<br>
 Move the File into the OneTrainer folder.<br>

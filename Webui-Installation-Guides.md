@@ -123,7 +123,7 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 - **2GB**: `--lowvram`<br>
 - **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae`<br>
 
-To enable automatic updates just add `git pull` to an empty line/row.<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
@@ -241,7 +241,7 @@ For RTX 50XX GPUs these additional commmands are needed for xformers.<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
 @echo off
-
+git pull
 set PYTHON=
 set GIT=
 set VENV_DIR=
@@ -284,6 +284,8 @@ C:\AI\
 - **RTX 20xx**: `--flash --xformers`<br>
 - **GTX 1xxx**: `--xformers`<br>
 
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
+
 6. After editing, save and launch the webui-user.bat.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
@@ -324,6 +326,8 @@ C:\AI\
 - **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
 - **RTX 20xx**: `--flash --xformers`<br>
 - **GTX 1xxx**: `--xformers`<br>
+
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 
 6. After editing, save and launch the webui-user.bat.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
@@ -405,6 +409,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort --skip-python-version-check`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 
@@ -515,6 +520,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --cuda-stream --attention-quad --skip-ort --skip-python-version-check`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 If you get the following error in the CMD `No model named "optimum.onnxruntime"` do this:<br>
@@ -540,7 +546,7 @@ Compilation is needed for Zluda to work and will appear again when Zluda, Torch 
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
 @echo off
-
+git pull
 set PYTHON=
 set GIT=
 set VENV_DIR=
@@ -581,6 +587,7 @@ In the first screen check "Add Python to Path"<br>
 `git clone https://github.com/Panchovix/stable-diffusion-webui-reForge.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--cuda-stream --attention-quad --skip-python-version-check`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
@@ -645,7 +652,7 @@ Then save and close the file.<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
 @echo off
-
+git pull
 set PYTHON=
 set GIT=
 set VENV_DIR=
@@ -797,6 +804,7 @@ At the second line, which is empty, add these:<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
 `--cuda-stream --use-pytorch-cross-attention`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 Then Save and close the file.
 
 6. Now you need to first download a Checkpoint (Model) from Civitai.com, for example an [Anime Model](https://civitai.com/models/376130/nova-anime-xl) or an [Semi Realism Model](https://civitai.com/models/1025051?modelVersionId=2546233) or any other 6gb one, needed for Forge Neo to launch.
@@ -1041,6 +1049,7 @@ C:\AI\
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-directml --medvram --opt-sub-quad-attention --opt-split-attention --no-half-vae --upcast-sampling`<br>
 - If your GPU has only **8GB** VRAM or less and you run into out of memory, you may need to change `--medvram` to `--lowvram`.<br>
 - **RX 5xx** cards additional need: `--no-half`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
@@ -1140,6 +1149,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--directml --attention-quad`<br>
 - **RX 5xx** cards additional need: `--no-half`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 6. After that save and launch the webui-user.bat inside the stable-diffusion-webui-ammdgpu folder.<br>
 The Installation can take a while and when its done, the Webui will autolaunch in your Default Browser.<br>
 If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
@@ -1149,7 +1159,7 @@ If you get the following error in the CMD then just restart the webui-user.bat (
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat like this where you set the A1111_HOME to the Path where your Automatic1111 is installed or where you store your models. Here is an example:
 ```
 @echo off
-
+git pull
 set PYTHON=
 set GIT=
 set VENV_DIR=
@@ -1256,6 +1266,7 @@ Dont use the same if you had installed the DirectML webui before.<br>
 `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu && cd stable-diffusion-webui-amdgpu && git submodule init && git submodule update`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click), At the line **COMMANDLINE_ARGS=** You add: `--use-zluda --update-check --skip-ort --medvram-sdxl`<br>
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 6. Optional: Move one 1.5 based model from your other existing webui into the models/stable-diffusion folder. Or skip this if you dont have one.<br>
 7. Launch the **webui-user.bat**. It will now install everything needed and when it's done the Webui opens in your default Browser.<br>
 Its not Ready to use. Close everything and proceed with the next Steps to setup Zluda.<br>

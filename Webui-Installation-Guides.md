@@ -122,6 +122,8 @@ Add the following command there too depending on your **GPU Vram**. (*Check Task
 - **3-6GB**: `--medvram --no-half-vae`<br>
 - **2GB**: `--lowvram`<br>
 - **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae`<br>
+<br>
+To enable automatic updates just add `git pull` to an empty line/row.<br>
 
 6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>

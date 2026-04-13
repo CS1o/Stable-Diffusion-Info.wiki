@@ -34,8 +34,8 @@ You need to download and install Python 3.11.9 "Windows installer (64-bit)" from
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing OneTrainer:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
-2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI. <br>
+2. You go into the folder you created in this case C:\AI\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/Nerogar/OneTrainer.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -51,7 +51,7 @@ In the first Python install screen check "Add Python to Path"<br>
 **Install AI-Toolkit on Windows for NVIDIA GPUs:**<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI.<br>
 2. In that AI folder create a new folder and name it AI-Toolkit.<br>
 3. Download the Latest Release of the [All-In-One Installscript
 ](https://github.com/Tavris1/AI-Toolkit-Easy-Install)<br>
@@ -72,8 +72,8 @@ You need to download and install Python 3.11.9 "Windows installer (64-bit)" from
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing SD-Scripts:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai.<br>
-2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI.<br>
+2. You go into the folder you created in this case C:\AI\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste and run these commands one by one:<br>
 `git clone https://github.com/kohya-ss/sd-scripts.git`<br>
 `cd sd-scripts`<br>
@@ -109,7 +109,7 @@ In the first Python install screen check "Add Python to Path"<br>
 
 **Installing Koya_ss:**
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
-2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+2. You go into the folder you created in this case C:\AI\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
 `git clone --recursive https://github.com/bmaltais/kohya_ss.git`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -127,9 +127,9 @@ Run the **setup.bat** and select _2. (Optional) Install cudnn files_ (if you wan
 
 ## [NVIDIA] FluxGym<br>
 **Getting FluxGym:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda.<br>
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI.<br>
 Dont use the same if you had installed the DirectML webui before.<br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+2. You go into the folder you created in this case C:\AI\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/cocktailpeanut/fluxgym && cd fluxgym && git clone -b sd3 https://github.com/kohya-ss/sd-scripts`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -168,8 +168,8 @@ You need to download and install Python 3.11.9 "Windows installer (64-bit)" from
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing LoRA_Easy_Training_Scripts:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
-2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI. <br>
+2. You go into the folder you created in this case C:\AI\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/derrian-distro/LoRA_Easy_Training_Scripts`<br>
 4. Press enter and after its done you can close the cmd.<br>
@@ -197,8 +197,8 @@ You need to download and install Python 3.10.11 "Windows installer (64-bit)" fro
 In the first Python install screen check "Add Python to Path"<br>
 
 **Installing SD-Trainer:**
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
-2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI. <br>
+2. You go into the folder you created in this case C:\AI\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste this command:<br>
 `git clone --recurse-submodules https://github.com/Akegarasu/lora-scripts`<br>
 4. Press enter and after its done you can close the cmd.<br>

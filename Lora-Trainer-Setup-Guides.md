@@ -703,28 +703,57 @@ In the first Python install screen check "Add Python to Path"<br>
 1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
 2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
 3. Then you copy and paste these commands one by one:<br>
-`git clone --recurse-submodules https://github.com/67372a/LoRA_Easy_Training_Scripts -b refresh`
-`cd LoRA_Easy_Training_Scripts`
-`git submodule update --init --recursive`
+`git clone --recurse-submodules https://github.com/67372a/LoRA_Easy_Training_Scripts -b refresh`<br>
+`cd LoRA_Easy_Training_Scripts`<br>
+`git submodule update --init --recursive`<br>
 `py -3.11 -m venv venv`<br>
 `venv\scripts\activate`<br>
-`pip install -r requirements.txt`
-`cd backend/sd_scripts`
+`pip install -r requirements.txt`<br>
+`pip uninstall torch torchvision torchaudio`<br>
+Now copy and paste only the one command that is for your GPU type:<br>
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>
+RX 7XXX (GFX110x):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
+AMD Strix Halo iGPU (GFX1151):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+Then proceed with these commands:<br>
+`cd backend/sd_scripts`<br>
 `py -3.11 -m venv venv`<br>
 `venv\scripts\activate`<br>
-pip install -U typing-extensions~=4.15.0
-pip install torch~=2.7.1 torchvision~=0.22.1 --index-url https://download.pytorch.org/whl/cu128
-pip install -U --no-deps --force-reinstall git+https://github.com/67372a/RamTorch
-pip install -U --no-deps xformers==0.0.31.post1 --index-url https://download.pytorch.org/whl/cu128
-pip install -U --no-deps torchao~=0.12.0 --index-url https://download.pytorch.org/whl/cu128
-pip install -U -r requirements.txt
-pip install -U ../custom_scheduler/.
-pip install -U -r ../requirements.txt
-pip install -U --force-reinstall --no-deps git+https://github.com/67372a/LyCORIS@dev
-accelerate config
+Now copy and paste only the one command that is for your GPU type:<br>
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>
+RX 7XXX (GFX110x):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
+AMD Strix Halo iGPU (GFX1151):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+Then proceed with these commands:<br>
+`pip install -U typing-extensions~=4.15.0`<br>
+`pip install -U --no-deps --force-reinstall git+https://github.com/67372a/RamTorch`<br>
+`pip install -U -r requirements.txt`<br>
+`pip install -U ../custom_scheduler/.`<br>
+`pip install -U -r ../requirements.txt`<br>
+`pip install -U --force-reinstall --no-deps git+https://github.com/67372a/LyCORIS@dev`<br>
+`accelerate config`<br>
 
-4. Press enter and after its done you can close the cmd.<br>
-5. Launch the **install.bat** and let it install everything. Press **y** if asked. After its done close the cmd and proceed with the next steps.<br>
+Then in the cmd select:<br>
+_This machine_<br>
+_No distributed training_<br>
+_NO_<br>
+_NO_<br>
+_NO_<br>
+_0_<br>
+_fp16_<br>
+
+4. After its done you can close the cmd.<br>
+5. Launch the **run.bat** and let it install everything. Press **y** if asked. After its done close the cmd and proceed with the next steps.<br>
 
 **Setup TheRock:**<br>
 6. Go inside the **LoRA_Easy_Training_Scripts\backend\sd_scripts** folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>

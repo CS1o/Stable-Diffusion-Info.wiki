@@ -709,7 +709,7 @@ In the first Python install screen check "Add Python to Path"<br>
 `py -3.11 -m venv venv`<br>
 `venv\scripts\activate`<br>
 `pip install -r requirements.txt`<br>
-`pip uninstall torch torchvision torchaudio xformers`<br>
+`pip uninstall torch torchvision torchaudio xformers bitsandbytes -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>
@@ -742,7 +742,6 @@ Then proceed with these commands:<br>
 `pip install -U -r ../requirements.txt`<br>
 `pip install -U --force-reinstall --no-deps git+https://github.com/67372a/LyCORIS@dev`<br>
 `accelerate config`<br>
-
 Then in the cmd select:<br>
 _This machine_<br>
 _No distributed training_<br>
@@ -750,28 +749,11 @@ _NO_<br>
 _NO_<br>
 _NO_<br>
 _0_<br>
+_NO_<br>
 _fp16_<br>
 
 4. After its done you can close the cmd.<br>
-5. Launch the **run.bat** and let it install everything. Press **y** if asked. After its done close the cmd and proceed with the next steps.<br>
-
-**Setup TheRock:**<br>
-6. Go inside the **LoRA_Easy_Training_Scripts\backend\sd_scripts** folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-7. Now run these commands one by one:<br>
-`venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio numpy xformers -y`<br>
-`pip install numpy==1.26.4`<br>
-8. Now copy and paste only the one command that is for your GPU type:
-RX 9070/9060, XT, (GFX120x):
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`
-RX 7XXX (GFX110x):
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`
-AMD Strix Halo iGPU (GFX1151):
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`
-RX 6800/6900 XT (GFX1030) needs boath rocm+torch:
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`
-11. Now go back in the **LoRA_Easy_Training_Scripts** folder and launch the **run.bat**, your done.
+5. Launch the **run.bat**.
 **Important:** Dont enable xformers as it's not compatible with AMD at the moment and we uninstalled it.
 
 ***

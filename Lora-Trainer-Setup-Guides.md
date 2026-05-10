@@ -709,7 +709,7 @@ In the first Python install screen check "Add Python to Path"<br>
 `py -3.11 -m venv venv`<br>
 `venv\scripts\activate`<br>
 `pip install -r requirements.txt`<br>
-`pip uninstall torch torchvision torchaudio`<br>
+`pip uninstall torch torchvision torchaudio xformers`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
 RX 9070/9060, XT, (GFX120x):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>

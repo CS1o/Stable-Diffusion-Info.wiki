@@ -21,6 +21,7 @@
 - [OneTrainer with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-onetrainer-with-rocmtherock)
 - [Khoya_ss with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-khoya_ss-with-rocmtherock)
 - [LoRA_Easy_Training_Scripts with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-lora_easy_training_scripts-with-rocmtherock)
+[LoRA_Easy_Training_Scripts (67372a's Fork) with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-lora_easy_training_scripts-67372a-fork-with-rocmtherock-wip)
 - [SD-Scripts with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-sd-scripts-with-rocmtherock)
 
 ***

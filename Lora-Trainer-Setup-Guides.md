@@ -688,6 +688,65 @@ Close the cmd after that.<br>
 
 ***
 
+## [AMD] LoRA_Easy_Training_Scripts (67372a Fork) with ROCm/TheRock<br> (WIP)
+**Install LoRA_Easy_Training_Scripts (67372a Fork) on AMD Windows with TheRock:**<br>
+[Supported GPUs] GFX11xx and GFX12xx <br>
+_**Untested: I dont train loras myself as I dont have the time to. So if you want to test it with Zluda feel free to try and please let me know if it works or not.**_<br>
+
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.11.9 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-3119/<br>
+In the first Python install screen check "Add Python to Path"<br>
+
+**Installing LoRA_Easy_Training_Scripts:**
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it Ai. <br>
+2. You go into the folder you created in this case C:\Ai\, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.
+3. Then you copy and paste these commands one by one:<br>
+`git clone --recurse-submodules https://github.com/67372a/LoRA_Easy_Training_Scripts -b refresh`
+`cd LoRA_Easy_Training_Scripts`
+`git submodule update --init --recursive`
+`py -3.11 -m venv venv`<br>
+`venv\scripts\activate`<br>
+`pip install -r requirements.txt`
+`cd backend/sd_scripts`
+`py -3.11 -m venv venv`<br>
+`venv\scripts\activate`<br>
+pip install -U typing-extensions~=4.15.0
+pip install torch~=2.7.1 torchvision~=0.22.1 --index-url https://download.pytorch.org/whl/cu128
+pip install -U --no-deps --force-reinstall git+https://github.com/67372a/RamTorch
+pip install -U --no-deps xformers==0.0.31.post1 --index-url https://download.pytorch.org/whl/cu128
+pip install -U --no-deps torchao~=0.12.0 --index-url https://download.pytorch.org/whl/cu128
+pip install -U -r requirements.txt
+pip install -U ../custom_scheduler/.
+pip install -U -r ../requirements.txt
+pip install -U --force-reinstall --no-deps git+https://github.com/67372a/LyCORIS@dev
+accelerate config
+
+4. Press enter and after its done you can close the cmd.<br>
+5. Launch the **install.bat** and let it install everything. Press **y** if asked. After its done close the cmd and proceed with the next steps.<br>
+
+**Setup TheRock:**<br>
+6. Go inside the **LoRA_Easy_Training_Scripts\backend\sd_scripts** folder, click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+7. Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip uninstall torch torchvision torchaudio numpy xformers -y`<br>
+`pip install numpy==1.26.4`<br>
+8. Now copy and paste only the one command that is for your GPU type:
+RX 9070/9060, XT, (GFX120x):
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`
+RX 7XXX (GFX110x):
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`
+AMD Strix Halo iGPU (GFX1151):
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`
+RX 6800/6900 XT (GFX1030) needs boath rocm+torch:
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`
+11. Now go back in the **LoRA_Easy_Training_Scripts** folder and launch the **run.bat**, your done.
+**Important:** Dont enable xformers as it's not compatible with AMD at the moment and we uninstalled it.
+
+***
+
 ## [AMD] SD-Scripts with ROCm/TheRock<br>
 **Install SD-Scripts on AMD Windows with ROCm/TheRock:**<br>
 [Supported GPUs] GFX11xx, GFX12xx, GFX103x, <br>

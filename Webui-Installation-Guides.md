@@ -1246,9 +1246,17 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
-RX 9070/9060, XT, (GFX120x):<br> `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>
-RX 7900XTX (GFX110x):<br> `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
-AMD Strix Halo iGPU (GFX1151):<br> `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 9070/9060, XT, (GFX120x):<br>
+`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
+RX 7XXX XT (GFX110x):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
+RX 7900 XT/X (GFX1100) only (more speed but older torch, better use the above one):<br>
+`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
+Strix Halo iGPU (GFX1151):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
+RX 6600/6700/6800/6900 XT (GFX103x) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ "rocm[libraries,devel]"`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ torch torchaudio torchvision`<br>
 5. Relaunch the webui-user.bat and your done.<br>
 **$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.**<br>

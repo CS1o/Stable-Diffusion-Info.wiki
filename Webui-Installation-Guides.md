@@ -787,7 +787,7 @@ _**If not it will crash!**_
 
 ### [AMD] Forge Neo with ROCm<br>
 ROCm Windows support is still unstable but useable.<br>
-It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
+It currently supports gfx1030, gfx1031, gfx1032, gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
@@ -825,9 +825,9 @@ RX 7900 XT/X (GFX1100) only (more speed but older torch, better use the above on
 `pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
 Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
-RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+RX 6600/6700/6800/6900 XT (GFX103x) needs boath rocm+torch:<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ "rocm[libraries,devel]"`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ torch torchaudio torchvision`<br>
 
 9. Relaunch the webui-user.bat and your done.<br>
 

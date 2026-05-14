@@ -922,8 +922,8 @@ RX 7XXX (GFX110x):<br>
 AMD Strix Halo iGPU (GFX1151):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
 RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ "rocm[libraries,devel]"`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ torch torchaudio torchvision`<br>
 
 Now we need to create a Launch File to easily start ComfyUI:<br>
 

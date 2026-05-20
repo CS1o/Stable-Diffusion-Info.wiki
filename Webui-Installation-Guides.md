@@ -4,7 +4,7 @@
 
 ## $\color{Lime}{\textsf{NVIDIA}}$ Install Guides:
 - [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo) - (Recommended)
-- [Forge Classic](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-classic) - (For GTX cards)
+- [Forge Classic](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-classic) - (For GTX GPUs)
 - [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui) - (Recommended)
 - [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
 - [ReForge] wip
@@ -140,6 +140,7 @@ If you want to link all models from an other Webui you can do that by editing th
 
 ### [NVIDIA] Forge Classic
 A Fork of Forge based on Gradio 3 with more updates, and better performance.<br>
+Its recommended for GTX Graphic Cards. For RTX Cards please use Forge Neo instead.<br>
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
@@ -237,7 +238,7 @@ Then relaunch the launch-windows.bat<br>
 
 ***
 
-### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)<br>
+### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui) (Legacy)<br>
 **Install Automatic1111 Webui for Nvidia GPUs on Windows**<br>
 **Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**<br>
 
@@ -288,7 +289,7 @@ Then relaunch the webui-user.bat<br>
 
 ***
 
-### [NVIDIA] Forge
+### [NVIDIA] Forge (Legacy)
 **Not recommended for RTX 50xx Users, instead switch to Forge Neo**<br>
 Download the latest Forge build from here:<br>
 https://github.com/lllyasviel/stable-diffusion-webui-forge/releases/download/latest/webui_forge_cu121_torch231.7z<br>
@@ -345,7 +346,7 @@ call webui.bat
 
 ***
 
-### [NVIDIA] Fooocus
+### [NVIDIA] Fooocus (Legacy)
 Download the latest Fooocus build from here:<br>
 https://github.com/lllyasviel/Fooocus/releases/download/v2.5.0/Fooocus_win64_2-5-0.7z<br>
 
@@ -601,6 +602,7 @@ Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 ***
 
 ## ZLUDA:<br>
+Zluda is needed for gfx101x, gfx900, gfx803 gpus. It's not recommended to use with gfx120x gpus.<br>
 
 ### [AMD] Automatic1111 with ZLUDA<br>
 **Install Automatic1111 on AMD Windows with Zluda:**<br>

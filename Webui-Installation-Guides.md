@@ -5,16 +5,21 @@
 ## $\color{Lime}{\textsf{NVIDIA}}$ Install Guides:
 
 - [Automatic1111 (Stable-diffusion-webui)](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
-- [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui)
+- [ComfyUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-comfyui) (Recommended)
 - [SwarmUI](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-swarmui-comfyui-with-better-ui)
 - [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge)
-- [Forge Classic](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-classic)
-- [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo)
+- [Forge Classic](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-classic) (For GTX cards)
+- [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo) (Recommended)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)
 
 ## $\color{Red}{\textsf{AMD}}$ Install Guides:
 
-[ZLUDA:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#zluda)
+[ROCm/TheRock:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocmtherock) (Recommended)
+- [Forge Neo with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-neo-with-rocm)
+- [ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm)
+- [SwarmUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-rocm)
+
+[ZLUDA:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#zluda) (Needed for gfx101x, gfx900, gfx803)
 - [Automatic1111 with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-zluda)
 - [ComfyUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-zluda)
 - [SwarmUI with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-zluda)
@@ -23,12 +28,7 @@
 - [Fooocus with ZLUDA](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-fooocus-with-zluda)
 - [SDnext with Zluda](https://github.com/vladmandic/sdnext/wiki/ZLUDA)
 
-[ROCm/TheRock:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#rocmtherock)
-- [Forge Neo with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-forge-neo-with-rocm)
-- [ComfyUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-rocm)
-- [SwarmUI with ROCm](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-rocm)
-
-[DirectML:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#directml)
+[DirectML:](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#directml) (Old)
 - [Automatic1111 with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-automatic1111-with-directml)
 - [ComfyUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-comfyui-with-directml)
 - [SwarmUI with DirectML](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#amd-swarmui-with-directml)

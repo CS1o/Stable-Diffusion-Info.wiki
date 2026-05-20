@@ -10,7 +10,7 @@
 - [ReForge] wip
 - [RuinedFooocus] wip
 
-### Legacy / Deprecated
+### Legacy / Deprecated:
 - [Automatic1111](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-automatic1111-webui-stable-diffusion-webui)
 - [Forge](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge)
 - [Fooocus](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-fooocus)

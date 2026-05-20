@@ -102,54 +102,81 @@ Its still in heavy development but will be the primary way in the Future to run 
 ***
 ***
 
-### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)<br>
-**Install Automatic1111 Webui for Nvidia GPUs on Windows**<br>
-**Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**<br>
-
+### [NVIDIA] Forge Neo
+A Fork of Forge based on Gradio 4 with more updates, supported models and better performance.<br>
+**For GTX 1xxx Users please use the normal Forge or classic instead.**<br>
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
+You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
 C:\AI\
 2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
 3. Then you copy and paste this command:<br>
-`git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git --branch dev`<br>
+`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers`<br>
-Add the following command there too depending on your **GPU Vram**. (*Check Task Manager ->Performance ->GPU ->Dedicated GPU-Memory*)
-- **+11GB**: Nothing to add besides the already added.
-- **8-11GB**: `--medvram-sdxl --no-half-vae`<br>
-- **3-6GB**: `--medvram --no-half-vae`<br>
-- **2GB**: `--lowvram`<br>
-- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae`<br>
+5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
+- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
+- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
+- **RTX 20xx**: `--flash --xformers`<br>
+- **GTX 1xxx**: `--xformers`<br>
 
 (Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 
-6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
+6. After editing, save and launch the webui-user.bat.<br>
 After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
 
-If you get the (**clip, pkg_resources**) error in the CMD it can be fixed  by doing this:<br>
-After getting the error close the cmd. Open up a new cmd inside the stable-diffusion-webui folder by clicking inside the explorer bar and type cmd, then hit enter.<br>
-Then run these three commands one by one:<br>
-`venv\scripts\activate`<br>
-`python -m pip install setuptools==81.0.0`<br>
-`python -m pip install --no-build-isolation https://github.com/openai/CLIP/archive/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1.zip`<br>
-Then relaunch the **webui-user.bat**<br>
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
+`--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
+`--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
+`--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
 
-If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
-`ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
+(Source: https://github.com/Haoming02/sd-webui-forge-classic/tree/neo#stable-diffusion-webui-forge---neo)
 
-7. RTX 50XX series GPUs have to do some additional steps to make it work:<br>
-- Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-- Copy and paste these four commands one by one:<br>
-`venv\scripts\activate`<br>
-`pip uninstall torch torchvision torchaudio xformers -y`<br>
-`pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
-`pip install xformers==0.0.32.post1`<br>
+***
+
+### [NVIDIA] Forge Classic
+A Fork of Forge based on Gradio 3 with more updates, and better performance.<br>
+**Preparation:**<br>
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/Haoming02/sd-webui-forge-classic`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
+- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
+- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
+- **RTX 20xx**: `--flash --xformers`<br>
+- **GTX 1xxx**: `--xformers`<br>
+
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
+
+6. After editing, save and launch the webui-user.bat.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+7. Only for GTX 1xxx Users: You need to downgrade pytorch to a supported version. Do this:<br>
+While in the Forge Classic folder click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
+Now run these commands one by one:<br>
+`venv\Scripts\activate.bat`<br>
+`pip install --force-reinstall torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu126`<br>
 Then relaunch the webui-user.bat<br>
+
+**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
+If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
+`--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
+`--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
+`--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
+
+(Source: https://github.com/Haoming02/sd-webui-forge-classic)
 
 ***
 
@@ -210,6 +237,57 @@ Then relaunch the launch-windows.bat<br>
 
 ***
 
+### [NVIDIA] Automatic1111 Webui (Stable-Diffusion-Webui)<br>
+**Install Automatic1111 Webui for Nvidia GPUs on Windows**<br>
+**Not recommended for RTX 50xx Users, instead use Forge Neo or ComfyUI**<br>
+
+**Preparation:**
+Make sure your Graphics Card Driver is updated.<br>
+You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
+You need to download and install Python 3.10.11 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31011/<br>
+In the first screen check "Add Python to Path"<br>
+
+1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
+C:\AI\
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+3. Then you copy and paste this command:<br>
+`git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git --branch dev`<br>
+4. Press enter and after its done you can close the cmd.<br>
+5. Edit the webui-user.bat (right click, edit), At the line COMMANDLINE_ARGS= You add: `--xformers`<br>
+Add the following command there too depending on your **GPU Vram**. (*Check Task Manager ->Performance ->GPU ->Dedicated GPU-Memory*)
+- **+11GB**: Nothing to add besides the already added.
+- **8-11GB**: `--medvram-sdxl --no-half-vae`<br>
+- **3-6GB**: `--medvram --no-half-vae`<br>
+- **2GB**: `--lowvram`<br>
+- **GTX 16XX** cards additional need: `--no-half` instead of `--no-half-vae`<br>
+
+(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
+
+6. After editing, save and launch the webui-user.bat inside the stable-diffusion-webui folder.<br>
+After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
+
+If you get the (**clip, pkg_resources**) error in the CMD it can be fixed  by doing this:<br>
+After getting the error close the cmd. Open up a new cmd inside the stable-diffusion-webui folder by clicking inside the explorer bar and type cmd, then hit enter.<br>
+Then run these three commands one by one:<br>
+`venv\scripts\activate`<br>
+`python -m pip install setuptools==81.0.0`<br>
+`python -m pip install --no-build-isolation https://github.com/openai/CLIP/archive/d50d76daa670286dd6cacf3bcd80b5e4823fc8e1.zip`<br>
+Then relaunch the **webui-user.bat**<br>
+
+If you get the following error in the CMD then just restart the webui-user.bat (Eventually multiple times needed):<br>
+`ImportError: cannot import name 'broadcast_to' from 'numpy.lib.stride_tricks' (D:\Programme\AI-Zeug\stable-diffusion-webui-amdgpu\venv\Lib\site-packages\numpy\lib\stride_tricks.py`<br>
+
+7. RTX 50XX series GPUs have to do some additional steps to make it work:<br>
+- Go into the stable-diffusion-webui folder, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
+- Copy and paste these four commands one by one:<br>
+`venv\scripts\activate`<br>
+`pip uninstall torch torchvision torchaudio xformers -y`<br>
+`pip install torch==2.8.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128`<br>
+`pip install xformers==0.0.32.post1`<br>
+Then relaunch the webui-user.bat<br>
+
+***
+
 ### [NVIDIA] Forge
 **Not recommended for RTX 50xx Users, instead switch to Forge Neo**<br>
 Download the latest Forge build from here:<br>
@@ -264,84 +342,6 @@ set COMMANDLINE_ARGS=%COMMANDLINE_ARGS% ^
 
 call webui.bat
 ```
-
-***
-
-### [NVIDIA] Forge Classic
-A Fork of Forge based on Gradio 3 with more updates, and better performance.<br>
-**Preparation:**<br>
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
-In the first screen check "Add Python to Path"<br>
-
-1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
-C:\AI\
-2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/Haoming02/sd-webui-forge-classic`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
-- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
-- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
-- **RTX 20xx**: `--flash --xformers`<br>
-- **GTX 1xxx**: `--xformers`<br>
-
-(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
-
-6. After editing, save and launch the webui-user.bat.<br>
-After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
-
-7. Only for GTX 1xxx Users: You need to downgrade pytorch to a supported version. Do this:<br>
-While in the Forge Classic folder click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
-Now run these commands one by one:<br>
-`venv\Scripts\activate.bat`<br>
-`pip install --force-reinstall torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu126`<br>
-Then relaunch the webui-user.bat<br>
-
-**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
-If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
-`--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
-`--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
-`--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
-
-(Source: https://github.com/Haoming02/sd-webui-forge-classic)
-
-***
-
-### [NVIDIA] Forge Neo
-A Fork of Forge based on Gradio 4 with more updates, supported models and better performance.<br>
-**For GTX 1xxx Users please use the normal Forge or classic instead.**<br>
-**Preparation:**
-Make sure your Graphics Card Driver is updated.<br>
-You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.12 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31312/<br>
-In the first screen check "Add Python to Path"<br>
-
-1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
-C:\AI\
-2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-3. Then you copy and paste this command:<br>
-`git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
-4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
-- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
-- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
-- **RTX 20xx**: `--flash --xformers`<br>
-- **GTX 1xxx**: `--xformers`<br>
-
-(Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
-
-6. After editing, save and launch the webui-user.bat.<br>
-After the Installation which can take a while, is done, the Webui will autolaunch in your Default Browser.<br>
-
-**Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
-If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
-`--forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"`<br>
-`--forge-ref-comfy-home "X:\examplePathTo\ComfyUIFolder"`<br>
-`--model-ref "X:\examplePathTo\ModelswithSubfolders"`<br>
-
-(Source: https://github.com/Haoming02/sd-webui-forge-classic/tree/neo#stable-diffusion-webui-forge---neo)
 
 ***
 

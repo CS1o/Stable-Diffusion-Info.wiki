@@ -394,33 +394,34 @@ Then Save and close the file.
 While in the webuis folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 8. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
-`pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom rocm-sdk-device-* -y`<br> 
-Now copy and paste only the one command that is for your GPU type:<br>
+`pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br> 
+9. Now copy and paste only the one command that is for your GPU type:<br>
 
 RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio rocm-sdk-devel`<br>
 RX 9060 / 9060 XT (GFX1200):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio rocm-sdk-devel`<br>
 RX 7900 XTX / 7900 XT, PRO W7900 / W7800 (GFX1100):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio rocm-sdk-devel`<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio rocm-sdk-devel`<br>
 RX 7600 (GFX1102):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio rocm-sdk-devel`<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
 RX 6600 XT / 6600, PRO W6600 (GFX1032):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
 RX 6500 XT (GFX1034):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
 Radeon 680M iGPU (GFX1035):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio rocm-sdk-devel`<br>
 RX 5700 / 5700 XT (GFX1010):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio`<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
 
-9. Relaunch the webui-user.bat and your done.<br>
+10. Then run: `rocm-sdk init`
+11. Now relaunch the webui-user.bat and your done.<br>
 
 **Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.<br>
@@ -449,13 +450,28 @@ https://github.com/comfyanonymous/ComfyUI/releases<br>
 3. Copy the zip file to C:\AI\ Folder and unpack it there.<br>
 4. Launch the **run_amd_gpu.bat**<br>
 
-**(Steps only needed for RDNA2/gfx103x GPUs)**<br>
-Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
-Copy, paste and run these commands one by one:<br>
-`python_embeded\python -m pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br>
-`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ "rocm[libraries,devel]"`<br>
-`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-dgpu/ torch torchaudio torchvision`<br>
-Then relaunch the **run_amd_gpu.bat**<br>
+**(Steps only needed for RDNA2/gfx103x and RDNA1/gfx1010 GPUs)**<br>
+Inside the **ComfyUI_windows_portable** folder, click in the File Explorer address bar (not the search bar), type **cmd**, and press **Enter**.<br>
+Copy, paste, and run these commands one by one: (For the second command please only use the command matching your GPU type)<br>
+`python_embeded\python -m pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries rocm-sdk-libraries-custom -y`<br>
+
+**RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):**<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
+**RX 6750 XT / 6700 XT (GFX1031):**<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
+**RX 6600 XT / 6600, PRO W6600 (GFX1032):**<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
+**RX 6500 XT (GFX1034):**<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
+**Radeon 680M iGPU (GFX1035):**<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio rocm-sdk-devel`<br>
+**RX 5700 / 5700 XT (GFX1010):**<br>
+`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
+
+`python_embeded\Scripts\rocm-sdk.exe init`<br>
+
+Then relaunch **run_amd_gpu.bat**.
+
 
 **(Optional for all GPUs) Speed Improvement:**<br>
 1. Right click and edit the **run_amd_gpu.bat**<br>
@@ -506,15 +522,30 @@ In the first screen check "Add Python to Path"<br>
 Keep the cmd open and proceed:<br>
 4. Now copy and paste only the one command that is for your GPU type:<br>
 
-RX 9070/9060, XT, (GFX120x):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/ torch torchaudio torchvision`<br>
-RX 7XXX (GFX110x):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
-AMD Strix Halo iGPU (GFX1151):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
-RX 6800/6900 XT (GFX1030) needs boath rocm+torch:<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ "rocm[libraries,devel]"`<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ torch torchaudio torchvision`<br>
+RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio rocm-sdk-devel`<br>
+RX 9060 / 9060 XT (GFX1200):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio rocm-sdk-devel`<br>
+RX 7900 XTX / 7900 XT, PRO W7900 / W7800 (GFX1100):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio rocm-sdk-devel`<br>
+RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio rocm-sdk-devel`<br>
+RX 7600 (GFX1102):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio rocm-sdk-devel`<br>
+RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
+RX 6750 XT / 6700 XT (GFX1031):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
+RX 6600 XT / 6600, PRO W6600 (GFX1032):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
+RX 6500 XT (GFX1034):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
+Radeon 680M iGPU (GFX1035):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio rocm-sdk-devel`<br>
+RX 5700 / 5700 XT (GFX1010):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
+
+When its done run: `rocm-sdk init`
 
 Now we need to create a Launch File to easily start ComfyUI:<br>
 
@@ -1234,7 +1265,7 @@ After the Installation which can take a while, is done, the Webui will autolaunc
 ### Any Webui with TheRock by AMD:<br>
 This is a very early setup of getting AMDs TheRock working with Webuis like Automatic1111 / ComfyUI / Forge and Forks.<br>
 This can also work with any other programm which uses torch.<br>
-It currently supports gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
+It currently supports gfx110X, gfx115X, gfx120X, gfx103X GPUs.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
 Requires Python [3.12.10](https://www.python.org/downloads/release/python-31210/) to be installed before starting.<br>
 
@@ -1256,22 +1287,35 @@ For ComfyUI launch it with `--use-pytorch-cross-attention --reserve-vram 0.5`<br
 
 **Setup TheRock:**<br>
 While in the webuis folder click in the File Explorer bar (not searchbar) and type `cmd` then press enter.<br>
-4. Now run these commands one by one:<br>
+7. Now run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
-RX 9070/9060, XT, (GFX120x):<br>
-`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx120X-all/`<br>
-RX 7XXX XT (GFX110x):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx110X-all/ torch torchaudio torchvision`<br>
-RX 7900 XT/X (GFX1100) only (more speed but older torch, better use the above one):<br>
-`pip install torch torchvision torchaudio --index-url https://rocm.nightlies.amd.com/v2/gfx110X-dgpu/`<br>
-Strix Halo iGPU (GFX1151):<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2/gfx1151/ torch torchaudio torchvision`<br>
-RX 6600/6700/6800/6900 XT (GFX103x) needs boath rocm+torch:<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ "rocm[libraries,devel]"`<br>
-`pip install --index-url https://rocm.nightlies.amd.com/v2-staging/gfx103X-all/ torch torchaudio torchvision`<br>
-5. Relaunch the webui-user.bat and your done.<br>
+RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio rocm-sdk-devel`<br>
+RX 9060 / 9060 XT (GFX1200):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio rocm-sdk-devel`<br>
+RX 7900 XTX / 7900 XT, PRO W7900 / W7800 (GFX1100):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio rocm-sdk-devel`<br>
+RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio rocm-sdk-devel`<br>
+RX 7600 (GFX1102):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio rocm-sdk-devel`<br>
+RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
+RX 6750 XT / 6700 XT (GFX1031):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
+RX 6600 XT / 6600, PRO W6600 (GFX1032):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
+RX 6500 XT (GFX1034):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
+Radeon 680M iGPU (GFX1035):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio rocm-sdk-devel`<br>
+RX 5700 / 5700 XT (GFX1010):<br>
+`pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
+8. Then run: `rocm-sdk init`
+9. Relaunch the webui-user.bat and your done.<br>
+
 **$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
 It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.**<br>
 Its recommended when upscaling (Hires fix) to also enable the Tiled VAE option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called Tiled VAE Decode. This mostly mitigates the Issue.<br>

@@ -420,7 +420,7 @@ Radeon 680M iGPU (GFX1035):<br>
 RX 5700 / 5700 XT (GFX1010):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
 
-10. Then run: `rocm-sdk init`
+10. Then run: `rocm-sdk init`<br>
 11. Now relaunch the webui-user.bat and your done.<br>
 
 **Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
@@ -468,9 +468,8 @@ For the next command please only use the command matching your GPU type:
 >**RX 5700 / 5700 XT (GFX1010):**<br>
 >`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
 
-Then finally run this command:
+Then finally run this command:<br>
 `python_embeded\Scripts\rocm-sdk.exe init`<br>
-
 Then relaunch **run_amd_gpu.bat**.
 
 

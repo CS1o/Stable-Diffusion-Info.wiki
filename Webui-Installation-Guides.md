@@ -411,7 +411,7 @@ RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
-RX 6600 XT / 6600, PRO W6600 (GFX1032):<br>
+RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
 RX 6500 XT (GFX1034):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
@@ -459,7 +459,7 @@ For the next command please only use the command matching your GPU type:
 >`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
 >**RX 6750 XT / 6700 XT (GFX1031):**<br>
 >`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
->**RX 6600 XT / 6600, PRO W6600 (GFX1032):**<br>
+>**RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):**<br>
 >`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
 >**RX 6500 XT (GFX1034):**<br>
 >`python_embeded\python -m pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
@@ -536,7 +536,7 @@ RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
-RX 6600 XT / 6600, PRO W6600 (GFX1032):<br>
+RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
 RX 6500 XT (GFX1034):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
@@ -1305,7 +1305,7 @@ RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio rocm-sdk-devel`<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio rocm-sdk-devel`<br>
-RX 6600 XT / 6600, PRO W6600 (GFX1032):<br>
+RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio rocm-sdk-devel`<br>
 RX 6500 XT (GFX1034):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio rocm-sdk-devel`<br>
@@ -1343,8 +1343,8 @@ Leave every setting as it is when installing.<br>
 
 2. Download the ROCm 5.7 compatible ZLUDA build as zip file from here: https://github.com/lshqqytiger/ZLUDA/releases/download/rel.c0804ca624963aab420cb418412b1c7fbae3454b/ZLUDA-windows-rocm5-amd64.zip<br>
 Unzip the ZLUDA-windows-rocm5-amd64.zip and move the zluda folder onto the C: Drive and rename it to ZLUDA<br>
-For RX 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
-For RX 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
+For RX 6750XT / 6700 or 6700XT download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/blob/main/Optimised_ROCmLibs_gfx1031.7z?download=)<br>
+For RX 6650XT / 6600 or 6600XT download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=)<br>
 For RX 580, 5600/XT, 5700/XT, VEGA 56, VEGA 64 and Radeon VII or RX7700S you need to download the [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z)<br>
 For AMD 780M-APU you need to follow the steps here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU- <br>
 ALternative ROCm Libs can be found here: https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.5.7<br>

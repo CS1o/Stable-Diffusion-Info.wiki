@@ -592,15 +592,9 @@ Then install and enable the boxes lik in this image below and then restart the P
 `pip install triton-windows`<br>
 `git clone https://github.com/Dao-AILab/flash-attention.git`<br>
 `cd flash-attention`<br>
-`pip install ninja`<br>
-`pip install wheel`<br>
+`pip install packaging`<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 `python setup.py install`<br>
-
-4. Then go into the _ComfyUI\flash-attention\flash_attn\utils_ folder.<br>
-There edit the **distributed.py** so that it looks like the green lines from here:<br>
-https://github.com/ROCm/flash-attention/pull/171/changes/ba5cc054c4f7e345d47edc2c565a3caf3ff9c6bc<br>
-Then save the file and close.<br>
 
 5. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` or `--use-sage-attention` with `--use-flash-attention`. Save and launch.<br>
 

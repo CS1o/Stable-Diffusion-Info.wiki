@@ -574,7 +574,7 @@ It should look like: `python main.py --auto-launch --use-pytorch-cross-attention
 Sage Attention saves vram and can enhance the performance on heavy workflows while Flash-Attention speeds up the generation time alot.<br>
 You can install only one of them or boath. Sage install is by far easier so start with that one.<br>
 
-**Sage Attention v1 for RDNA3+4:<br>**
+**Sage Attention v1 for RDNA 2, 3, 4 GPUs:<br>**
 1. In the ComfyUI Folder, click in the File Explorer bar (not searchbar) and type **cmd** then press enter.<br>
 2. Then you copy,paste and run these commands one by one:<br>
 `venv\Scripts\activate.bat`<br>

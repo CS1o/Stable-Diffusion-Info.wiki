@@ -444,7 +444,7 @@ Preparation: Make sure your Graphics Card Driver is updated.<br>
 There are two setup guides here, **Easy** below and **Manual** further down.<br>
 
 **Easy Setup for normal AMD Users:**
-1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it TheRock for example: C:\AI\ <br>
+1. Make a new folder on an internal drive, preferably on an NVME or SSD (don't create the new folder on the Desktop, or in Downloads, Documents, Program Files, or OneDrive folders), and name it something similar to "AI" (eg: C:\AI) <br>
 2. Download  ComfyUI_windows_portable_amd.7z from here:<br>
 https://github.com/comfyanonymous/ComfyUI/releases<br>
 3. Copy the zip file to C:\AI\ Folder and unpack it there.<br>

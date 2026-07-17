@@ -366,7 +366,7 @@ After its done, relaunch the **run.bat**<br>
 ## ROCm/TheRock:<br>
 
 ### [AMD] Forge Neo with ROCm<br>
-ROCm Windows support is still unstable but useable.<br>
+ROCm Windows support is under active development.<br>
 It currently supports gfx1030, gfx1031, gfx1032, gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>

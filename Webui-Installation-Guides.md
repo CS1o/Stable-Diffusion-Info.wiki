@@ -423,10 +423,6 @@ RX 5700 / 5700 XT (GFX1010):<br>
 10. Then run: `rocm-sdk init`<br>
 11. Now relaunch the webui-user.bat and your done.<br>
 
-**Warning:** The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
-It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.<br>
-Its recommended when upscaling (Hires fix) to also enable the **Tiled VAE** option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called **Tiled VAE Decode**. This mostly mitigates the Issue.<br>
-
 **Linking Models, Loras, etc. from other Webui's or Folders to Forge Neo:**<br>
 If you want to link all models from an other Webui you can do that by editing the webui-user.bat and add the following depending where your models are:<br>
 --forge-ref-a1111-home "X:\examplePathTo\Auto1111WebuiFolder"<br>
@@ -472,7 +468,6 @@ Then finally run this command:<br>
 `python_embeded\Scripts\rocm-sdk.exe init`<br>
 Then relaunch **run_amd_gpu.bat**.
 
-
 **(Optional for all GPUs) Speed Improvement:**<br>
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
@@ -483,7 +478,7 @@ Then relaunch **run_amd_gpu.bat**.
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
 4. Relaunch the **run_amd_gpu.bat** and your done.<br>
 
-**Getting ComfyUI-Manager:**<br>
+**(Recommended) Getting ComfyUI-Manager:**<br>
 1. Inside the **ComfyUI_windows_portable** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>
 2. Copy, paste and run this command: `python_embeded\python -m pip install -r comfyui\manager_requirements.txt`<br>
 3. Now edit the **run_amd_gpu.bat** and add  `--enable-manager --enable-manager-legacy-ui` to the end of the first line, so it looks like this:<br>
@@ -495,8 +490,6 @@ Install the Comfyui-Manager from above, then Click on Manager > Try to install t
 If you get a security warning you have to go into _ComfyUI\user\default\ComfyUI-Manager_ and there edit the config.ini.<br>
 Change the Security Level to Weak, then save, restart ComfyUI and try install the custom node or pip package again.<br>
 After that set the Security Level back to normal and restart.<br>
-
-**Warning:** Very large image/video generation or upscaling may cause system freezes or GPU driver crashes ([known ROCm/TheRock bug](https://github.com/ROCm/TheRock/issues/1542)). Using Tiled VAE Decode Node is recommended to mitigate that issue.<br>
 
 **(Optional) Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
@@ -598,7 +591,7 @@ Then install and enable the boxes lik in this image below and then restart the P
 
 5. Now edit the Start-ComfyUI-AMD.bat and replace `--use-pytorch-cross-attention` or `--use-sage-attention` with `--use-flash-attention`. Save and launch.<br>
 
-**Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
+**(Optional) Linking Models, Loras, etc. from other Webui's or Folders to ComfyUI:**<br>
 If you want to link all models from an other Webui you can do that by renaming the `extra_model_paths.yaml.example` to `extra_model_paths.yaml`<br>
 Then right click and edit the file with Notepad or Notepad++.<br>
 If you have Automatic1111 installed you only need to change the `base_path` line like in my Example that links to the Auto1111 Webui:<br>
@@ -1261,7 +1254,7 @@ This is a very early setup of getting AMDs TheRock working with Webuis like Auto
 This can also work with any other programm which uses torch.<br>
 It currently supports gfx110X, gfx115X, gfx120X, gfx103X GPUs.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-Requires Python [3.12.10](https://www.python.org/downloads/release/python-31210/) to be installed before starting.<br>
+Requires Python [3.12.10](https://www.python.org/downloads/release/python-31210/) or 3.13.x to be installed before starting.<br>
 
 The Steps are very similar for each Webui.<br>
 **Setup the prefered Webui:**<br>
@@ -1309,10 +1302,6 @@ RX 5700 / 5700 XT (GFX1010):<br>
 `pip install --index-url https://rocm.nightlies.amd.com/whl-multi-arch/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio rocm-sdk-devel`<br>
 8. Then run: `rocm-sdk init`
 9. Relaunch the webui-user.bat and your done.<br>
-
-**$\color{Red}{\textsf{Warning:}}$ The first Image generation or upscaled generation can or will cause massive system stutters and freezes and probably crash your GPU Driver. After that it should work fine but can occur again if the upscale is set to high or other heavy performance tasks are done.<br>
-It's a [known bug](https://github.com/ROCm/TheRock/issues/1542) right now and will get fixed in upcoming versions of TheRock.**<br>
-Its recommended when upscaling (Hires fix) to also enable the Tiled VAE option. In Forge Neo its at the bottom of txt2img. In Comfyui it's called Tiled VAE Decode. This mostly mitigates the Issue.<br>
 
 ***
 

@@ -473,7 +473,7 @@ Then relaunch **run_amd_gpu.bat**.
 2. Copy and overwrite it to this:<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
-`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --bf16-vae --disable-smart-memory`<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --bf16-vae --disable-smart-memory --enable-dynamic-vram`<br>
 `pause`<br>
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
 4. Relaunch the **run_amd_gpu.bat** and your done.<br>

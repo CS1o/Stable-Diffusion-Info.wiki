@@ -117,10 +117,11 @@ C:\AI\
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
-- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
-- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
-- **RTX 20xx**: `--flash --xformers`<br>
+5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:<br>
+- **RTX 50xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
+- **RTX 40xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
+- **RTX 30xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16`<br>
+- **RTX 20xx**: `--cuda-stream --cuda-malloc --flash --xformers --fast-fp16`<br>
 - **GTX 1xxx**: `--xformers`<br>
 
 (Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
@@ -153,10 +154,11 @@ C:\AI\
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/Haoming02/sd-webui-forge-classic`<br>
 4. Press enter and after its done you can close the cmd.<br>
-5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:
-- **RTX 50xx**: `--cuda-stream --sage --fast-fp16`
-- **RTX 40xx/30xx**: `--cuda-stream --sage --fast-fp16`<br>
-- **RTX 20xx**: `--flash --xformers`<br>
+5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:<br>
+- **RTX 50xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
+- **RTX 40xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
+- **RTX 30xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16`<br>
+- **RTX 20xx**: `--cuda-stream --cuda-malloc --flash --xformers --fast-fp16`<br>
 - **GTX 1xxx**: `--xformers`<br>
 
 (Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
@@ -383,7 +385,7 @@ At the second line, which is empty, add these:<br>
 `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
-`--cuda-stream --use-pytorch-cross-attention`<br>
+`--cuda-stream --use-pytorch-cross-attention --disable-smart-memory --pin-shared-memory`<br>
 (Optional) To enable automatic updates just add `git pull` to an empty line/row.<br>
 Then Save and close the file.
 

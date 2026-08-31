@@ -600,14 +600,14 @@ Save and close the File.<br>
 
 (Optional) Installing BitsandBytes:<br>
 Download the .whl file from here:<br>
-https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/v0.49.2.dev0-py312-rocm7.12-all<br>
+https://github.com/0xDELUXA/bitsandbytes_win_rocm/releases/tag/0.49.1-py3.12-rocm7.16-win_amd64_all<br>
 Move the File into the OneTrainer folder.<br>
 Go into the OneTrainer folder and there open a cmd like you did with the initial install.<br>
 Then run these 4 commands one by one:<br>
 `venv\scripts\activate`<br>
 `pip uninstall triton-windows -y`<br>
 `pip install triton-windows`<br>
-`pip install bitsandbytes-0.49.2.dev0-cp312-cp312-win_amd64.whl`<br>
+`pip install bitsandbytes-0.49.1-cp312-cp312-win_amd64.whl`<br>
 Now you can use AdamW8bit in OneTrainer.<br>
 
 ***

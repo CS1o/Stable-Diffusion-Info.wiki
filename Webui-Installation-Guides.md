@@ -513,7 +513,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 
 **Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage/Flash Attention)**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.12.10 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31210/<br>
+You need to download and install Python 3.13.15 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31315/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\

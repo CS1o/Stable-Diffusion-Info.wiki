@@ -400,37 +400,37 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 9. Now copy and paste only the one command that is for your GPU type:<br>
 
 RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
 `<br>
 RX 9060 / 9060 XT (GFX1200):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
 `<br>
 RX 7900 XTX / 7900 XT, 7900 GRE / PRO W7900 / W7800 (GFX1100):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
 `<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
 `<br>
 RX 7600 / 7600 XT / 7650 GRE / 7700S / 7400 (GFX1102):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
 `<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"
 `<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"
 `<br>
 RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
 `<br>
 RX 6500 XT (GFX1034):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
 `<br>
 Radeon 680M iGPU (GFX1035):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"
 `<br>
 RX 5700 / 5700 XT (GFX1010):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"
 `<br>
 
 10. Then run: `rocm-sdk init`<br>
@@ -465,17 +465,17 @@ Copy, paste, and run these commands one by one:<br>
 `python_embeded\python -m pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries rocm-sdk-libraries-custom -y`<br>
 For the next command please only use the command matching your GPU type:
 >**RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):**<br>
->`python_embeded\python -m pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"`<br>
+>`python_embeded\python -m pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"`<br>
 >**RX 6750 XT / 6700 XT (GFX1031):**<br>
->`python_embeded\python -m pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"`<br>
+>`python_embeded\python -m pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"`<br>
 >**RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):**<br>
->`python_embeded\python -m pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"`<br>
+>`python_embeded\python -m pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"`<br>
 >**RX 6500 XT (GFX1034):**<br>
->`python_embeded\python -m pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"`<br>
+>`python_embeded\python -m pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"`<br>
 >**Radeon 680M iGPU (GFX1035):**<br>
->`python_embeded\python -m pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"`<br>
+>`python_embeded\python -m pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"`<br>
 >**RX 5700 / 5700 XT (GFX1010):**<br>
->`python_embeded\python -m pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"`<br>
+>`python_embeded\python -m pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"`<br>
 
 Then finally run this command:<br>
 `python_embeded\Scripts\rocm-sdk.exe init`<br>
@@ -529,37 +529,37 @@ Keep the cmd open and proceed:<br>
 4. Now copy and paste only the one command that is for your GPU type:<br>
 
 RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
 `<br>
 RX 9060 / 9060 XT (GFX1200):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
 `<br>
 RX 7900 XTX / 7900 XT, 7900 GRE / PRO W7900 / W7800 (GFX1100):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
 `<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
 `<br>
 RX 7600 / 7600 XT / 7650 GRE / 7700S / 7400 (GFX1102):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
 `<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"
 `<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"
 `<br>
 RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
 `<br>
 RX 6500 XT (GFX1034):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
 `<br>
 Radeon 680M iGPU (GFX1035):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"
 `<br>
 RX 5700 / 5700 XT (GFX1010):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"
+`pip install --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"
 `<br>
 
 When its done run: `rocm-sdk init`
@@ -1306,34 +1306,34 @@ RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
 `<br>
 RX 9060 / 9060 XT (GFX1200):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
 `<br>
 RX 7900 XTX / 7900 XT, 7900 GRE / PRO W7900 / W7800 (GFX1100):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
 `<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
 `<br>
 RX 7600 / 7600 XT / 7650 GRE / 7700S / 7400 (GFX1102):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
 `<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1030]" "torchvision[device-gfx1030]" torchaudio "rocm[devel]"
 `<br>
 RX 6750 XT / 6700 XT (GFX1031):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"
 `<br>
 RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
 `<br>
 RX 6500 XT (GFX1034):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
 `<br>
 Radeon 680M iGPU (GFX1035):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"
 `<br>
 RX 5700 / 5700 XT (GFX1010):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1010]" "torchvision[device-gfx1010]" torchaudio "rocm[devel]"
 `<br>
 8. Then run: `rocm-sdk init`
 9. Relaunch the webui-user.bat and your done.<br>

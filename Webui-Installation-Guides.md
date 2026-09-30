@@ -405,13 +405,13 @@ RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
 RX 9060 / 9060 XT (GFX1200):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
 `<br>
-RX 7900 XTX / 7900 XT, PRO W7900 / W7800 (GFX1100):<br>
+RX 7900 XTX / 7900 XT, 7900 GRE / PRO W7900 / W7800 (GFX1100):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
 `<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
 `<br>
-RX 7600 (GFX1102):<br>
+RX 7600 / 7600 XT / 7650 GRE / 7700S / 7400 (GFX1102):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
 `<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
@@ -534,13 +534,13 @@ RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
 RX 9060 / 9060 XT (GFX1200):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
 `<br>
-RX 7900 XTX / 7900 XT, PRO W7900 / W7800 (GFX1100):<br>
+RX 7900 XTX / 7900 XT, 7900 GRE / PRO W7900 / W7800 (GFX1100):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
 `<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
 `<br>
-RX 7600 (GFX1102):<br>
+RX 7600 / 7600 XT / 7650 GRE / 7700S / 7400 (GFX1102):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
 `<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>
@@ -1308,13 +1308,13 @@ RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
 RX 9060 / 9060 XT (GFX1200):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1200]" "torchvision[device-gfx1200]" torchaudio "rocm[devel]"
 `<br>
-RX 7900 XTX / 7900 XT, PRO W7900 / W7800 (GFX1100):<br>
+RX 7900 XTX / 7900 XT, 7900 GRE / PRO W7900 / W7800 (GFX1100):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1100]" "torchvision[device-gfx1100]" torchaudio "rocm[devel]"
 `<br>
 RX 7800 XT / 7700 XT, PRO V710 / W7700 (GFX1101):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1101]" "torchvision[device-gfx1101]" torchaudio "rocm[devel]"
 `<br>
-RX 7600 (GFX1102):<br>
+RX 7600 / 7600 XT / 7650 GRE / 7700S / 7400 (GFX1102):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1102]" "torchvision[device-gfx1102]" torchaudio "rocm[devel]"
 `<br>
 RX 6900 XT / 6800 XT, PRO W6800 / V620 (GFX1030):<br>

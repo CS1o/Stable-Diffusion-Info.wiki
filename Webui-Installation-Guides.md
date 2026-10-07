@@ -69,6 +69,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 (gfx1012)  - RX 5500, XT,<br>
 (gfx1010)  - RX 5600, XT,<br>
 (gfx1010)  - RX 5700, XT,<br>
+(gfx1034)  - RX 6300, 6400, 6500, XT, M,<br>
 (gfx1032)  - RX 6600, 6650, XT, S, M, 6800S, 6700S,<br>
 (gfx1031)  - RX 6700, 6750, XT, S, M, 6800M,<br>
 (gfx1030)  - RX 6800, XT,<br>
@@ -423,7 +424,7 @@ RX 6750 XT / 6700 XT (GFX1031):<br>
 RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
 `pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
 `<br>
-RX 6500 XT (GFX1034):<br>
+RX 6300 / 6400 / 6500, XT, M, Pro W (GFX1034):<br>
 `pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
 `<br>
 Radeon 680M iGPU (GFX1035):<br>
@@ -470,7 +471,7 @@ For the next command please only use the command matching your GPU type:
 >`python_embeded\python -m pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1031]" "torchvision[device-gfx1031]" torchaudio "rocm[devel]"`<br>
 >**RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):**<br>
 >`python_embeded\python -m pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"`<br>
->**RX 6500 XT (GFX1034):**<br>
+>**RX 6300 / 6400 / 6500, XT, M, Pro W (GFX1034):**<br>
 >`python_embeded\python -m pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"`<br>
 >**Radeon 680M iGPU (GFX1035):**<br>
 >`python_embeded\python -m pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"`<br>
@@ -552,7 +553,7 @@ RX 6750 XT / 6700 XT (GFX1031):<br>
 RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
 `pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
 `<br>
-RX 6500 XT (GFX1034):<br>
+RX 6300 / 6400 / 6500, XT, M, Pro W (GFX1034):<br>
 `pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
 `<br>
 Radeon 680M iGPU (GFX1035):<br>
@@ -1326,8 +1327,8 @@ RX 6750 XT / 6700 XT (GFX1031):<br>
 RX 6650XT / 6600 XT / 6600, PRO W6600 (GFX1032):<br>
 `pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1032]" "torchvision[device-gfx1032]" torchaudio "rocm[devel]"
 `<br>
-RX 6500 XT (GFX1034):<br>
-`pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
+RX 6300 / 6400 / 6500, XT, M, Pro W (GFX1034):<br>
+`pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1034]" "torchvision[device-gfx1034]" torchaudio "rocm[devel]"
 `<br>
 Radeon 680M iGPU (GFX1035):<br>
 `pip install --pre --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1035]" "torchvision[device-gfx1035]" torchaudio "rocm[devel]"

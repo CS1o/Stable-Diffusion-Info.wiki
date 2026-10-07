@@ -88,6 +88,10 @@ Its still in heavy development but will be the primary way in the Future to run 
 **GPUs Supported by ROCm on Windows:**<br>
 (gfx942) - MI300A/MI300X<br>
 (gfx950) - MI350X/MI355X<br>
+(gfx1012)  - RX 5500, XT,<br>
+(gfx1010)  - RX 5600, XT,<br>
+(gfx1010)  - RX 5700, XT,<br>
+(gfx1034)  - RX 6300, 6400, 6500, XT, M,<br>
 (gfx1032)  - RX 6600, 6650, XT, S, M, 6800S, 6700S,<br>
 (gfx1031)  - RX 6700, 6750, XT, S, M, 6800M,<br>
 (gfx1030)  - RX 6800, XT,<br>
@@ -99,6 +103,8 @@ Its still in heavy development but will be the primary way in the Future to run 
 (gfx1200)  - RX 9060, XT,<br>
 (gfx1201)  - RX 9070, XT,<br>
 (gfx1151)  - AMD Ryzen AI Max(+) Pro<br>
+<br>
+Also Radeon Pro Cards are supported.<br>
 
 ***
 ***

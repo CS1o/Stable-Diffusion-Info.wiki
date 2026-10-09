@@ -645,8 +645,8 @@ You need to download and install Git 64bit setup.exe from here: https://git-scm.
 Install DotNET 8 SDK from https://dotnet.microsoft.com/en-us/download/dotnet/8.0 (Make sure to get the SDK x64 for Windows)<br>
 
 **Getting SwarmUI:**<br>
-1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it SD-Zluda. <br>
-2. You go into the folder you created in this case SD-Zluda, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
+1. Make a new Folder on your Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI. <br>
+2. You go into the folder you created in this case AI, then click in the File Explorer bar (not searchbar) and type cmd then press enter.
 3. Then you copy and paste this command:<br>
 `git clone https://github.com/mcmonkeyprojects/SwarmUI`<br>
 4. Press enter and after its done you can close the cmd. You should now have a SwarmUI folder. Press F5 to reload if its not visible.<br>

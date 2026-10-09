@@ -52,12 +52,13 @@ Experimental AMD Webuis:
 Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even IGPUs.<br>
 It can be tuned in performance by using Tools such as **MS Olive** and **ONNX**. But this requires Model conversion and a limited feature set.<br>
 **GPUs Supported by DirectML: Nearly every AMD GPU and IGPU.**<br>
+**DirectML is not recommended if ROCm or Zluda supports your GPU**
 
 **ZLUDA:** ZLUDA lets you run unmodified CUDA applications with near-native performance on AMD GPUs.<br>
 Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows or Linux.<br>
 Its faster and uses alot less VRAM compared to DirectML.<br>
 
-**ZLUDA is the recommended Version for anyone with a supported card.**
+**ZLUDA is only recommended if ROCm doesnt support your GPU**
 
 **GPUs Supported by ZLUDA in this Guide:**<br>
 (gfx1035)  - AMD 680M-APU<br>
@@ -106,6 +107,8 @@ Its still in heavy development but will be the primary way in the Future to run 
 (gfx1151)  - AMD Ryzen AI Max(+) Pro<br>
 <br>
 Also Radeon Pro Cards are supported.<br>
+
+**ROCm is the recommended Version for anyone with a supported card!**
 
 ***
 ***

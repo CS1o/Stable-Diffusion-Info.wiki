@@ -461,12 +461,12 @@ If you want to link all models from an other Webui you can do that by editing th
 ROCm Windows support is under active development.<br>
 It currently supports gfx1200, gfx1201, gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, gfx103x GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
-There are two setup guides here, **Easy** below, and **Manual** further down.<br>
+There are two setup guides here, **Easy (ComfyUI Portable)** below, and **Manual Setup** further down.<br>
 
 >**Optional and recommended for RDNA2 Users: ComfyUI Fork from PatientX:**<br>
 >https://github.com/patientx-cfz/comfyui-rocm<br>
 
-**Easy Setup for normal AMD Users:**
+**Easy Setup (ComfyUI Portable) for AMD**
 1. Make a new folder on an internal drive, preferably on an NVME or SSD (don't create the new folder on the Desktop, or in Downloads, Documents, Program Files, or OneDrive folders), and name it something similar to "AI" (eg: C:\AI) <br>
 2. Download  ComfyUI_windows_portable_amd.7z from here:<br>
 https://github.com/comfyanonymous/ComfyUI/releases<br>
@@ -500,7 +500,7 @@ Then relaunch **run_amd_gpu.bat**.
 2. Copy and overwrite it to this:<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
-`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --bf16-vae --disable-smart-memory --enable-dynamic-vram`<br>
+`.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --disable-smart-memory --enable-dynamic-vram`<br>
 `pause`<br>
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
 4. Relaunch the **run_amd_gpu.bat** and your done.<br>

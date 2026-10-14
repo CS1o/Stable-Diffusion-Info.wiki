@@ -463,6 +463,9 @@ It currently supports gfx1200, gfx1201, gfx1100, gfx1101, gfx1102, gfx1103, gfx1
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 There are two setup guides here, **Easy** below, and **Manual** further down.<br>
 
+>Optional and recommended for RDNA2 Users: ComfyUI Fork from PatientX:**<br>
+>https://github.com/patientx-cfz/comfyui-rocm<br>
+
 **Easy Setup for normal AMD Users:**
 1. Make a new folder on an internal drive, preferably on an NVME or SSD (don't create the new folder on the Desktop, or in Downloads, Documents, Program Files, or OneDrive folders), and name it something similar to "AI" (eg: C:\AI) <br>
 2. Download  ComfyUI_windows_portable_amd.7z from here:<br>

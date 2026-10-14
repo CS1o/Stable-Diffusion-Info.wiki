@@ -10,6 +10,7 @@
 - [LoRA_Easy_Training_Scripts](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-lora_easy_training_scripts)
 - [SD-Trainer](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#nvidia-sd-trainer)
 - [Anima-TrainFlow] - soon
+- [AcademiaSD_LoRAlab-TrainerStudio] - soon
 
 ## AMD Install Guides:
 **Using ZLUDA:**
@@ -25,7 +26,7 @@
 - [LoRA_Easy_Training_Scripts (67372a's Fork) with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-lora_easy_training_scripts-67372a-fork-with-rocmtherock-wip)
 - [SD-Scripts with ROCm/TheRock](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Lora-Trainer-Setup-Guides#amd-sd-scripts-with-rocmtherock)
 - [Anima-TrainFlow with ROCm](https://github.com/Cappyadams/Anima-TrainFlow-rocm-windows)
-- [AcademiaSD_LoRAlab-TrainerStudio] wip
+- [AcademiaSD_LoRAlab-TrainerStudio] - soon
 
 ***
 

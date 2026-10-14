@@ -463,7 +463,7 @@ It currently supports gfx1200, gfx1201, gfx1100, gfx1101, gfx1102, gfx1103, gfx1
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 There are two setup guides here, **Easy** below, and **Manual** further down.<br>
 
->Optional and recommended for RDNA2 Users: ComfyUI Fork from PatientX:**<br>
+>**Optional and recommended for RDNA2 Users: ComfyUI Fork from PatientX:**<br>
 >https://github.com/patientx-cfz/comfyui-rocm<br>
 
 **Easy Setup for normal AMD Users:**

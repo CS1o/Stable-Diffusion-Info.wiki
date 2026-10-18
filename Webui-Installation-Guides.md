@@ -119,7 +119,7 @@ A Fork of Forge based on Gradio 4 with more updates, supported models and better
 **Preparation:**
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.15 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31315/<br>
+You need to download and install Python 3.13.16 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31316/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
@@ -156,7 +156,7 @@ Its recommended for GTX Graphic Cards. For RTX Cards please use Forge Neo instea
 **Preparation:**<br>
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.15 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31315/<br>
+You need to download and install Python 3.13.16 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31316/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example:
@@ -227,7 +227,7 @@ After that set the Security Level back to normal and restart.<br>
 
 Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win <br>
-You need to download and install Python 3.13.15 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31315/<br>
+You need to download and install Python 3.13.16 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31316/<br>
 In the first screen check "Add Python to Path"<br>
 Note: if you're on Windows 10, you may need to manually install [DotNET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) first. (on Windows 11 this is automated).<br>
 
@@ -383,7 +383,7 @@ ROCm Windows support is under active development.<br>
 It currently supports gfx1030, gfx1031, gfx1032, gfx1100, gfx1101, gfx1102, gfx1103, gfx1151, and gfx1200, gfx1201 GPUs.<br>
 Preparation: Make sure your Graphics Card Driver is updated.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.15 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31315/<br>
+You need to download and install Python 3.13.16 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31316/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
@@ -527,7 +527,7 @@ If you have Automatic1111 installed you only need to change the `base_path` line
 
 **Manual ComfyUI Setup for Advanced AMD Users - (Supports Sage/Flash Attention)**<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-You need to download and install Python 3.13.15 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31315/<br>
+You need to download and install Python 3.13.16 "Windows installer (64-bit)" from here: https://www.python.org/downloads/release/python-31316/<br>
 In the first screen check "Add Python to Path"<br>
 
 1. Make a new Folder on an internal Drive (not on Desktop, Downloads, Documents, Programms, Onedrive) and name it AI for example: C:\AI\
@@ -1292,7 +1292,7 @@ This is a very early setup of getting AMDs TheRock working with Webuis like Auto
 This can also work with any other programm which uses torch.<br>
 It currently supports gfx110X, gfx115X, gfx120X, gfx103X GPUs.<br>
 You need to download and install Git 64bit setup.exe from here: https://git-scm.com/download/win<br>
-Requires Python [3.12.10](https://www.python.org/downloads/release/python-31210/) or 3.13.x to be installed before starting.<br>
+Requires Python [3.13.16](https://www.python.org/downloads/release/python-31316/) or 3.12.x to be installed before starting.<br>
 
 The Steps are very similar for each Webui.<br>
 **Setup the prefered Webui:**<br>

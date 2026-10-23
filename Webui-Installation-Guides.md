@@ -1,6 +1,7 @@
 # Stable Diffusion Installation Guides for NVIDIA and AMD GPUs:
 
-
+My new Discord Server https://discord.gg/nqQMZWkcck
+Feel free to join!
 
 ## $\color{Lime}{\textsf{NVIDIA}}$ Install Guides:
 - [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo) - (Recommended)
@@ -44,15 +45,15 @@ Experimental AMD Webuis:
 - [Shark-Studio](https://github.com/nod-ai/SHARK-Studio) (currently broken)
 
 ***
-[Troubleshooting Tips](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#troubleshooting-tips) before opening an Issue.
+[Troubleshooting Tips](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#troubleshooting-tips) before opening an Issue.<br>
 ***
 
-## $\color{Red}{\textsf{[AMD]}}$ Difference of DirectML vs ZLUDA vs ROCm/TheRock:
+## $\color{Red}{\textsf{[AMD]}}$ Difference of DirectML vs ZLUDA vs ROCm/TheRock:<br>
 **DirectML:** Its Microsofts backend for Machine Learning (ML) on Windows. DirectML provides GPU acceleration for common machine learning tasks across a broad range of supported hardware and drivers, including all DirectX 12-capable GPUs.<br>
 Its slow and uses a lot of VRAM Resources but it works on any AMD GPU and even IGPUs.<br>
 It can be tuned in performance by using Tools such as **MS Olive** and **ONNX**. But this requires Model conversion and a limited feature set.<br>
 **GPUs Supported by DirectML: Nearly every AMD GPU and IGPU.**<br>
-**DirectML is not recommended if ROCm or Zluda supports your GPU**
+**DirectML is not recommended if ROCm or Zluda supports your GPU**<br>
 
 **ZLUDA:** ZLUDA lets you run unmodified CUDA applications with near-native performance on AMD GPUs.<br>
 Its like an emulation layer to get Cuda tasks working on AMD GPUs on Windows or Linux.<br>

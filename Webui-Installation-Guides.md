@@ -1,7 +1,7 @@
 # Stable Diffusion Installation Guides for NVIDIA and AMD GPUs:
 
-My new Discord Server https://discord.gg/nqQMZWkcck
-Feel free to join!
+My new Discord Server https://discord.gg/nqQMZWkcck<br>
+Feel free to join!<br>
 
 ## $\color{Lime}{\textsf{NVIDIA}}$ Install Guides:
 - [Forge Neo](https://github.com/CS1o/Stable-Diffusion-Info/wiki/Webui-Installation-Guides#nvidia-forge-neo) - (Recommended)

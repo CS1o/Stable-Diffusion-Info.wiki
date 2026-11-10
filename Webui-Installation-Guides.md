@@ -591,6 +591,7 @@ in Win11 View > Show > File Name Extensions<br>
 4. Then rename the File and change the .txt to .bat<br>
 5. Move the Start-ComfyUI-AMD.bat into the ComfyUI Folder.<br>
 6. Launch the Start-ComfyUI-AMD.bat. It will open up in your default Browser.<br>
+7. To Update ComfyUI do the same steps for the [Update-ComfyUI.bat](https://github.com/CS1o/Stable-Diffusion-Info/blob/main/Resources/Update-ComfyUI.bat)
 
 **Getting ComfyUI-Manager:**<br>
 1. Inside the **ComfyUI** Folder click in the File Explorer bar (not searchbar) and type cmd then press enter.<br>

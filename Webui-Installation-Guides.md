@@ -81,7 +81,7 @@ Its faster and uses alot less VRAM compared to DirectML.<br>
 (gfx1101)  - RX 7800, XT, M,<br>
 (gfx1100)  - RX 7900, XTX, XT, GRE, M,<br>
 (gfx1200)  - RX 9060, XT,<br>
-(gfx1201)  - RX 9070, XT,<br>
+(gfx1201)  - RX 9070, XT, GRE,<br>
 
 **ROCm/TheRock** Its AMDs equivalent to Nvidias Cuda and enables AI stuff and more on Linux and now on Windows too!<br>
 Its faster and uses less vram than Zluda and doesnt require an translation layer.<br>
@@ -104,7 +104,7 @@ Its still in heavy development but will be the primary way in the Future to run 
 (gfx1101)  - RX 7800, XT, M,<br>
 (gfx1100)  - RX 7900, XTX, XT, GRE, M,<br>
 (gfx1200)  - RX 9060, XT,<br>
-(gfx1201)  - RX 9070, XT,<br>
+(gfx1201)  - RX 9070, XT, GRE,<br>
 (gfx1151)  - AMD Ryzen AI Max(+) Pro<br>
 <br>
 Also Radeon Pro Cards are supported.<br>
@@ -411,7 +411,7 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `pip uninstall torch torchvision torchaudio rocm rocm-sdk-core rocm-sdk-devel rocm-sdk-libraries-custom -y`<br> 
 9. Now copy and paste only the one command that is for your GPU type:<br>
 
-RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
+RX 9070 / 9070 XT, GRE, AI PRO R9700 / R9600D (GFX1201):<br>
 `pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
 `<br>
 RX 9060 / 9060 XT (GFX1200):<br>
@@ -543,7 +543,7 @@ In the first screen check "Add Python to Path"<br>
 Keep the cmd open and proceed:<br>
 4. Now copy and paste only the one command that is for your GPU type:<br>
 
-RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
+RX 9070 / 9070 XT, GRE, AI PRO R9700 / R9600D (GFX1201):<br>
 `pip install --pre --index-url https://stable.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
 `<br>
 RX 9060 / 9060 XT (GFX1200):<br>
@@ -1318,7 +1318,7 @@ While in the webuis folder click in the File Explorer bar (not searchbar) and ty
 `venv\Scripts\activate.bat`<br>
 `pip uninstall torch torchvision torchaudio -y`<br>
 Now copy and paste only the one command that is for your GPU type:<br>
-RX 9070 / 9070 XT, AI PRO R9700 / R9600D (GFX1201):<br>
+RX 9070 / 9070 XT, GRE, AI PRO R9700 / R9600D (GFX1201):<br>
 `pip install --index-url https://nightly.repo.amd.com/rocm/whl-next/ "torch[device-gfx1201]" "torchvision[device-gfx1201]" torchaudio "rocm[devel]"
 `<br>
 RX 9060 / 9060 XT (GFX1200):<br>

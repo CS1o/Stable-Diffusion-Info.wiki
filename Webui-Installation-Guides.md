@@ -131,8 +131,8 @@ C:\AI\
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:<br>
 - **RTX 50xx**: `--cuda-stream --cuda-malloc --use-ck-attention --fast-fp16 --fast-fp8`<br>
-- **RTX 40xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
-- **RTX 30xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --pin-shared-memory`<br>
+- **RTX 40xx**: `--cuda-stream --cuda-malloc --use-ck-attention --fast-fp16 --fast-fp8`<br>
+- **RTX 30xx**: `--cuda-stream --cuda-malloc --use-ck-attention --fast-fp16 --pin-shared-memory`<br>
 - **RTX 20xx**: `--cuda-stream --cuda-malloc --flash --xformers --fast-fp16`<br>
 - **GTX 1xxx**: `--xformers`<br>
 
@@ -167,9 +167,9 @@ C:\AI\
 `git clone https://github.com/Haoming02/sd-webui-forge-classic`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit), At the line **set COMMANDLINE_ARGS=** You add the following command there too depending on your **GPU**:<br>
-- **RTX 50xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
-- **RTX 40xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --fast-fp8`<br>
-- **RTX 30xx**: `--cuda-stream --cuda-malloc --sage --fast-fp16 --pin-shared-memory`<br>
+- **RTX 50xx**: `--cuda-stream --cuda-malloc --use-ck-attention --fast-fp16 --fast-fp8`<br>
+- **RTX 40xx**: `--cuda-stream --cuda-malloc --use-ck-attention --fast-fp16 --fast-fp8`<br>
+- **RTX 30xx**: `--cuda-stream --cuda-malloc --use-ck-attention --fast-fp16 --pin-shared-memory`<br>
 - **RTX 20xx**: `--cuda-stream --cuda-malloc --flash --xformers --fast-fp16`<br>
 - **GTX 1xxx**: `--xformers`<br>
 

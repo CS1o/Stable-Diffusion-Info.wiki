@@ -394,7 +394,6 @@ In the first screen check "Add Python to Path"<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit),<br>
 At the second line, which is empty, add these:<br>
-`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 At the line **set COMMANDLINE_ARGS=** You add the following commands there:<br>
 `--cuda-stream --use-pytorch-cross-attention --disable-smart-memory --pin-shared-memory`<br>
@@ -500,7 +499,6 @@ Then relaunch **run_amd_gpu.bat**.
 1. Right click and edit the **run_amd_gpu.bat**<br>
 2. Copy and overwrite it to this:<br>
 `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
-`set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
 `.\python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --use-pytorch-cross-attention --disable-smart-memory --enable-dynamic-vram`<br>
 `pause`<br>
 3. Save and close and stay in the folder where the run_amd_gpu.bat is.<br>
@@ -1305,7 +1303,7 @@ C:\TheRock\
 `git clone https://github.com/Haoming02/sd-webui-forge-classic sd-webui-forge-neo --branch neo`<br>
 4. Press enter and after its done you can close the cmd.<br>
 5. Edit the webui-user.bat (right click, edit)<br>
-At the second line below echo off you need to add: `set TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1`<br>
+At the second line below echo off you need to add: `set FLASH_ATTENTION_TRITON_AMD_ENABLE=TRUE`<br>
 At the line COMMANDLINE_ARGS=<br>
 For Forge / ReForge / ForgeNeo add: `--skip-python-version-check --cuda-stream --attention-pytorch`<br>
 For Automatic1111 add `--skip-python-version-check --opt-sdp-attention` (opt-sdp-attention is very fast but unstable. Its up to you if you want to add it).<br>
